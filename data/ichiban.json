@@ -49,7 +49,7 @@
   "name": "Nintendo Switch Lite グレー",
   "sub": "",
   "jan": "4902370542929",
-  "buy": 28300,
+  "buy": 28700,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -58,7 +58,7 @@
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
   "sub": "",
   "jan": "4948872417525",
-  "buy": 14800,
+  "buy": 15000,
   "buy_used": null,
   "remarks": ""
  },
@@ -67,7 +67,7 @@
   "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
   "sub": "",
   "jan": "4948872417419",
-  "buy": 50900,
+  "buy": 51200,
   "buy_used": null,
   "remarks": "来店+300、\r\n【シリアル番号の確認方法】\r\n◆ 製造年（6桁目）： 「5」→ 2025年製 ／ 「6」→ 2026年製\r\n◆ 製造月（7桁目）： 「1」～「9」→ 1月～9月製 ／ 「A」→ 10月製 ／ 「B」→ 11月製 ／ 「C」→ 12月製"
  },
@@ -76,7 +76,7 @@
   "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
   "sub": "",
   "jan": "4948872417075",
-  "buy": 228700,
+  "buy": 229700,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -94,7 +94,7 @@
   "name": "Xbox series x",
   "sub": "",
   "jan": "4549576275383",
-  "buy": 123800,
+  "buy": 124000,
   "buy_used": null,
   "remarks": "来店+200\r\nJAN:4549576161617同額"
  },
@@ -103,7 +103,7 @@
   "name": "Steam Controller",
   "sub": "",
   "jan": "0814585022803",
-  "buy": 22100,
+  "buy": 22200,
   "buy_used": null,
   "remarks": "未開封"
  },
@@ -130,7 +130,7 @@
   "name": "Nintendo Switch 2 Proコントローラー ゼルダの伝説 40周年 アニバーサリーエディション",
   "sub": "ディスプレイスタンド付き",
   "jan": "4902370554564",
-  "buy": 13100,
+  "buy": 13200,
   "buy_used": null,
   "remarks": ""
  },
@@ -319,7 +319,7 @@
   "name": "Nintendo Switch Lite ターコイズ",
   "sub": "",
   "jan": "4902370542943",
-  "buy": 28300,
+  "buy": 28400,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -328,7 +328,7 @@
   "name": "Nintendo Switch Lite コーラル",
   "sub": "",
   "jan": "4902370545302",
-  "buy": 29500,
+  "buy": 29600,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -445,7 +445,7 @@
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ホワイト リミテッドエディション CFI-ZCT2JZI",
   "sub": "",
   "jan": "4948872417501",
-  "buy": 14800,
+  "buy": 15000,
   "buy_used": null,
   "remarks": ""
  },
@@ -481,7 +481,7 @@
   "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
   "sub": "",
   "jan": "4948872418249",
-  "buy": 48900,
+  "buy": 49500,
   "buy_used": null,
   "remarks": ""
  },
@@ -499,7 +499,7 @@
   "name": "PlayStation 5 Pro CFI-7000B01 2TB",
   "sub": "",
   "jan": "4948872416320",
-  "buy": 228700,
+  "buy": 229700,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -949,7 +949,7 @@
   "name": "Xbox Series X デジタル エディション 1TB ロボット ホワイト　EP2-00708",
   "sub": "",
   "jan": "4549576247038",
-  "buy": 113300,
+  "buy": 113800,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -1192,9 +1192,9 @@
   "name": "ゼルダの伝説 時のオカリナ/Switch 2",
   "sub": "",
   "jan": "4902370554922",
-  "buy": 7100,
-  "buy_used": null,
-  "remarks": ""
+  "buy": 7000,
+  "buy_used": 4800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S013911",
@@ -1202,17 +1202,17 @@
   "sub": "",
   "jan": "4902370554892",
   "buy": 5400,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 3800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S013598",
   "name": "ファイアーエムブレム 万紫千紅/Switch 2",
   "sub": "",
   "jan": "4902370554472",
-  "buy": 7900,
-  "buy_used": null,
-  "remarks": ""
+  "buy": 7800,
+  "buy_used": 4800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S013271",
@@ -1220,8 +1220,8 @@
   "sub": "",
   "jan": "4902370554359",
   "buy": 4800,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2600,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S013076",
@@ -1229,8 +1229,8 @@
   "sub": "",
   "jan": "4902370554328",
   "buy": 4000,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 3000,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S010131",
@@ -1238,8 +1238,8 @@
   "sub": "",
   "jan": "4902370553260",
   "buy": 7700,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 4500,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S012092",
@@ -1247,8 +1247,8 @@
   "sub": "",
   "jan": "4521329460420",
   "buy": 6800,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 4100,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S013340",
@@ -1256,8 +1256,8 @@
   "sub": "",
   "jan": "4902370554380",
   "buy": 5500,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 3700,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S012547",
@@ -1265,8 +1265,8 @@
   "sub": "",
   "jan": "4976219137812",
   "buy": 5200,
-  "buy_used": null,
-  "remarks": "JAN:4976219138659同額"
+  "buy_used": 3200,
+  "remarks": "JAN:4976219138659同額\r\n中古外箱なし-1000"
  },
  {
   "id": "S010408",
@@ -1274,8 +1274,8 @@
   "sub": "",
   "jan": "4902370553352",
   "buy": 6500,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 4800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S012552",
@@ -1283,8 +1283,8 @@
   "sub": "",
   "jan": "4902370554113",
   "buy": 6400,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 4000,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S010133",
@@ -1292,8 +1292,8 @@
   "sub": "",
   "jan": "4902370553321",
   "buy": 7100,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 4900,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S010134",
@@ -1301,8 +1301,8 @@
   "sub": "",
   "jan": "4902370553291",
   "buy": 6900,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 4600,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S010368",
@@ -1310,8 +1310,8 @@
   "sub": "",
   "jan": "4902370553413",
   "buy": 6900,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 3700,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S013928",
@@ -1337,8 +1337,8 @@
   "sub": "",
   "jan": "4974365870584",
   "buy": 3200,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 1800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S011156",
@@ -1346,8 +1346,8 @@
   "sub": "",
   "jan": "4988615211102",
   "buy": 6800,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 3700,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S011812",
@@ -1355,8 +1355,8 @@
   "sub": "",
   "jan": "4902370553901",
   "buy": 5500,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 3100,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S012083",
@@ -1364,8 +1364,8 @@
   "sub": "",
   "jan": "4902370553932",
   "buy": 6000,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 4100,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S010135",
@@ -1373,8 +1373,8 @@
   "sub": "",
   "jan": "4902370553383",
   "buy": 6600,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 4600,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S012525",
@@ -1391,8 +1391,8 @@
   "sub": "",
   "jan": "4549576288741",
   "buy": 6800,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 4600,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S012553",
@@ -1418,8 +1418,8 @@
   "sub": "",
   "jan": "4902370553963",
   "buy": 4900,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 3000,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S010979",
@@ -1427,8 +1427,8 @@
   "sub": "",
   "jan": "4902370553550",
   "buy": 3800,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2600,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S010923",
@@ -1436,15 +1436,15 @@
   "sub": "",
   "jan": "4902370553611",
   "buy": 4500,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S010535",
   "name": "ゼノブレイドクロス ディフィニティブエディション",
   "sub": "",
   "jan": "4902370552935",
-  "buy": 4800,
+  "buy": 4600,
   "buy_used": null,
   "remarks": ""
  },
@@ -1454,8 +1454,8 @@
   "sub": "",
   "jan": "4902370552430",
   "buy": 5200,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 3200,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S007753",
@@ -1463,8 +1463,8 @@
   "sub": "",
   "jan": "4902370552409",
   "buy": 4200,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S006147",
@@ -1472,8 +1472,8 @@
   "sub": "",
   "jan": "4902370551938",
   "buy": 3200,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2000,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S002553",
@@ -1481,17 +1481,17 @@
   "sub": "",
   "jan": "4938833024404",
   "buy": 2900,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 1800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S003854",
   "name": "スーパーマリオブラザーズ ワンダー",
   "sub": "",
   "jan": "4902370551587",
-  "buy": 4800,
-  "buy_used": null,
-  "remarks": ""
+  "buy": 4700,
+  "buy_used": 2000,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S005695",
@@ -1499,8 +1499,8 @@
   "sub": "",
   "jan": "4902370545784",
   "buy": 3000,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2000,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S003260",
@@ -1508,8 +1508,8 @@
   "sub": "",
   "jan": "4902370551150",
   "buy": 4400,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S003206",
@@ -1517,8 +1517,8 @@
   "sub": "",
   "jan": "4902370550979",
   "buy": 5800,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S002205",
@@ -1526,8 +1526,8 @@
   "sub": "",
   "jan": "4902370550337",
   "buy": 4700,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S001506",
@@ -1535,8 +1535,8 @@
   "sub": "",
   "jan": "4902370549454",
   "buy": 4700,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2500,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S002864",
@@ -1544,8 +1544,8 @@
   "sub": "",
   "jan": "4902370550870",
   "buy": 4600,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2500,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S004871",
@@ -1553,8 +1553,8 @@
   "sub": "",
   "jan": "4902370551600",
   "buy": 3600,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 1800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S001011",
@@ -1562,8 +1562,8 @@
   "sub": "",
   "jan": "4902370536058",
   "buy": 5700,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S001012",
@@ -1571,8 +1571,8 @@
   "sub": "",
   "jan": "4902370545319",
   "buy": 4000,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S001013",
@@ -1580,8 +1580,8 @@
   "sub": "",
   "jan": "4902370547115",
   "buy": 4500,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2000,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S001014",
@@ -1589,8 +1589,8 @@
   "sub": "",
   "jan": "4902370536485",
   "buy": 4900,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2200,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S001015",
@@ -1598,8 +1598,8 @@
   "sub": "",
   "jan": "4902370537789",
   "buy": 4900,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2300,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S001016",
@@ -1607,8 +1607,8 @@
   "sub": "",
   "jan": "4902370540437",
   "buy": 5300,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 1700,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S001017",
@@ -1616,8 +1616,8 @@
   "sub": "",
   "jan": "4902370540734",
   "buy": 5500,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 3000,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S001018",
@@ -1625,8 +1625,8 @@
   "sub": "",
   "jan": "4902370543964",
   "buy": 4700,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2000,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S002207",
@@ -1643,8 +1643,8 @@
   "sub": "",
   "jan": "4902370550542",
   "buy": 4600,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2400,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S002208",
@@ -1652,8 +1652,8 @@
   "sub": "",
   "jan": "4902370550559",
   "buy": 4800,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2400,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S001027",
@@ -1661,8 +1661,8 @@
   "sub": "",
   "jan": "4902370548433",
   "buy": 4800,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 1500,
+  "remarks": "中古外箱なし-500"
  },
  {
   "id": "S001314",
@@ -1670,8 +1670,8 @@
   "sub": "",
   "jan": "4902370549034",
   "buy": 4800,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2000,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S001589",
@@ -1715,8 +1715,8 @@
   "sub": "",
   "jan": "4988602179248",
   "buy": 3400,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2300,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S013739",
@@ -1724,15 +1724,6 @@
   "sub": "",
   "jan": "4571304479312",
   "buy": 7500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S012807",
-  "name": "007 ファースト・ライト/PS5",
-  "sub": "",
-  "jan": "8809459216602",
-  "buy": 5000,
   "buy_used": null,
   "remarks": ""
  },
@@ -1840,7 +1831,7 @@
   "name": "instax mini 13 キャンディピンク",
   "sub": "",
   "jan": "4547410564648",
-  "buy": 11000,
+  "buy": 10900,
   "buy_used": null,
   "remarks": ""
  },
@@ -1849,7 +1840,7 @@
   "name": "instax mini 13 ドリーミーパープル",
   "sub": "",
   "jan": "4547410564679",
-  "buy": 11000,
+  "buy": 10900,
   "buy_used": null,
   "remarks": ""
  },
@@ -1858,7 +1849,7 @@
   "name": "instax mini 13 フロストブルー",
   "sub": "",
   "jan": "4547410564631",
-  "buy": 11000,
+  "buy": 10900,
   "buy_used": null,
   "remarks": ""
  },
@@ -1867,7 +1858,7 @@
   "name": "instax mini 13 ラグーングリーン",
   "sub": "",
   "jan": "4547410564655",
-  "buy": 11000,
+  "buy": 10900,
   "buy_used": null,
   "remarks": ""
  },
@@ -1876,7 +1867,7 @@
   "name": "instax mini 13 クレイホワイト",
   "sub": "",
   "jan": "4547410564662",
-  "buy": 11000,
+  "buy": 10900,
   "buy_used": null,
   "remarks": ""
  },
@@ -1912,7 +1903,7 @@
   "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
   "sub": "",
   "jan": "4547410377224",
-  "buy": 1210,
+  "buy": 1200,
   "buy_used": null,
   "remarks": "使用期限残り16ヶ月以上"
  },
@@ -2137,7 +2128,7 @@
   "name": "FUJIFILM instax SQUARE SQ40 チェキスクエア [ブラック]",
   "sub": "",
   "jan": "4547410511178",
-  "buy": 18500,
+  "buy": 18000,
   "buy_used": null,
   "remarks": ""
  },
@@ -2452,7 +2443,7 @@
   "name": "CANON PowerShot G7 X Mark III ブラック",
   "sub": "",
   "jan": "4549292137743",
-  "buy": 169000,
+  "buy": 169500,
   "buy_used": null,
   "remarks": "印あり-5000"
  },
@@ -2506,7 +2497,7 @@
   "name": "Canon PowerShot SX740 HS シルバー",
   "sub": "",
   "jan": "4549292119060",
-  "buy": 64000,
+  "buy": 64500,
   "buy_used": null,
   "remarks": "印あり-3000"
  },
@@ -2533,7 +2524,7 @@
   "name": "CANON PowerShot SX740 HS ブラック",
   "sub": "",
   "jan": "4549292119008",
-  "buy": 72000,
+  "buy": 73500,
   "buy_used": null,
   "remarks": "印あり-3000"
  },
@@ -3109,7 +3100,7 @@
   "name": "Google Fitbit Air Sleepy Blue",
   "sub": "",
   "jan": "0840353970458",
-  "buy": 15500,
+  "buy": 15000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3190,7 +3181,7 @@
   "name": "Google Fitbit Air Lavender",
   "sub": "",
   "jan": "0840353943353",
-  "buy": 15500,
+  "buy": 15000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3199,7 +3190,7 @@
   "name": "Google Fitbit Air Berry",
   "sub": "",
   "jan": "0840353963986",
-  "buy": 15500,
+  "buy": 15000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3208,7 +3199,7 @@
   "name": "Google Fitbit Air Fog",
   "sub": "",
   "jan": "0840353943384",
-  "buy": 15500,
+  "buy": 15000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3442,7 +3433,7 @@
   "name": "Microsoft Office Home & Business 2024",
   "sub": "",
   "jan": "4549576249797",
-  "buy": 32000,
+  "buy": 31000,
   "buy_used": null,
   "remarks": "正規代理店の【シリアル番号あり】購入証明原本(納品書、レシート等)の提出が必要。※買取後に使用済み/非アクティベートの場合は返品対応となります。ご了承の上お申し込み下さい"
  },
@@ -3838,7 +3829,7 @@
   "name": "New Amazon Kindle Colorsoft シグニチャーエディション 16GB",
   "sub": "",
   "jan": "0840414610231",
-  "buy": 26500,
+  "buy": 26000,
   "buy_used": null,
   "remarks": "※アカウント登録済みは買取不可"
  },
@@ -4000,7 +3991,7 @@
   "name": "パナソニック ナノケア EH-NB70-P [ミスティローズ]",
   "sub": "",
   "jan": "4550719162293",
-  "buy": 29500,
+  "buy": 30500,
   "buy_used": null,
   "remarks": ""
  },
@@ -4009,7 +4000,7 @@
   "name": "パナソニック ナノケア EH-NB70-K [アンバーブラック]",
   "sub": "",
   "jan": "4550719162286",
-  "buy": 29500,
+  "buy": 30500,
   "buy_used": null,
   "remarks": ""
  },
@@ -4018,7 +4009,7 @@
   "name": "SpaceX 2534013 Starlink Standard kit V4",
   "sub": "",
   "jan": "0850049670180",
-  "buy": 40000,
+  "buy": 38000,
   "buy_used": null,
   "remarks": "新品未開封、アカウント紐づけ解除品のみ買取"
  },
@@ -4027,7 +4018,7 @@
   "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
   "sub": "",
   "jan": "0850049670302",
-  "buy": 28000,
+  "buy": 26000,
   "buy_used": null,
   "remarks": "新品未開封、アカウント紐づけ解除品のみ買取"
  },
@@ -4036,7 +4027,7 @@
   "name": "Amazon Fire TV Stick HD 2026年モデル TVer/YouTubeボタン付",
   "sub": "",
   "jan": "0840414639447",
-  "buy": 3500,
+  "buy": 3000,
   "buy_used": null,
   "remarks": "アカウント登録済みおよび盗難報告品買取不可"
  },
@@ -4045,7 +4036,7 @@
   "name": "Amazon Fire TV Stick HD 2026年モデル TVer/U-NEXTボタン付",
   "sub": "",
   "jan": "0840414695122",
-  "buy": 3500,
+  "buy": 3000,
   "buy_used": null,
   "remarks": "アカウント登録済みおよび盗難報告品買取不可"
  },
@@ -4639,7 +4630,7 @@
   "name": "Amazon Echo Dot Max 2025年発売 グレーシャーホワイト",
   "sub": "",
   "jan": "0840414647961",
-  "buy": 8800,
+  "buy": 8600,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -4648,7 +4639,7 @@
   "name": "Amazon Echo Dot Max 2025年発売 アメジスト",
   "sub": "",
   "jan": "0840414609464",
-  "buy": 8800,
+  "buy": 8600,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -4657,7 +4648,7 @@
   "name": "Amazon Echo Dot Max 2025年発売 グラファイト",
   "sub": "",
   "jan": "0840414666054",
-  "buy": 8800,
+  "buy": 8600,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -5063,8 +5054,8 @@
   "sub": "",
   "jan": "4988602179231",
   "buy": 4400,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 3500,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S010136",
@@ -5072,8 +5063,8 @@
   "sub": "",
   "jan": "4535506303950",
   "buy": 5000,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2700,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S005857",
@@ -5081,8 +5072,8 @@
   "sub": "",
   "jan": "4510772240123",
   "buy": 3000,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 1500,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S001010",
@@ -5090,8 +5081,8 @@
   "sub": "",
   "jan": "4988602173222",
   "buy": 3300,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 1800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S001019",
@@ -5099,8 +5090,8 @@
   "sub": "",
   "jan": "4902370543896",
   "buy": 3500,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 1800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S001020",
@@ -5108,8 +5099,8 @@
   "sub": "",
   "jan": "4902370543889",
   "buy": 3700,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2000,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S001023",
@@ -5117,8 +5108,8 @@
   "sub": "",
   "jan": "4902370539455",
   "buy": 4500,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 1200,
+  "remarks": "中古外箱なし-500"
  },
  {
   "id": "S001316",
@@ -5135,8 +5126,8 @@
   "sub": "",
   "jan": "4902370541281",
   "buy": 4400,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2000,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S002140",
@@ -5144,8 +5135,8 @@
   "sub": "",
   "jan": "4902370546057",
   "buy": 5000,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2500,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S004156",
@@ -5153,8 +5144,8 @@
   "sub": "",
   "jan": "4902370539073",
   "buy": 4300,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 1600,
+  "remarks": "中古外箱なし-500"
  },
  {
   "id": "S002302",
@@ -5162,8 +5153,8 @@
   "sub": "",
   "jan": "4549576094113",
   "buy": 2800,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 1300,
+  "remarks": "中古外箱なし-500"
  },
  {
   "id": "S005144",
@@ -5171,8 +5162,8 @@
   "sub": "",
   "jan": "4902370551877",
   "buy": 3100,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 1200,
+  "remarks": "中古外箱なし-500"
  },
  {
   "id": "S008962",
@@ -5180,8 +5171,8 @@
   "sub": "",
   "jan": "4902370552492",
   "buy": 4400,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2000,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S013127",
@@ -5189,8 +5180,8 @@
   "sub": "",
   "jan": "4902370554298",
   "buy": 4600,
-  "buy_used": null,
-  "remarks": ""
+  "buy_used": 2800,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S009577",
@@ -5449,7 +5440,7 @@
   "name": "SONY VLOGCAM ZV-1M2 ブラック",
   "sub": "",
   "jan": "4548736155718",
-  "buy": 87000,
+  "buy": 83000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -6127,15 +6118,6 @@
   "buy": 38000,
   "buy_used": null,
   "remarks": "捺印なし"
- },
- {
-  "id": "S009642",
-  "name": "富士フイルム フジノンレンズ XC35mmF2",
-  "sub": "",
-  "jan": "4547410425604",
-  "buy": 20000,
-  "buy_used": null,
-  "remarks": ""
  },
  {
   "id": "S003830",
@@ -8122,7 +8104,7 @@
   "name": "SONY LinkBuds Open WF-L910BZ ブラック",
   "sub": "",
   "jan": "4548736156470",
-  "buy": 5000,
+  "buy": 4500,
   "buy_used": null,
   "remarks": ""
  },
@@ -8131,7 +8113,7 @@
   "name": "SONY LinkBuds OPEN WF-L910WZ ホワイト",
   "sub": "",
   "jan": "4548736156524",
-  "buy": 5000,
+  "buy": 4500,
   "buy_used": null,
   "remarks": ""
  },
@@ -9454,7 +9436,7 @@
   "name": "パナソニック ナノケア EH-NB70-E [シアーベージュ]",
   "sub": "",
   "jan": "4550719162279",
-  "buy": 29500,
+  "buy": 30500,
   "buy_used": null,
   "remarks": ""
  },
@@ -9517,7 +9499,7 @@
   "name": "SHARP Beauty IB-WX901-B ミッドナイトブラック",
   "sub": "",
   "jan": "4550556108317",
-  "buy": 20500,
+  "buy": 19000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9526,7 +9508,7 @@
   "name": "SHARP Beauty IB-WX901-W ルミナスホワイト",
   "sub": "",
   "jan": "4550556111607",
-  "buy": 20500,
+  "buy": 19000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9535,7 +9517,7 @@
   "name": "SHARP Plasmacluster Beauty IB-WX902-W [ルミナスホワイト]",
   "sub": "",
   "jan": "4550556143851",
-  "buy": 21000,
+  "buy": 20500,
   "buy_used": null,
   "remarks": ""
  },
@@ -9544,7 +9526,7 @@
   "name": "SHARP Plasmacluster Beauty IB-WX902-B [ミッドナイトブラック]",
   "sub": "",
   "jan": "4550556143868",
-  "buy": 22000,
+  "buy": 21000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9571,7 +9553,7 @@
   "name": "SHARP Plasmacluster Beauty IB-WX902-G [トワイライトグリーン]",
   "sub": "",
   "jan": "4550556185257",
-  "buy": 24000,
+  "buy": 21000,
   "buy_used": null,
   "remarks": ""
  },
