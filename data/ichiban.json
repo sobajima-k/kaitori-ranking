@@ -1,5 +1,14 @@
 [
  {
+  "id": "S013814",
+  "name": "Nintendo Switch 2 Proコントローラー ゼルダの伝説 40周年 アニバーサリーエディション",
+  "sub": "ディスプレイスタンド付き",
+  "jan": "4902370554564",
+  "buy": 14200,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
   "id": "S009806",
   "name": "Nintendo Switch 2 Proコントローラー",
   "sub": "",
@@ -22,7 +31,7 @@
   "name": "Nintendo Switch Lite グレー",
   "sub": "",
   "jan": "4902370542929",
-  "buy": 29600,
+  "buy": 29500,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -31,7 +40,7 @@
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
   "sub": "",
   "jan": "4948872417525",
-  "buy": 16100,
+  "buy": 15500,
   "buy_used": null,
   "remarks": ""
  },
@@ -40,7 +49,7 @@
   "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
   "sub": "",
   "jan": "4948872417419",
-  "buy": 52000,
+  "buy": 52600,
   "buy_used": null,
   "remarks": "来店+300、\r\n【シリアル番号の確認方法】\r\n◆ 製造年（6桁目）： 「5」→ 2025年製 ／ 「6」→ 2026年製\r\n◆ 製造月（7桁目）： 「1」～「9」→ 1月～9月製 ／ 「A」→ 10月製 ／ 「B」→ 11月製 ／ 「C」→ 12月製"
  },
@@ -49,7 +58,7 @@
   "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
   "sub": "",
   "jan": "4948872417075",
-  "buy": 237700,
+  "buy": 239700,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -58,7 +67,7 @@
   "name": "PlayStation 5 slim CFI-2000A01",
   "sub": "",
   "jan": "4948872415934",
-  "buy": 125700,
+  "buy": 126300,
   "buy_used": null,
   "remarks": "来店 +300"
  },
@@ -76,7 +85,7 @@
   "name": "Xbox series x",
   "sub": "",
   "jan": "4549576275383",
-  "buy": 126000,
+  "buy": 126300,
   "buy_used": null,
   "remarks": "来店+200\r\nJAN:4549576161617同額"
  },
@@ -103,7 +112,7 @@
   "name": "Canon PowerShot SX740 HS シルバー",
   "sub": "",
   "jan": "4549292119060",
-  "buy": 70500,
+  "buy": 71000,
   "buy_used": null,
   "remarks": "来店+500\r\n印あり-2000"
  },
@@ -115,15 +124,6 @@
   "buy": 75000,
   "buy_used": null,
   "remarks": "印あり-2000"
- },
- {
-  "id": "S013978",
-  "name": "Amazon Kindle 16GB グラファイト 2026年発売",
-  "sub": "",
-  "jan": "840414601390",
-  "buy": 25200,
-  "buy_used": null,
-  "remarks": "アカウント登録済みは買取不可"
  },
  {
   "id": "S013813",
@@ -140,15 +140,6 @@
   "sub": "",
   "jan": "4902370554595",
   "buy": 54500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S013814",
-  "name": "Nintendo Switch 2 Proコントローラー ゼルダの伝説 40周年 アニバーサリーエディション",
-  "sub": "ディスプレイスタンド付き",
-  "jan": "4902370554564",
-  "buy": 13900,
   "buy_used": null,
   "remarks": ""
  },
@@ -175,7 +166,7 @@
   "name": "Nintendo Switch 2 多言語対応版",
   "sub": "",
   "jan": "4902370552683",
-  "buy": 81500,
+  "buy": 81000,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -292,7 +283,7 @@
   "name": "Nintendo Switch Joy-Con(L) ネオンブルー/(R) ネオンレッド　新型",
   "sub": "HAD-S-KABAH",
   "jan": "4902370550733",
-  "buy": 42500,
+  "buy": 43300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -301,7 +292,7 @@
   "name": "Nintendo Switch Joy-Con(L)/(R) グレー 新型",
   "sub": "HAD-S-KAAAH",
   "jan": "4902370551198",
-  "buy": 42500,
+  "buy": 43300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -364,7 +355,7 @@
   "name": "Nintendo Switch Lite ターコイズ",
   "sub": "",
   "jan": "4902370542943",
-  "buy": 29500,
+  "buy": 29600,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -373,7 +364,7 @@
   "name": "Nintendo Switch Lite コーラル",
   "sub": "",
   "jan": "4902370545302",
-  "buy": 29600,
+  "buy": 29800,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -490,7 +481,7 @@
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ホワイト リミテッドエディション CFI-ZCT2JZI",
   "sub": "",
   "jan": "4948872417501",
-  "buy": 16100,
+  "buy": 15500,
   "buy_used": null,
   "remarks": ""
  },
@@ -499,7 +490,7 @@
   "name": "PlayStation 5 デジタル・エディション \"Marvel’s Wolverine\" バトルイエロー リミテッドエディション CFIJ-10033",
   "sub": "",
   "jan": "4948872850995",
-  "buy": 117000,
+  "buy": 118900,
   "buy_used": null,
   "remarks": ""
  },
@@ -517,7 +508,7 @@
   "name": "PlayStation 5 デジタル・エディション 日本語専用 DualSense ダブルパック CFIJ-10032",
   "sub": "",
   "jan": "4948872850599",
-  "buy": 58000,
+  "buy": 58500,
   "buy_used": null,
   "remarks": ""
  },
@@ -526,16 +517,16 @@
   "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
   "sub": "",
   "jan": "4948872418249",
-  "buy": 50000,
+  "buy": 52600,
   "buy_used": null,
-  "remarks": ""
+  "remarks": "来店+300"
  },
  {
   "id": "S010887",
   "name": "PlayStation 5 Ghost of Yoteiゴールド リミテッドエディション CFIJ-10029",
   "sub": "",
   "jan": "4948872850391",
-  "buy": 124700,
+  "buy": 126000,
   "buy_used": null,
   "remarks": "来店＋300"
  },
@@ -544,7 +535,7 @@
   "name": "PlayStation 5 Pro CFI-7000B01 2TB",
   "sub": "",
   "jan": "4948872416320",
-  "buy": 237700,
+  "buy": 239700,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -562,7 +553,7 @@
   "name": "PlayStation 5 デジタル・エディション slim CFI-2000B01",
   "sub": "",
   "jan": "4948872415910",
-  "buy": 117300,
+  "buy": 118500,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -580,7 +571,7 @@
   "name": "PlayStation 5 DualSense  slim ダブルパック CFIJ-10018",
   "sub": "",
   "jan": "4948872016940",
-  "buy": 125500,
+  "buy": 128500,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -589,7 +580,7 @@
   "name": "PlayStation 5 デジタル・エディション DualSense  slim CFIJ-10019",
   "sub": "ダブルパック",
   "jan": "4948872016957",
-  "buy": 116500,
+  "buy": 120000,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -625,7 +616,7 @@
   "name": "PlayStation Portal リモートプレーヤー CFIJ-18000",
   "sub": "",
   "jan": "4948872017084",
-  "buy": 34200,
+  "buy": 34600,
   "buy_used": null,
   "remarks": ""
  },
@@ -634,7 +625,7 @@
   "name": "PlayStation Portal リモートプレーヤー ミッドナイト ブラック CFIJ-18001",
   "sub": "",
   "jan": "4948872017251",
-  "buy": 34200,
+  "buy": 34600,
   "buy_used": null,
   "remarks": ""
  },
@@ -895,7 +886,7 @@
   "name": "PlayStation Portal リモートプレーヤー 30周年アニバーサリー CFIJ-18030",
   "sub": "",
   "jan": "4948872017244",
-  "buy": 35400,
+  "buy": 35500,
   "buy_used": null,
   "remarks": ""
  },
@@ -967,7 +958,7 @@
   "name": "Xbox Series S 1TB ロボット ホワイト EP2-00650",
   "sub": "",
   "jan": "4549576246994",
-  "buy": 88500,
+  "buy": 89300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -976,7 +967,7 @@
   "name": "Xbox Series X デジタル エディション 1TB ロボット ホワイト　EP2-00708",
   "sub": "",
   "jan": "4549576247038",
-  "buy": 116300,
+  "buy": 116500,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -985,7 +976,7 @@
   "name": "Xbox Series S 1TB  XXU-00015",
   "sub": "",
   "jan": "4549576215563",
-  "buy": 88500,
+  "buy": 89300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -994,7 +985,7 @@
   "name": "Xbox Series S 512GB EP2-10065",
   "sub": "",
   "jan": "4549576250632",
-  "buy": 79800,
+  "buy": 80300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -1003,7 +994,7 @@
   "name": "Xbox series s",
   "sub": "",
   "jan": "4549576167718",
-  "buy": 79800,
+  "buy": 80300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -1048,7 +1039,7 @@
   "name": "Xbox Elite ワイヤレス コントローラー シリーズ 2 FST-00009",
   "sub": "",
   "jan": "4549576126906",
-  "buy": 19600,
+  "buy": 19700,
   "buy_used": null,
   "remarks": ""
  },
@@ -1147,7 +1138,7 @@
   "name": "Steam Controller",
   "sub": "",
   "jan": "0814585022803",
-  "buy": 21500,
+  "buy": 21600,
   "buy_used": null,
   "remarks": "未開封"
  },
@@ -1219,7 +1210,7 @@
   "name": "ゼルダの伝説 時のオカリナ/Switch 2",
   "sub": "",
   "jan": "4902370554922",
-  "buy": 7100,
+  "buy": 7000,
   "buy_used": 4800,
   "remarks": "中古外箱なし-1000"
  },
@@ -1228,7 +1219,7 @@
   "name": "Nintendo Switch Sports Resort/Switch 2",
   "sub": "",
   "jan": "4902370554892",
-  "buy": 5400,
+  "buy": 5500,
   "buy_used": 3800,
   "remarks": "中古外箱なし-1000"
  },
@@ -1248,15 +1239,6 @@
   "jan": "4902370554359",
   "buy": 4800,
   "buy_used": 2600,
-  "remarks": "中古外箱なし-1000"
- },
- {
-  "id": "S013076",
-  "name": "Star Fox/Switch 2",
-  "sub": "",
-  "jan": "4902370554328",
-  "buy": 4000,
-  "buy_used": 3000,
   "remarks": "中古外箱なし-1000"
  },
  {
@@ -1327,7 +1309,7 @@
   "name": "ゼルダの伝説 ブレス オブ ザ ワイルド/Switch 2",
   "sub": "",
   "jan": "4902370553291",
-  "buy": 6900,
+  "buy": 7000,
   "buy_used": 4600,
   "remarks": "中古外箱なし-1000"
  },
@@ -1336,7 +1318,7 @@
   "name": "ドンキーコング バナンザ /Switch 2",
   "sub": "",
   "jan": "4902370553413",
-  "buy": 6900,
+  "buy": 7000,
   "buy_used": 3700,
   "remarks": "中古外箱なし-1000"
  },
@@ -1633,7 +1615,7 @@
   "name": "スーパーマリオパーティ",
   "sub": "",
   "jan": "4902370540437",
-  "buy": 4500,
+  "buy": 4300,
   "buy_used": 1700,
   "remarks": "中古外箱なし-1000"
  },
@@ -1912,7 +1894,7 @@
   "name": "instax mini 99 チェキ シルバー",
   "sub": "",
   "jan": "4547410576467",
-  "buy": 21500,
+  "buy": 20500,
   "buy_used": null,
   "remarks": ""
  },
@@ -1921,7 +1903,7 @@
   "name": "instax mini 99 ブラック",
   "sub": "",
   "jan": "4547410529845",
-  "buy": 21500,
+  "buy": 20500,
   "buy_used": null,
   "remarks": ""
  },
@@ -1930,7 +1912,7 @@
   "name": "FUJIFILM 写ルンです シンプルエース 27枚撮り 2025版",
   "sub": "",
   "jan": "4547410550955",
-  "buy": 2580,
+  "buy": 2560,
   "buy_used": null,
   "remarks": "使用期限残り16ヶ月以上"
  },
@@ -1939,7 +1921,7 @@
   "name": "FUJIFILM チェキスクエア用 フィルム 20枚 WW2",
   "sub": "",
   "jan": "4547410370003",
-  "buy": 2330,
+  "buy": 2300,
   "buy_used": null,
   "remarks": "使用期限残り16ヶ月以上"
  },
@@ -2551,7 +2533,7 @@
   "name": "RICOH GR IV",
   "sub": "",
   "jan": "4549212311291",
-  "buy": 200000,
+  "buy": 195000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -2713,7 +2695,7 @@
   "name": "Panasonic LUMIX DC-TZ99-K ブラック",
   "sub": "",
   "jan": "4549980888247",
-  "buy": 64000,
+  "buy": 63000,
   "buy_used": null,
   "remarks": "捺印不可"
  },
@@ -2722,7 +2704,7 @@
   "name": "Panasonic LUMIX DC-TZ99-W ホワイト",
   "sub": "",
   "jan": "4549980888254",
-  "buy": 63000,
+  "buy": 62000,
   "buy_used": null,
   "remarks": "捺印不可"
  },
@@ -3109,7 +3091,7 @@
   "name": "Google Fitbit Air Sleepy Blue",
   "sub": "",
   "jan": "0840353970458",
-  "buy": 15000,
+  "buy": 14700,
   "buy_used": null,
   "remarks": ""
  },
@@ -3505,7 +3487,7 @@
   "name": "AirPods 4 アクティブノイズキャンセリング搭載モデル MXP93J/A",
   "sub": "",
   "jan": "4549995519921",
-  "buy": 18500,
+  "buy": 18000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3559,7 +3541,7 @@
   "name": "SONY WF-1000XM6 BZ ブラック",
   "sub": "",
   "jan": "4548736171763",
-  "buy": 33000,
+  "buy": 32500,
   "buy_used": null,
   "remarks": ""
  },
@@ -3577,7 +3559,7 @@
   "name": "SONY WF-1000XM5 [ブラック]",
   "sub": "",
   "jan": "4548736143470",
-  "buy": 19000,
+  "buy": 18500,
   "buy_used": null,
   "remarks": "店舗シールあり減額2000円"
  },
@@ -3586,7 +3568,7 @@
   "name": "SONY WF-1000XM5 [プラチナシルバー]",
   "sub": "",
   "jan": "4548736143531",
-  "buy": 19000,
+  "buy": 18500,
   "buy_used": null,
   "remarks": "店舗シールあり減額2000円"
  },
@@ -3595,7 +3577,7 @@
   "name": "SONY WF-1000XM5 (P) [スモーキーピンク]",
   "sub": "",
   "jan": "4548736163614",
-  "buy": 19000,
+  "buy": 18500,
   "buy_used": null,
   "remarks": "店舗シールあり減額2000円"
  },
@@ -3640,7 +3622,7 @@
   "name": "Panasonic Technics EAH-AZ100-N シャンパンゴールド",
   "sub": "",
   "jan": "4549980975312",
-  "buy": 26000,
+  "buy": 25500,
   "buy_used": null,
   "remarks": ""
  },
@@ -3649,7 +3631,7 @@
   "name": "Panasonic Technics EAH-AZ100-S シルバー",
   "sub": "",
   "jan": "4549980797297",
-  "buy": 26000,
+  "buy": 25500,
   "buy_used": null,
   "remarks": ""
  },
@@ -3658,7 +3640,7 @@
   "name": "Panasonic Technics EAH-AZ100-K ブラック",
   "sub": "",
   "jan": "4549980797280",
-  "buy": 26000,
+  "buy": 25000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3739,7 +3721,16 @@
   "name": "Amazon Kindle 16GB ウベパープル 2026年発売",
   "sub": "",
   "jan": "840414689626",
-  "buy": 25200,
+  "buy": 25300,
+  "buy_used": null,
+  "remarks": "アカウント登録済みは買取不可"
+ },
+ {
+  "id": "S013978",
+  "name": "Amazon Kindle 16GB グラファイト 2026年発売",
+  "sub": "",
+  "jan": "840414601390",
+  "buy": 25300,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3748,7 +3739,7 @@
   "name": "Amazon Kindle 32GB アルペンスカイブルー 2026年発売",
   "sub": "",
   "jan": "0840414603783",
-  "buy": 28500,
+  "buy": 29000,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3757,7 +3748,7 @@
   "name": "Amazon Kindle 32GB シーグラスグリーン 2026年発売",
   "sub": "",
   "jan": "0840414659148",
-  "buy": 28500,
+  "buy": 29000,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3802,7 +3793,7 @@
   "name": "New Kindle 16GB ブラック 2024年発売",
   "sub": "",
   "jan": "0840414617858",
-  "buy": 16000,
+  "buy": 16500,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3811,7 +3802,7 @@
   "name": "New Kindle Paperwhite 16GB ブラック 2024年発売",
   "sub": "",
   "jan": "0840268942847",
-  "buy": 22500,
+  "buy": 23000,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3820,7 +3811,7 @@
   "name": "New Kindle Paperwhite シグニチャーエディション 32GB メタリックジェード",
   "sub": "2024年発売",
   "jan": "0840268918132",
-  "buy": 28500,
+  "buy": 29000,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -4018,7 +4009,7 @@
   "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
   "sub": "",
   "jan": "0850049670302",
-  "buy": 25800,
+  "buy": 26500,
   "buy_used": null,
   "remarks": "来店+200\r\n新品未開封、アカウント紐づけ解除品のみ買取"
  },
@@ -4185,74 +4176,11 @@
   "remarks": ""
  },
  {
-  "id": "S010877",
-  "name": "象印　炎舞炊き NW-NB10-WA [ホワイト]",
-  "sub": "",
-  "jan": "4974305230416",
-  "buy": 61000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S010878",
-  "name": "象印 炎舞炊き NW-NB10-BZ [スレートブラック]",
-  "sub": "",
-  "jan": "4974305230393",
-  "buy": 60500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S010881",
-  "name": "象印 炎舞炊き NX-AA10-BZ [黒]",
-  "sub": "",
-  "jan": "4974305230355",
-  "buy": 89000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S010907",
-  "name": "象印 豪熱大火力 NW-YC10-BZ [スレートブラック]",
-  "sub": "",
-  "jan": "4974305230478",
-  "buy": 27000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S010908",
-  "name": "象印 豪熱大火力 NW-YC10-WA [ホワイト]",
-  "sub": "",
-  "jan": "4974305230492",
-  "buy": 22500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011694",
-  "name": "象印 豪熱大火力 NW-BB10-BZ [スレートブラック]",
-  "sub": "",
-  "jan": "4974305230447",
-  "buy": 29000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011695",
-  "name": "象印 豪熱大火力 NW-BB10-WA [ホワイト]",
-  "sub": "",
-  "jan": "4974305230461",
-  "buy": 31000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S013357",
   "name": "象印 炎舞炊き NX-AB10-BZ [黒]",
   "sub": "",
   "jan": "4974305232182",
-  "buy": 89000,
+  "buy": 92000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4261,7 +4189,7 @@
   "name": "象印 炎舞炊き NX-AB10-WZ [白]",
   "sub": "",
   "jan": "4974305232199",
-  "buy": 91000,
+  "buy": 92000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4297,7 +4225,7 @@
   "name": "Panasonic ES-PV6A-K [マーブルブラック]",
   "sub": "",
   "jan": "4549980711989",
-  "buy": 28500,
+  "buy": 29500,
   "buy_used": null,
   "remarks": ""
  },
@@ -4333,25 +4261,7 @@
   "name": "ブラウン シリーズ9 Sport+ 9350cc [ブラック]",
   "sub": "",
   "jan": "4987176283986",
-  "buy": 23000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S007911",
-  "name": "パナソニック ラムダッシュPRO ES-L650D-K [クラフトブラック]",
-  "sub": "",
-  "jan": "4549980852392",
-  "buy": 33000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011664",
-  "name": "パナソニック ラムダッシュPRO 5 ES-L571U-S [チタンシルバー]",
-  "sub": "",
-  "jan": "4549980979952",
-  "buy": 24000,
+  "buy": 23500,
   "buy_used": null,
   "remarks": ""
  },
@@ -4360,16 +4270,7 @@
   "name": "パナソニック ラムダッシュ ES-LVFX-K [ブラック]",
   "sub": "",
   "jan": "4549980997970",
-  "buy": 15000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011703",
-  "name": "パナソニック ラムダッシュ 3 ES-L321W-K [ブラック]",
-  "sub": "",
-  "jan": "4549980980040",
-  "buy": 6000,
+  "buy": 14500,
   "buy_used": null,
   "remarks": ""
  },
@@ -4379,33 +4280,6 @@
   "sub": "",
   "jan": "4549980997963",
   "buy": 16500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011739",
-  "name": "パナソニック ラムダッシュPRO 5 ES-L571D-K [マットブラック]",
-  "sub": "",
-  "jan": "4549980979969",
-  "buy": 23500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011738",
-  "name": "パナソニック ラムダッシュPRO 5 ES-L551U-S [チタンシルバー]",
-  "sub": "",
-  "jan": "4549980979976",
-  "buy": 19000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011737",
-  "name": "パナソニック ラムダッシュPRO 5 ES-L551D-K [マットブラック]",
-  "sub": "",
-  "jan": "4549980979983",
-  "buy": 18000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4423,16 +4297,7 @@
   "name": "パナソニック ラムダッシュ 3 ES-L322D-A [ダークネイビー]",
   "sub": "",
   "jan": "4550719178317",
-  "buy": 7000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011420",
-  "name": "パナソニック プライベート・ビエラ UN-15LD12H",
-  "sub": "",
-  "jan": "4549980721377",
-  "buy": 66000,
+  "buy": 6000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4603,7 +4468,7 @@
   "name": "コムテック ZDR-550D",
   "sub": "",
   "jan": "4952040150725",
-  "buy": 17500,
+  "buy": 16000,
   "buy_used": null,
   "remarks": ""
  },
@@ -5035,7 +4900,7 @@
   "name": "牧場物語 Let's 風のグランドバザール/Switch 2",
   "sub": "",
   "jan": "4535506303950",
-  "buy": 5000,
+  "buy": 4000,
   "buy_used": 2700,
   "remarks": "中古外箱なし-1000"
  },
@@ -8347,7 +8212,7 @@
   "name": "New Kindle Paperwhite シグニチャーエディション 32GB メタリックブラック",
   "sub": "2024年発売",
   "jan": "0840268929282",
-  "buy": 28500,
+  "buy": 29000,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -8365,7 +8230,7 @@
   "name": "ガーミン Forerunner 265 010-02810-41 [White]",
   "sub": "",
   "jan": "753759318581",
-  "buy": 42000,
+  "buy": 41000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8374,7 +8239,7 @@
   "name": "ガーミン Forerunner 265 010-02810-42 [Aqua]",
   "sub": "",
   "jan": "0753759318598",
-  "buy": 42000,
+  "buy": 41000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8383,7 +8248,7 @@
   "name": "ガーミン Forerunner 265S 010-02810-43 [Black]",
   "sub": "",
   "jan": "753759318604",
-  "buy": 43000,
+  "buy": 41000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8392,7 +8257,7 @@
   "name": "ガーミン Forerunner 265 010-02810-40 [Black]",
   "sub": "",
   "jan": "753759318574",
-  "buy": 42000,
+  "buy": 41000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8437,7 +8302,7 @@
   "name": "ガーミン Forerunner 965 010-02809-60 [Black]",
   "sub": "",
   "jan": "753759318369",
-  "buy": 59500,
+  "buy": 56500,
   "buy_used": null,
   "remarks": ""
  },
@@ -8599,7 +8464,7 @@
   "name": "ガーミン vivoactive 6 010-02985-30 [Black/Slate]",
   "sub": "",
   "jan": "753759352103",
-  "buy": 37500,
+  "buy": 34500,
   "buy_used": null,
   "remarks": ""
  },
@@ -9625,7 +9490,7 @@
   "name": "SHARP KN-HW16G-W [ホワイト系]",
   "sub": "",
   "jan": "4974019190754",
-  "buy": 31000,
+  "buy": 30000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9639,20 +9504,11 @@
   "remarks": "捺印なし"
  },
  {
-  "id": "S005121",
-  "name": "SHARP KN-HW16G-B [ブラック系]",
-  "sub": "",
-  "jan": "4974019190747",
-  "buy": 35500,
-  "buy_used": null,
-  "remarks": "印なし"
- },
- {
   "id": "S008528",
   "name": "タイガー魔法瓶 炊きたて ご泡火炊き JRI-A100-WM [マットホワイト]",
   "sub": "",
   "jan": "4904710441107",
-  "buy": 24000,
+  "buy": 25000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9661,25 +9517,7 @@
   "name": "タイガー魔法瓶 炊きたて ご泡火炊き JRI-A100-KM [マットブラック]",
   "sub": "",
   "jan": "4904710441091",
-  "buy": 24000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S008534",
-  "name": "象印 極め炊き NW-VJ10-BA [ブラック]",
-  "sub": "",
-  "jan": "4974305227232",
-  "buy": 13000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S008535",
-  "name": "象印 極め炊き NW-VJ10-WA [ホワイト]",
-  "sub": "",
-  "jan": "4974305227256",
-  "buy": 14000,
+  "buy": 25000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9720,15 +9558,6 @@
   "remarks": ""
  },
  {
-  "id": "S009273",
-  "name": "象印 極め炊き NW-BA10-WA [ホワイト]",
-  "sub": "",
-  "jan": "4974305227195",
-  "buy": 28500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S009274",
   "name": "象印 極め炊き NW-WA10-BZ [スレートブラック]",
   "sub": "",
@@ -9742,7 +9571,7 @@
   "name": "三菱電機 本炭釜 紬 NJ-BW10G-W [白真珠]",
   "sub": "",
   "jan": "4902901972102",
-  "buy": 59000,
+  "buy": 53000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9756,11 +9585,20 @@
   "remarks": ""
  },
  {
-  "id": "S008036",
-  "name": "象印 極め炊き NW-JE10",
+  "id": "S010877",
+  "name": "象印　炎舞炊き NW-NB10-WA [ホワイト]",
   "sub": "",
-  "jan": "4974305220264",
-  "buy": 23000,
+  "jan": "4974305230416",
+  "buy": 60000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S010878",
+  "name": "象印 炎舞炊き NW-NB10-BZ [スレートブラック]",
+  "sub": "",
+  "jan": "4974305230393",
+  "buy": 60500,
   "buy_used": null,
   "remarks": ""
  },
@@ -9779,6 +9617,15 @@
   "sub": "",
   "jan": "4904710443323",
   "buy": 65000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S010881",
+  "name": "象印 炎舞炊き NX-AA10-BZ [黒]",
+  "sub": "",
+  "jan": "4974305230355",
+  "buy": 89000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9810,29 +9657,29 @@
   "remarks": ""
  },
  {
-  "id": "S010885",
-  "name": "パナソニック おどり炊き SR-N310D-W [ホワイト]",
-  "sub": "",
-  "jan": "4549980895993",
-  "buy": 16500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S010886",
-  "name": "パナソニック おどり炊き SR-N310D-K [ブラック]",
-  "sub": "",
-  "jan": "4549980895979",
-  "buy": 16500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S010889",
   "name": "象印 豪熱大火力 NW-WB10-BZ [スレートブラック]",
   "sub": "",
   "jan": "4974305230423",
-  "buy": 37000,
+  "buy": 36000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S010907",
+  "name": "象印 豪熱大火力 NW-YC10-BZ [スレートブラック]",
+  "sub": "",
+  "jan": "4974305230478",
+  "buy": 26000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S010908",
+  "name": "象印 豪熱大火力 NW-YC10-WA [ホワイト]",
+  "sub": "",
+  "jan": "4974305230492",
+  "buy": 23000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9859,7 +9706,7 @@
   "name": "パナソニック おどり炊き SR-N510D-K [ブラック]",
   "sub": "",
   "jan": "4549980963494",
-  "buy": 22000,
+  "buy": 24500,
   "buy_used": null,
   "remarks": ""
  },
@@ -9868,7 +9715,7 @@
   "name": "パナソニック おどり炊き SR-N510D-W [ホワイト]",
   "sub": "",
   "jan": "4549980963500",
-  "buy": 23000,
+  "buy": 23500,
   "buy_used": null,
   "remarks": ""
  },
@@ -9900,20 +9747,11 @@
   "remarks": ""
  },
  {
-  "id": "S010917",
-  "name": "タイガー魔法瓶 炊きたて JRI-B100-K [ブラック]",
-  "sub": "",
-  "jan": "4904710441138",
-  "buy": 26000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S010918",
   "name": "タイガー魔法瓶 炊きたて ご泡火炊き JRI-C060-WO [オフホワイト]",
   "sub": "",
   "jan": "4904710443255",
-  "buy": 31500,
+  "buy": 31000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9923,24 +9761,6 @@
   "sub": "",
   "jan": "4904710443248",
   "buy": 31500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S010920",
-  "name": "タイガー魔法瓶 土鍋ご泡火炊き JRX-G060-KG [エボニーブラック]",
-  "sub": "",
-  "jan": "4904710441053",
-  "buy": 55000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S010921",
-  "name": "タイガー魔法瓶 土鍋ご泡火炊き JRX-G060-WG [アイボリーホワイト]",
-  "sub": "",
-  "jan": "4904710441060",
-  "buy": 55000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9958,7 +9778,7 @@
   "name": "タイガー魔法瓶 炊きたて ご泡火炊き JPD-G060-WG [オーガニックホワイト]",
   "sub": "",
   "jan": "4904710431603",
-  "buy": 27000,
+  "buy": 26000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9967,7 +9787,7 @@
   "name": "タイガー魔法瓶 炊きたて ご泡火炊き JPD-G060-KP [ピュアブラック]",
   "sub": "",
   "jan": "4904710431610",
-  "buy": 27000,
+  "buy": 26000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9985,7 +9805,7 @@
   "name": "象印 豪熱大火力 NW-YR10-BZ [スレートブラック]",
   "sub": "",
   "jan": "4974305228079",
-  "buy": 23000,
+  "buy": 22500,
   "buy_used": null,
   "remarks": ""
  },
@@ -10008,29 +9828,20 @@
   "remarks": ""
  },
  {
-  "id": "S011693",
-  "name": "タイガー魔法瓶 炊きたて JPV-T100-KV [モーブブラック]",
+  "id": "S011694",
+  "name": "象印 豪熱大火力 NW-BB10-BZ [スレートブラック]",
   "sub": "",
-  "jan": "4904710441183",
-  "buy": 21000,
+  "jan": "4974305230447",
+  "buy": 28500,
   "buy_used": null,
   "remarks": ""
  },
  {
-  "id": "S011696",
-  "name": "東芝 真空圧力IH RC-10MGX(K) [グランブラック]",
+  "id": "S011695",
+  "name": "象印 豪熱大火力 NW-BB10-WA [ホワイト]",
   "sub": "",
-  "jan": "4904530134333",
-  "buy": 28000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011697",
-  "name": "東芝 真空圧力IH RC-10MGX(W) [グランホワイト]",
-  "sub": "",
-  "jan": "4904530134326",
-  "buy": 28000,
+  "jan": "4974305230461",
+  "buy": 31000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10053,29 +9864,11 @@
   "remarks": ""
  },
  {
-  "id": "S011700",
-  "name": "象印 豪熱大火力 NW-WB18-BZ [スレートブラック]",
-  "sub": "",
-  "jan": "4974305230430",
-  "buy": 39000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011701",
-  "name": "象印 豪熱大火力 NW-YB18-BZ [スレートブラック]",
-  "sub": "",
-  "jan": "4974305227218",
-  "buy": 25000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S010733",
   "name": "夕イガ一魔法瓶 炊きたて JPV-C100",
   "sub": "",
   "jan": "4904710434437",
-  "buy": 17000,
+  "buy": 16000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10093,7 +9886,7 @@
   "name": "日立 ふっくら御膳 RZ-V100JM(K) [フロストブラック]",
   "sub": "",
   "jan": "4549873213705",
-  "buy": 24000,
+  "buy": 25000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10138,7 +9931,7 @@
   "name": "象印\t極め炊き NL-BY05-BA [ブラック]",
   "sub": "",
   "jan": "4974305228031",
-  "buy": 9000,
+  "buy": 8000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10156,7 +9949,7 @@
   "name": "象印 炎舞炊き NW-NB18-BZ [スレートブラック]",
   "sub": "",
   "jan": "4974305230409",
-  "buy": 61000,
+  "buy": 60000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10165,7 +9958,7 @@
   "name": "象印 STAN. NW-SB10-BA [ブラック]",
   "sub": "",
   "jan": "4974305230751",
-  "buy": 25000,
+  "buy": 25500,
   "buy_used": null,
   "remarks": ""
  },
@@ -10192,7 +9985,7 @@
   "name": "象印 炎舞炊き NW-UU07-BZ [黒]",
   "sub": "",
   "jan": "4974305231321",
-  "buy": 67000,
+  "buy": 68000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10201,7 +9994,7 @@
   "name": "ZOJIRUSHI 圧力IH炊飯ジャー NW-UU07-WZ",
   "sub": "",
   "jan": "4974305231338",
-  "buy": 67000,
+  "buy": 68000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10251,29 +10044,11 @@
   "remarks": ""
  },
  {
-  "id": "S012532",
-  "name": "パナソニック SR-KT060-K [ブラック]",
-  "sub": "",
-  "jan": "4549980451199",
-  "buy": 10000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S012533",
-  "name": "パナソニック SR-KT060-W [ホワイト]",
-  "sub": "",
-  "jan": "4549980451182",
-  "buy": 10000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S012534",
   "name": "タイガー魔法瓶 炊きたて ご泡火炊き JRI-G180-WO [オフホワイト]",
   "sub": "",
   "jan": "4904710443378",
-  "buy": 38000,
+  "buy": 36000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10282,7 +10057,7 @@
   "name": "タイガー魔法瓶 炊きたて ご泡火炊き JRI-G180-KO [オフブラック]",
   "sub": "",
   "jan": "4904710443361",
-  "buy": 38000,
+  "buy": 36000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10318,7 +10093,7 @@
   "name": "シャープ ヘルシオ ホットクック KN-HW16H-W [プレミアムホワイト]",
   "sub": "",
   "jan": "4550556130202",
-  "buy": 35000,
+  "buy": 34000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10327,7 +10102,7 @@
   "name": "タイガー魔法瓶 土鍋ご泡火炊き JRT-A100-KS [墨黒]",
   "sub": "",
   "jan": "4904710451816",
-  "buy": 87000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10345,7 +10120,7 @@
   "name": "日立 ふっくら御膳 RZ-V100JM(W) [フロストホワイト]",
   "sub": "",
   "jan": "4549873213699",
-  "buy": 24000,
+  "buy": 24500,
   "buy_used": null,
   "remarks": ""
  },
@@ -10381,7 +10156,7 @@
   "name": "象印 豪熱大火力 NW-MC07-BZ [スレートブラック]",
   "sub": "",
   "jan": "4974305231345",
-  "buy": 35000,
+  "buy": 36000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10399,7 +10174,7 @@
   "name": "象印 炎舞炊き NW-NC10-WA [ホワイト]",
   "sub": "",
   "jan": "4974305232236",
-  "buy": 63000,
+  "buy": 62000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10408,7 +10183,7 @@
   "name": "象印 炎舞炊き NW-NC10-BA [ブラック]",
   "sub": "",
   "jan": "4974305232229",
-  "buy": 63000,
+  "buy": 62000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10417,7 +10192,7 @@
   "name": "パナソニック ビストロ SR-X910E-H [ライトグレージュ]",
   "sub": "",
   "jan": "4550719164525",
-  "buy": 60000,
+  "buy": 73000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10426,7 +10201,7 @@
   "name": "パナソニック ビストロ SR-X910E-K [ブラック]",
   "sub": "",
   "jan": "4550719164518",
-  "buy": 73500,
+  "buy": 73000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10435,7 +10210,7 @@
   "name": "象印 極め炊き NV-KA10-BA [ブラック]",
   "sub": "",
   "jan": "4974305232366",
-  "buy": 16500,
+  "buy": 16000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10444,7 +10219,7 @@
   "name": "象印 極め炊き NV-KA10-WA [ホワイト]",
   "sub": "",
   "jan": "4974305232373",
-  "buy": 17000,
+  "buy": 15000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10498,7 +10273,7 @@
   "name": "三菱電機 備長炭 炭炊釜 NJ-SE06H-B [黒曜]",
   "sub": "",
   "jan": "4573637012914",
-  "buy": 15500,
+  "buy": 16000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10507,7 +10282,7 @@
   "name": "三菱電機 備長炭 炭炊釜 NJ-SE06H-W [白亜麻]",
   "sub": "",
   "jan": "4573637012907",
-  "buy": 15500,
+  "buy": 16000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10516,7 +10291,7 @@
   "name": "パナソニック おどり炊き SR-N310E-K [ブラック]",
   "sub": "",
   "jan": "4550719162651",
-  "buy": 22500,
+  "buy": 24000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10525,7 +10300,7 @@
   "name": "パナソニック おどり炊き SR-N310E-W [ホワイト]",
   "sub": "",
   "jan": "4550719162668",
-  "buy": 22500,
+  "buy": 24000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10534,7 +10309,7 @@
   "name": "パナソニック おどり炊き SR-N510E-K [ブラック]",
   "sub": "",
   "jan": "4550719160626",
-  "buy": 30000,
+  "buy": 32000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10543,7 +10318,7 @@
   "name": "パナソニック おどり炊き SR-N510E-W [ホワイト]",
   "sub": "",
   "jan": "4550719160633",
-  "buy": 30000,
+  "buy": 32000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10561,7 +10336,7 @@
   "name": "三菱電機 備長炭 炭炊釜 NJ-VS10H-B [黒曜]",
   "sub": "",
   "jan": "4573637012884",
-  "buy": 16500,
+  "buy": 15000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10570,16 +10345,7 @@
   "name": "三菱電機 備長炭 炭炊釜 NJ-VS10H-W [白亜麻]",
   "sub": "",
   "jan": "4573637012877",
-  "buy": 16000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S012536",
-  "name": "東芝 RC-10HW(W) [ホワイト]",
-  "sub": "",
-  "jan": "4904530128820",
-  "buy": 9000,
+  "buy": 15000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10588,7 +10354,7 @@
   "name": "象印 豪熱大火力 NW-QC10-BA [ブラック]",
   "sub": "",
   "jan": "4974305232342",
-  "buy": 22500,
+  "buy": 21500,
   "buy_used": null,
   "remarks": ""
  },
@@ -10597,7 +10363,7 @@
   "name": "タイガー魔法瓶 炊きたて JPF-G055-KL [スチールブラック]",
   "sub": "",
   "jan": "4904710436233",
-  "buy": 15500,
+  "buy": 16000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10606,7 +10372,7 @@
   "name": "タイガー魔法瓶 炊きたて JPF-G055-WL [スチールホワイト]",
   "sub": "",
   "jan": "4904710436240",
-  "buy": 15500,
+  "buy": 16000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10633,25 +10399,7 @@
   "name": "象印 極め炊き NL-DT10-BA [ブラック]",
   "sub": "",
   "jan": "4974305222640",
-  "buy": 8000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011896",
-  "name": "東芝 真空圧力IH RC-6MGX(K) [グランブラック]",
-  "sub": "",
-  "jan": "4904530134371",
-  "buy": 29500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011905",
-  "name": "東芝 真空圧力IH RC-6MGX(W) [グランホワイト]",
-  "sub": "",
-  "jan": "4904530134364",
-  "buy": 29500,
+  "buy": 8500,
   "buy_used": null,
   "remarks": ""
  },
@@ -10683,38 +10431,11 @@
   "remarks": ""
  },
  {
-  "id": "S003574",
-  "name": "Panasonic  ラムダッシュPRO ES-LV5J-S [シルバー]",
-  "sub": "",
-  "jan": "4549980712870",
-  "buy": 17000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S003462",
-  "name": "Panasonic ラムダッシュPRO ES-LV7H",
-  "sub": "",
-  "jan": "4549980578612",
-  "buy": 22000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S001692",
-  "name": "Panasonic  ラムダッシュ  ES-CST2T-K [黒]",
-  "sub": "",
-  "jan": "4549980502372",
-  "buy": 6000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S001738",
   "name": "PHILIPS 9000シリーズ S9985/50",
   "sub": "",
   "jan": "8710103996583",
-  "buy": 16000,
+  "buy": 20000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10728,20 +10449,11 @@
   "remarks": ""
  },
  {
-  "id": "S002063",
-  "name": "PHILIPS 5000シリーズ S5588/30",
-  "sub": "",
-  "jan": "8710103942290",
-  "buy": 7000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S004024",
   "name": "BRAUN ブラウン シリーズ9 Pro 9450cc-V",
   "sub": "",
   "jan": "4210201443339",
-  "buy": 23000,
+  "buy": 26000,
   "buy_used": null,
   "remarks": "未開封のみ"
  },
@@ -10791,65 +10503,11 @@
   "remarks": ""
  },
  {
-  "id": "S008609",
-  "name": "パナソニック ラムダッシュPRO ES-L550D-K [黒]",
-  "sub": "",
-  "jan": "4549980852446",
-  "buy": 15000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S008611",
-  "name": "パナソニック ラムダッシュ ES-L320W-K [黒]",
-  "sub": "",
-  "jan": "4549980800874",
-  "buy": 6500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S008613",
-  "name": "パナソニック ラムダッシュPRO ES-L570D-K [黒]",
-  "sub": "",
-  "jan": "4549980852422",
-  "buy": 19000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S008614",
-  "name": "パナソニック ラムダッシュPRO ES-L570W-S [シルバー]",
-  "sub": "",
-  "jan": "4549980852415",
-  "buy": 23500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S007852",
-  "name": "パナソニック ラムダッシュPRO ES-L550U-S [シルバー]",
-  "sub": "",
-  "jan": "4549980852439",
-  "buy": 16500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S008615",
   "name": "パナソニック ラムダッシュPRO ES-L580U-S [シルバー]",
   "sub": "",
   "jan": "4549980852408",
   "buy": 23000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S008616",
-  "name": "ブラウン シリーズ9 Pro+ 9556cc-V [メタリックシルバー]",
-  "sub": "",
-  "jan": "4987176266927",
-  "buy": 28500,
   "buy_used": null,
   "remarks": ""
  },
@@ -10885,25 +10543,7 @@
   "name": "パナソニック ラムダッシュPRO ES-L650U-K [クラフトブラック]",
   "sub": "",
   "jan": "4549980852385",
-  "buy": 34500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S008729",
-  "name": "ブラウン シリーズ9 Pro+ 9587cc [マットシルバー]",
-  "sub": "",
-  "jan": "4987176165763",
-  "buy": 36500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S008733",
-  "name": "ブラウン シリーズ9 Pro 9487cc-V",
-  "sub": "",
-  "jan": "4210201440598",
-  "buy": 22500,
+  "buy": 34000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10912,7 +10552,7 @@
   "name": "フィリップス 5000Xシリーズ X5006/05 [アクアブルー/ブラック]",
   "sub": "",
   "jan": "8720689004671",
-  "buy": 5500,
+  "buy": 7500,
   "buy_used": null,
   "remarks": ""
  },
@@ -10921,7 +10561,7 @@
   "name": "パナソニック ラムダッシュ パームイン LITE ES-P330U-A",
   "sub": "[ディープネイビー]",
   "jan": "4549980885529",
-  "buy": 14800,
+  "buy": 15000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10930,7 +10570,7 @@
   "name": "パナソニック ラムダッシュ パームイン LITE ES-P330U-B",
   "sub": "[スモーキーブルー]",
   "jan": "4549980885536",
-  "buy": 14800,
+  "buy": 15000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10939,16 +10579,34 @@
   "name": "パナソニック ラムダッシュPRO 6 ES-L690U-K [クラフトブラック]",
   "sub": "",
   "jan": "4549980852361",
-  "buy": 50000,
+  "buy": 48000,
   "buy_used": null,
   "remarks": ""
  },
  {
-  "id": "S010868",
-  "name": "ブラウン シリーズ9 Pro+ 9587cc-V [マットシルバー]",
+  "id": "S007911",
+  "name": "パナソニック ラムダッシュPRO ES-L650D-K [クラフトブラック]",
   "sub": "",
-  "jan": "4987176266897",
-  "buy": 35000,
+  "jan": "4549980852392",
+  "buy": 33000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S011664",
+  "name": "パナソニック ラムダッシュPRO 5 ES-L571U-S [チタンシルバー]",
+  "sub": "",
+  "jan": "4549980979952",
+  "buy": 25000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S011703",
+  "name": "パナソニック ラムダッシュ 3 ES-L321W-K [ブラック]",
+  "sub": "",
+  "jan": "4549980980040",
+  "buy": 6000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10962,11 +10620,38 @@
   "remarks": ""
  },
  {
+  "id": "S011739",
+  "name": "パナソニック ラムダッシュPRO 5 ES-L571D-K [マットブラック]",
+  "sub": "",
+  "jan": "4549980979969",
+  "buy": 24500,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S011738",
+  "name": "パナソニック ラムダッシュPRO 5 ES-L551U-S [チタンシルバー]",
+  "sub": "",
+  "jan": "4549980979976",
+  "buy": 19000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S011737",
+  "name": "パナソニック ラムダッシュPRO 5 ES-L551D-K [マットブラック]",
+  "sub": "",
+  "jan": "4549980979983",
+  "buy": 19000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
   "id": "S011741",
   "name": "パナソニック ラムダッシュ 3 ES-L381W-N [ブラウンゴールド]",
   "sub": "",
   "jan": "4549980979990",
-  "buy": 12500,
+  "buy": 12000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10975,7 +10660,7 @@
   "name": "パナソニック ラムダッシュ 3 ES-L361D-S [シャンパンシルバー]",
   "sub": "",
   "jan": "4549980980019",
-  "buy": 12000,
+  "buy": 11000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11002,7 +10687,7 @@
   "name": "パナソニック ラムダッシュ パームイン 70th ES-PV70-N [金]",
   "sub": "",
   "jan": "4549980961896",
-  "buy": 29000,
+  "buy": 32000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11020,7 +10705,7 @@
   "name": "パナソニック ラムダッシュ パームイン 70th ES-PV70-V [紫]",
   "sub": "",
   "jan": "4549980961919",
-  "buy": 28000,
+  "buy": 30000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11056,16 +10741,7 @@
   "name": "パナソニック ラムダッシュ 3 ES-L361W-A [ティールブルー]",
   "sub": "",
   "jan": "4549980980002",
-  "buy": 12000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S012580",
-  "name": "パナソニック ラムダッシュ 3 ES-L341D-R [レッド]",
-  "sub": "",
-  "jan": "4549980980033",
-  "buy": 8000,
+  "buy": 11500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11074,7 +10750,7 @@
   "name": "ブラウン シリーズ9 Pro+ 9617s [マットシルバー]",
   "sub": "",
   "jan": "4987176269867",
-  "buy": 29000,
+  "buy": 30000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11101,7 +10777,7 @@
   "name": "マクセルイズミ everedge IZF-E863W-K [ブラックニッケル]",
   "sub": "",
   "jan": "4906274014933",
-  "buy": 13000,
+  "buy": 15000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11111,15 +10787,6 @@
   "sub": "",
   "jan": "4981747086204",
   "buy": 6500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S013355",
-  "name": "ブラウン シリーズ7 71-N1500s-BSP [ブラック]",
-  "sub": "",
-  "jan": "4987176333254",
-  "buy": 13000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11137,7 +10804,7 @@
   "name": "マクセルイズミ everedge IZF-E863R-S [シルバー]",
   "sub": "",
   "jan": "4906274014926",
-  "buy": 11500,
+  "buy": 12500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11164,7 +10831,7 @@
   "name": "パナソニック ラムダッシュ パームイン PRO ES-P690U-S [メタルシルバー]",
   "sub": "",
   "jan": "4550719178386",
-  "buy": 67000,
+  "buy": 66000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11173,7 +10840,7 @@
   "name": "ブラウン シリーズ5 53-B12000S [アズールブルー]",
   "sub": "",
   "jan": "4987176328809",
-  "buy": 6500,
+  "buy": 6000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11182,7 +10849,7 @@
   "name": "ブラウン NEVO 11010C [グラファイトダスク]",
   "sub": "",
   "jan": "4987176325181",
-  "buy": 56500,
+  "buy": 55500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11191,7 +10858,7 @@
   "name": "パナソニック ラムダッシュ パームイン ES-P530U-K [マットブラック]",
   "sub": "",
   "jan": "4550719178447",
-  "buy": 25000,
+  "buy": 25500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11209,7 +10876,7 @@
   "name": "ブラウン シリーズ3 310s",
   "sub": "",
   "jan": "4210201163473",
-  "buy": 2300,
+  "buy": 2500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11241,20 +10908,11 @@
   "remarks": ""
  },
  {
-  "id": "S013693",
-  "name": "ブラウン シリーズ9 Pro+ 9551cc-V [マットブラック]",
-  "sub": "",
-  "jan": "4987176266859",
-  "buy": 28500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S013694",
   "name": "パナソニック ラムダッシュ 3 ES-L342W-K [ブラック]",
   "sub": "",
   "jan": "4550719178287",
-  "buy": 10000,
+  "buy": 9500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11335,7 +10993,7 @@
   "name": "パナソニック ラムダッシュ 3 ES-L362D-S [シャンパンシルバー]",
   "sub": "",
   "jan": "4550719178270",
-  "buy": 13000,
+  "buy": 12500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11345,15 +11003,6 @@
   "sub": "",
   "jan": "4987176325228",
   "buy": 55000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S013836",
-  "name": "ブラウン NEVO 11010C [グラファイトダスク]",
-  "sub": "",
-  "jan": "4987176325181",
-  "buy": 56500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11371,7 +11020,7 @@
   "name": "フィリップス 3000Xシリーズ X3052/00 [ダークフォレストグリーン]",
   "sub": "",
   "jan": "8720689024570",
-  "buy": 4500,
+  "buy": 4000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11380,7 +11029,7 @@
   "name": "フィリップス 9000シリーズ S9980/30 [アドリアブルー]",
   "sub": "",
   "jan": "8720689027922",
-  "buy": 15500,
+  "buy": 14500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11407,7 +11056,7 @@
   "name": "ブラウン シリーズ7 72-G7500cc [グレー]",
   "sub": "",
   "jan": "4987176180124",
-  "buy": 14500,
+  "buy": 14000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11416,7 +11065,7 @@
   "name": "パナソニック ラムダッシュ 3 ES-L342D-R [レッド]",
   "sub": "",
   "jan": "4550719178294",
-  "buy": 10000,
+  "buy": 9500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11439,20 +11088,11 @@
   "remarks": ""
  },
  {
-  "id": "S013844",
-  "name": "パナソニック ラムダッシュ 3 ES-L381W-N [ブラウンゴールド]",
-  "sub": "",
-  "jan": "4549980979990",
-  "buy": 12500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S013845",
   "name": "ブラウン シリーズ9 Pro+ 9537s [マットシルバー]",
   "sub": "",
   "jan": "4987176165671",
-  "buy": 25500,
+  "buy": 24000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11461,7 +11101,7 @@
   "name": "ブラウン シリーズ5 52-B7200cc [ブルー]",
   "sub": "",
   "jan": "4987176180278",
-  "buy": 10000,
+  "buy": 10500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11470,7 +11110,7 @@
   "name": "パナソニック ラムダッシュPRO 5 ES-L552D-K [マットブラック]",
   "sub": "",
   "jan": "4550719178072",
-  "buy": 24000,
+  "buy": 24500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11479,34 +11119,7 @@
   "name": "パナソニック ラムダッシュPRO 5 ES-L552U-S [チタンシルバー]",
   "sub": "",
   "jan": "4550719178065",
-  "buy": 24000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S002890",
-  "name": "Panasonic プライベート・ビエラ UN-10L11",
-  "sub": "",
-  "jan": "4549980549551",
-  "buy": 34000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S002891",
-  "name": "Panasonic プライベート・ビエラ UN-19FB10H",
-  "sub": "",
-  "jan": "4549980549575",
-  "buy": 39000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S012999",
-  "name": "パナソニック プライベート・ビエラ UN-19F10",
-  "sub": "",
-  "jan": "4549980427705",
-  "buy": 26500,
+  "buy": 24500,
   "buy_used": null,
   "remarks": ""
  },
