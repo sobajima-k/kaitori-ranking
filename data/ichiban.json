@@ -18,15 +18,6 @@
   "remarks": ""
  },
  {
-  "id": "S011790",
-  "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトパープル/ライトグリーン BEE-A-JABAB",
-  "sub": "",
-  "jan": "4902370553871",
-  "buy": 8400,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S001295",
   "name": "Nintendo Switch Lite グレー",
   "sub": "",
@@ -36,29 +27,29 @@
   "remarks": "来店+100"
  },
  {
-  "id": "S014105",
-  "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
-  "sub": "",
-  "jan": "4948872417525",
-  "buy": 15000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S011198",
   "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
   "sub": "",
   "jan": "4948872417419",
-  "buy": 52600,
+  "buy": 53300,
   "buy_used": null,
-  "remarks": "来店+300、\r\n【シリアル番号の確認方法】\r\n◆ 製造年（6桁目）： 「5」→ 2025年製 ／ 「6」→ 2026年製\r\n◆ 製造月（7桁目）： 「1」～「9」→ 1月～9月製 ／ 「A」→ 10月製 ／ 「B」→ 11月製 ／ 「C」→ 12月製"
+  "remarks": "来店+300"
+ },
+ {
+  "id": "S014169",
+  "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
+  "sub": "",
+  "jan": "4948872418249",
+  "buy": 53300,
+  "buy_used": null,
+  "remarks": "来店+300"
  },
  {
   "id": "S011642",
   "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
   "sub": "",
   "jan": "4948872417075",
-  "buy": 239700,
+  "buy": 241200,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -67,7 +58,7 @@
   "name": "PlayStation 5 slim CFI-2000A01",
   "sub": "",
   "jan": "4948872415934",
-  "buy": 126500,
+  "buy": 127500,
   "buy_used": null,
   "remarks": "来店 +300"
  },
@@ -85,7 +76,7 @@
   "name": "Xbox series x",
   "sub": "",
   "jan": "4549576275383",
-  "buy": 126500,
+  "buy": 127300,
   "buy_used": null,
   "remarks": "来店+200\r\nJAN:4549576161617同額"
  },
@@ -97,15 +88,6 @@
   "buy": 92500,
   "buy_used": null,
   "remarks": "来店+200"
- },
- {
-  "id": "S005419",
-  "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
-  "sub": "",
-  "jan": "4547410377224",
-  "buy": 1140,
-  "buy_used": null,
-  "remarks": "使用期限残り16ヶ月以上"
  },
  {
   "id": "S002670",
@@ -216,6 +198,15 @@
   "remarks": ""
  },
  {
+  "id": "S011790",
+  "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトパープル/ライトグリーン BEE-A-JABAB",
+  "sub": "",
+  "jan": "4902370553871",
+  "buy": 8400,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
   "id": "S010150",
   "name": "Nintendo Switch Joy-Con 2 (L) ライトブルー",
   "sub": "",
@@ -265,7 +256,7 @@
   "name": "Nintendo Switch (有機ELモデル) ホワイト",
   "sub": "",
   "jan": "4902370548495",
-  "buy": 42500,
+  "buy": 42300,
   "buy_used": null,
   "remarks": ""
  },
@@ -364,7 +355,7 @@
   "name": "Nintendo Switch Lite コーラル",
   "sub": "",
   "jan": "4902370545302",
-  "buy": 29800,
+  "buy": 29900,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -486,6 +477,15 @@
   "remarks": ""
  },
  {
+  "id": "S014105",
+  "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
+  "sub": "",
+  "jan": "4948872417525",
+  "buy": 15500,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
   "id": "S013549",
   "name": "PlayStation 5 デジタル・エディション \"Marvel’s Wolverine\" バトルイエロー リミテッドエディション CFIJ-10033",
   "sub": "",
@@ -513,20 +513,11 @@
   "remarks": ""
  },
  {
-  "id": "S014169",
-  "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
-  "sub": "",
-  "jan": "4948872418249",
-  "buy": 52600,
-  "buy_used": null,
-  "remarks": "来店+300"
- },
- {
   "id": "S010887",
   "name": "PlayStation 5 Ghost of Yoteiゴールド リミテッドエディション CFIJ-10029",
   "sub": "",
   "jan": "4948872850391",
-  "buy": 126500,
+  "buy": 127500,
   "buy_used": null,
   "remarks": "来店＋300"
  },
@@ -535,7 +526,7 @@
   "name": "PlayStation 5 Pro CFI-7000B01 2TB",
   "sub": "",
   "jan": "4948872416320",
-  "buy": 239700,
+  "buy": 241200,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -553,7 +544,7 @@
   "name": "PlayStation 5 デジタル・エディション slim CFI-2000B01",
   "sub": "",
   "jan": "4948872415910",
-  "buy": 118700,
+  "buy": 120000,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -571,7 +562,7 @@
   "name": "PlayStation 5 DualSense  slim ダブルパック CFIJ-10018",
   "sub": "",
   "jan": "4948872016940",
-  "buy": 128500,
+  "buy": 129500,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -580,7 +571,7 @@
   "name": "PlayStation 5 デジタル・エディション DualSense  slim CFIJ-10019",
   "sub": "ダブルパック",
   "jan": "4948872016957",
-  "buy": 121000,
+  "buy": 122000,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -967,7 +958,7 @@
   "name": "Xbox Series X デジタル エディション 1TB ロボット ホワイト　EP2-00708",
   "sub": "",
   "jan": "4549576247038",
-  "buy": 116500,
+  "buy": 118300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -985,7 +976,7 @@
   "name": "Xbox Series S 512GB EP2-10065",
   "sub": "",
   "jan": "4549576250632",
-  "buy": 80300,
+  "buy": 80800,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -994,7 +985,7 @@
   "name": "Xbox series s",
   "sub": "",
   "jan": "4549576167718",
-  "buy": 80300,
+  "buy": 80800,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -1120,7 +1111,7 @@
   "name": "Steam Machine 2TB",
   "sub": "",
   "jan": "0814585023503",
-  "buy": 260000,
+  "buy": 240000,
   "buy_used": null,
   "remarks": "未開封"
  },
@@ -1129,7 +1120,7 @@
   "name": "Steam Machine 2TB + Steam Controller",
   "sub": "",
   "jan": "0814585023527",
-  "buy": 280000,
+  "buy": 255000,
   "buy_used": null,
   "remarks": "未開封"
  },
@@ -1138,7 +1129,7 @@
   "name": "Steam Controller",
   "sub": "",
   "jan": "0814585022803",
-  "buy": 21600,
+  "buy": 21000,
   "buy_used": null,
   "remarks": "未開封"
  },
@@ -1615,7 +1606,7 @@
   "name": "スーパーマリオパーティ",
   "sub": "",
   "jan": "4902370540437",
-  "buy": 4300,
+  "buy": 4000,
   "buy_used": 1700,
   "remarks": "中古外箱なし-1000"
  },
@@ -1906,6 +1897,15 @@
   "buy": 20500,
   "buy_used": null,
   "remarks": ""
+ },
+ {
+  "id": "S005419",
+  "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
+  "sub": "",
+  "jan": "4547410377224",
+  "buy": 1150,
+  "buy_used": null,
+  "remarks": "使用期限残り16ヶ月以上"
  },
  {
   "id": "S009536",
@@ -2335,7 +2335,7 @@
   "name": "Nikon Z50II ダブルズームキット",
   "sub": "",
   "jan": "4960759916921",
-  "buy": 155000,
+  "buy": 150000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -2380,7 +2380,7 @@
   "name": "Nikon Z 5 ボディ",
   "sub": "",
   "jan": "4960759904485",
-  "buy": 116000,
+  "buy": 113000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -3037,7 +3037,7 @@
   "name": "Insta360 X5 ブラック",
   "sub": "",
   "jan": "6977644762387",
-  "buy": 51000,
+  "buy": 50000,
   "buy_used": null,
   "remarks": "日本国内正規品のみ"
  },
@@ -3757,7 +3757,7 @@
   "name": "Amazon Kindle Paperwhite 16GB グラファイト 2026年発売",
   "sub": "",
   "jan": "0840268907280",
-  "buy": 36000,
+  "buy": 34500,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3784,7 +3784,7 @@
   "name": "New Kindle 16GB マッチャ 2024年発売",
   "sub": "",
   "jan": "0840414673731",
-  "buy": 16000,
+  "buy": 17200,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3793,7 +3793,7 @@
   "name": "New Kindle 16GB ブラック 2024年発売",
   "sub": "",
   "jan": "0840414617858",
-  "buy": 16500,
+  "buy": 17100,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3994,6 +3994,15 @@
   "buy": 32000,
   "buy_used": null,
   "remarks": ""
+ },
+ {
+  "id": "S014238",
+  "name": "Apple TV 4K 第4世代 128GB MLFF4J/A",
+  "sub": "",
+  "jan": "4549995743371",
+  "buy": 45000,
+  "buy_used": null,
+  "remarks": "保証開始-3000"
  },
  {
   "id": "S013251",
@@ -4270,7 +4279,7 @@
   "name": "パナソニック ラムダッシュ ES-LVFX-K [ブラック]",
   "sub": "",
   "jan": "4549980997970",
-  "buy": 14500,
+  "buy": 14000,
   "buy_used": null,
   "remarks": ""
  },
