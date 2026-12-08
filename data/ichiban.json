@@ -22,7 +22,7 @@
   "name": "Nintendo Switch Lite グレー",
   "sub": "",
   "jan": "4902370542929",
-  "buy": 29500,
+  "buy": 28500,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -31,7 +31,7 @@
   "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
   "sub": "",
   "jan": "4948872417419",
-  "buy": 53300,
+  "buy": 53700,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -40,7 +40,7 @@
   "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
   "sub": "",
   "jan": "4948872418249",
-  "buy": 53300,
+  "buy": 53700,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -49,18 +49,9 @@
   "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
   "sub": "",
   "jan": "4948872417075",
-  "buy": 241200,
+  "buy": 242700,
   "buy_used": null,
   "remarks": "来店+300"
- },
- {
-  "id": "S004555",
-  "name": "PlayStation 5 slim CFI-2000A01",
-  "sub": "",
-  "jan": "4948872415934",
-  "buy": 127500,
-  "buy_used": null,
-  "remarks": "来店 +300"
  },
  {
   "id": "S004942",
@@ -72,13 +63,13 @@
   "remarks": ""
  },
  {
-  "id": "S000998",
-  "name": "Xbox series x",
+  "id": "S002914",
+  "name": "PlayStation VR2 CFIJ-17000",
   "sub": "",
-  "jan": "4549576275383",
-  "buy": 127300,
+  "jan": "4948872016490",
+  "buy": 47300,
   "buy_used": null,
-  "remarks": "来店+200\r\nJAN:4549576161617同額"
+  "remarks": "来店+200"
  },
  {
   "id": "S004376",
@@ -94,18 +85,18 @@
   "name": "Canon PowerShot SX740 HS シルバー",
   "sub": "",
   "jan": "4549292119060",
-  "buy": 71000,
+  "buy": 69000,
   "buy_used": null,
-  "remarks": "来店+500\r\n印あり-2000"
+  "remarks": "印あり-1000"
  },
  {
-  "id": "S003261",
-  "name": "CANON PowerShot SX740 HS ブラック",
+  "id": "S013977",
+  "name": "Amazon Kindle 16GB ウベパープル 2026年発売",
   "sub": "",
-  "jan": "4549292119008",
-  "buy": 75000,
+  "jan": "840414689626",
+  "buy": 25400,
   "buy_used": null,
-  "remarks": "印あり-2000"
+  "remarks": "アカウント登録済みは買取不可"
  },
  {
   "id": "S013813",
@@ -184,7 +175,7 @@
   "name": "Nintendo Switch Joy-Con 2 (L)/(R)  ブルー/ライトイエロー BEE-A-JACAC",
   "sub": "",
   "jan": "4902370554205",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": ""
  },
@@ -193,7 +184,7 @@
   "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトブルー/ライトレッド BEE-A-JAAAA",
   "sub": "",
   "jan": "4902370552744",
-  "buy": 8200,
+  "buy": 8400,
   "buy_used": null,
   "remarks": ""
  },
@@ -229,7 +220,7 @@
   "name": "SanDisk microSD Express Card 256GB for Nintendo Switch 2",
   "sub": "",
   "jan": "4523052030185",
-  "buy": 7800,
+  "buy": 7900,
   "buy_used": null,
   "remarks": ""
  },
@@ -247,7 +238,7 @@
   "name": "Nintendo Switch 2（日本語・国内専用）選べるソフト セット",
   "sub": "",
   "jan": "4902370555257",
-  "buy": 56500,
+  "buy": 55500,
   "buy_used": null,
   "remarks": "引換券なし-8000"
  },
@@ -274,7 +265,7 @@
   "name": "Nintendo Switch Joy-Con(L) ネオンブルー/(R) ネオンレッド　新型",
   "sub": "HAD-S-KABAH",
   "jan": "4902370550733",
-  "buy": 43300,
+  "buy": 41000,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -283,7 +274,7 @@
   "name": "Nintendo Switch Joy-Con(L)/(R) グレー 新型",
   "sub": "HAD-S-KAAAH",
   "jan": "4902370551198",
-  "buy": 43300,
+  "buy": 41000,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -346,7 +337,7 @@
   "name": "Nintendo Switch Lite ターコイズ",
   "sub": "",
   "jan": "4902370542943",
-  "buy": 29500,
+  "buy": 28500,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -355,7 +346,7 @@
   "name": "Nintendo Switch Lite コーラル",
   "sub": "",
   "jan": "4902370545302",
-  "buy": 29900,
+  "buy": 28500,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -364,7 +355,7 @@
   "name": "Nintendo Switch Lite イエロー",
   "sub": "",
   "jan": "4902370542936",
-  "buy": 29900,
+  "buy": 28500,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -373,7 +364,7 @@
   "name": "Nintendo Switch Lite ブルー",
   "sub": "",
   "jan": "4902370547672",
-  "buy": 29900,
+  "buy": 28500,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -454,7 +445,7 @@
   "name": "Nintendo Switch Proコントローラー",
   "sub": "",
   "jan": "4902370535730",
-  "buy": 6200,
+  "buy": 6000,
   "buy_used": null,
   "remarks": ""
  },
@@ -481,7 +472,7 @@
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
   "sub": "",
   "jan": "4948872417525",
-  "buy": 15500,
+  "buy": 16000,
   "buy_used": null,
   "remarks": ""
  },
@@ -490,7 +481,7 @@
   "name": "PlayStation 5 デジタル・エディション \"Marvel’s Wolverine\" バトルイエロー リミテッドエディション CFIJ-10033",
   "sub": "",
   "jan": "4948872850995",
-  "buy": 118900,
+  "buy": 121000,
   "buy_used": null,
   "remarks": ""
  },
@@ -508,7 +499,7 @@
   "name": "PlayStation 5 デジタル・エディション 日本語専用 DualSense ダブルパック CFIJ-10032",
   "sub": "",
   "jan": "4948872850599",
-  "buy": 58500,
+  "buy": 59500,
   "buy_used": null,
   "remarks": ""
  },
@@ -517,7 +508,7 @@
   "name": "PlayStation 5 Ghost of Yoteiゴールド リミテッドエディション CFIJ-10029",
   "sub": "",
   "jan": "4948872850391",
-  "buy": 127500,
+  "buy": 129000,
   "buy_used": null,
   "remarks": "来店＋300"
  },
@@ -526,9 +517,18 @@
   "name": "PlayStation 5 Pro CFI-7000B01 2TB",
   "sub": "",
   "jan": "4948872416320",
-  "buy": 241200,
+  "buy": 242700,
   "buy_used": null,
   "remarks": "来店+300"
+ },
+ {
+  "id": "S004555",
+  "name": "PlayStation 5 slim CFI-2000A01",
+  "sub": "",
+  "jan": "4948872415934",
+  "buy": 129000,
+  "buy_used": null,
+  "remarks": "来店 +300"
  },
  {
   "id": "S014170",
@@ -544,7 +544,7 @@
   "name": "PlayStation 5 デジタル・エディション slim CFI-2000B01",
   "sub": "",
   "jan": "4948872415910",
-  "buy": 120000,
+  "buy": 121000,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -562,7 +562,7 @@
   "name": "PlayStation 5 DualSense  slim ダブルパック CFIJ-10018",
   "sub": "",
   "jan": "4948872016940",
-  "buy": 129500,
+  "buy": 131000,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -571,7 +571,7 @@
   "name": "PlayStation 5 デジタル・エディション DualSense  slim CFIJ-10019",
   "sub": "ダブルパック",
   "jan": "4948872016957",
-  "buy": 122000,
+  "buy": 123000,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -585,20 +585,11 @@
   "remarks": ""
  },
  {
-  "id": "S002914",
-  "name": "PlayStation VR2 CFIJ-17000",
-  "sub": "",
-  "jan": "4948872016490",
-  "buy": 46800,
-  "buy_used": null,
-  "remarks": "来店+200"
- },
- {
   "id": "S002913",
   "name": "PlayStation VR2 \"Horizon Call of the Mountain\" 同梱版 CFIJ-17001",
   "sub": "",
   "jan": "4948872016612",
-  "buy": 46800,
+  "buy": 47300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -607,7 +598,7 @@
   "name": "PlayStation Portal リモートプレーヤー CFIJ-18000",
   "sub": "",
   "jan": "4948872017084",
-  "buy": 34600,
+  "buy": 34800,
   "buy_used": null,
   "remarks": ""
  },
@@ -616,7 +607,7 @@
   "name": "PlayStation Portal リモートプレーヤー ミッドナイト ブラック CFIJ-18001",
   "sub": "",
   "jan": "4948872017251",
-  "buy": 34600,
+  "buy": 34800,
   "buy_used": null,
   "remarks": ""
  },
@@ -949,7 +940,7 @@
   "name": "Xbox Series S 1TB ロボット ホワイト EP2-00650",
   "sub": "",
   "jan": "4549576246994",
-  "buy": 89300,
+  "buy": 89500,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -958,16 +949,25 @@
   "name": "Xbox Series X デジタル エディション 1TB ロボット ホワイト　EP2-00708",
   "sub": "",
   "jan": "4549576247038",
-  "buy": 118300,
+  "buy": 119500,
   "buy_used": null,
   "remarks": "来店+200"
+ },
+ {
+  "id": "S000998",
+  "name": "Xbox series x",
+  "sub": "",
+  "jan": "4549576275383",
+  "buy": 128000,
+  "buy_used": null,
+  "remarks": "来店+200\r\nJAN:4549576161617同額"
  },
  {
   "id": "S004128",
   "name": "Xbox Series S 1TB  XXU-00015",
   "sub": "",
   "jan": "4549576215563",
-  "buy": 89300,
+  "buy": 89500,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -976,7 +976,7 @@
   "name": "Xbox Series S 512GB EP2-10065",
   "sub": "",
   "jan": "4549576250632",
-  "buy": 80800,
+  "buy": 81300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -985,7 +985,7 @@
   "name": "Xbox series s",
   "sub": "",
   "jan": "4549576167718",
-  "buy": 80800,
+  "buy": 81300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -1075,7 +1075,7 @@
   "name": "Meta Quest 3S 128GB",
   "sub": "",
   "jan": "815820025238",
-  "buy": 48300,
+  "buy": 48400,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -1129,7 +1129,7 @@
   "name": "Steam Controller",
   "sub": "",
   "jan": "0814585022803",
-  "buy": 21000,
+  "buy": 20000,
   "buy_used": null,
   "remarks": "未開封"
  },
@@ -1156,7 +1156,7 @@
   "name": "Steam Deck OLED 1TB",
   "sub": "",
   "jan": "0814585022308",
-  "buy": 164800,
+  "buy": 164000,
   "buy_used": null,
   "remarks": "来店+200\r\nJAN:0814585022629同額"
  },
@@ -1174,7 +1174,7 @@
   "name": "ROG Xbox Ally X 1TB",
   "sub": "",
   "jan": "0199291152984",
-  "buy": 154500,
+  "buy": 154700,
   "buy_used": null,
   "remarks": "未開封"
  },
@@ -1183,7 +1183,7 @@
   "name": "ROG Xbox Ally 512GB",
   "sub": "",
   "jan": "0199291143319",
-  "buy": 86500,
+  "buy": 86700,
   "buy_used": null,
   "remarks": "未開封"
  },
@@ -1215,21 +1215,21 @@
   "remarks": "中古外箱なし-1000"
  },
  {
-  "id": "S013598",
-  "name": "ファイアーエムブレム 万紫千紅/Switch 2",
+  "id": "S010133",
+  "name": "ゼルダの伝説 ティアーズ オブ ザ キングダム/Switch 2",
   "sub": "",
-  "jan": "4902370554472",
-  "buy": 7800,
-  "buy_used": 4800,
+  "jan": "4902370553321",
+  "buy": 7000,
+  "buy_used": 4900,
   "remarks": "中古外箱なし-1000"
  },
  {
-  "id": "S013271",
-  "name": "スプラトゥーン レイダース/Switch 2",
+  "id": "S010134",
+  "name": "ゼルダの伝説 ブレス オブ ザ ワイルド/Switch 2",
   "sub": "",
-  "jan": "4902370554359",
-  "buy": 4800,
-  "buy_used": 2600,
+  "jan": "4902370553291",
+  "buy": 6800,
+  "buy_used": 4600,
   "remarks": "中古外箱なし-1000"
  },
  {
@@ -1242,31 +1242,13 @@
   "remarks": "中古外箱なし-1000"
  },
  {
-  "id": "S012092",
-  "name": "ぽこ あ ポケモン/Switch 2",
+  "id": "S010368",
+  "name": "ドンキーコング バナンザ /Switch 2",
   "sub": "",
-  "jan": "4521329460420",
-  "buy": 6800,
-  "buy_used": 4100,
-  "remarks": "中古外箱なし-1000"
- },
- {
-  "id": "S013340",
-  "name": "ゼノブレイド ディフィニティブエディション/Switch 2",
-  "sub": "",
-  "jan": "4902370554380",
-  "buy": 5500,
+  "jan": "4902370553413",
+  "buy": 7000,
   "buy_used": 3700,
   "remarks": "中古外箱なし-1000"
- },
- {
-  "id": "S012547",
-  "name": "プラグマタ/Switch 2",
-  "sub": "",
-  "jan": "4976219137812",
-  "buy": 5200,
-  "buy_used": 3200,
-  "remarks": "JAN:4976219138659同額\r\n中古外箱なし-1000"
  },
  {
   "id": "S010408",
@@ -1287,30 +1269,21 @@
   "remarks": "中古外箱なし-1000"
  },
  {
-  "id": "S010133",
-  "name": "ゼルダの伝説 ティアーズ オブ ザ キングダム/Switch 2",
+  "id": "S013598",
+  "name": "ファイアーエムブレム 万紫千紅/Switch 2",
   "sub": "",
-  "jan": "4902370553321",
-  "buy": 7100,
-  "buy_used": 4900,
+  "jan": "4902370554472",
+  "buy": 7800,
+  "buy_used": 4800,
   "remarks": "中古外箱なし-1000"
  },
  {
-  "id": "S010134",
-  "name": "ゼルダの伝説 ブレス オブ ザ ワイルド/Switch 2",
+  "id": "S012092",
+  "name": "ぽこ あ ポケモン/Switch 2",
   "sub": "",
-  "jan": "4902370553291",
-  "buy": 7000,
-  "buy_used": 4600,
-  "remarks": "中古外箱なし-1000"
- },
- {
-  "id": "S010368",
-  "name": "ドンキーコング バナンザ /Switch 2",
-  "sub": "",
-  "jan": "4902370553413",
-  "buy": 7000,
-  "buy_used": 3700,
+  "jan": "4521329460420",
+  "buy": 6800,
+  "buy_used": 4100,
   "remarks": "中古外箱なし-1000"
  },
  {
@@ -1323,13 +1296,31 @@
   "remarks": ""
  },
  {
-  "id": "S010132",
-  "name": "Split Fiction/Switch 2",
+  "id": "S011812",
+  "name": "あつまれ どうぶつの森 /Switch 2",
   "sub": "",
-  "jan": "4938833024800",
-  "buy": 3500,
-  "buy_used": null,
-  "remarks": ""
+  "jan": "4902370553901",
+  "buy": 5500,
+  "buy_used": 3100,
+  "remarks": "中古外箱なし-1000"
+ },
+ {
+  "id": "S010135",
+  "name": "星のカービィ ディスカバリー＋スターリーワールド/Switch 2",
+  "sub": "",
+  "jan": "4902370553383",
+  "buy": 6600,
+  "buy_used": 4600,
+  "remarks": "中古外箱なし-1000"
+ },
+ {
+  "id": "S013271",
+  "name": "スプラトゥーン レイダース/Switch 2",
+  "sub": "",
+  "jan": "4902370554359",
+  "buy": 4800,
+  "buy_used": 2600,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S010164",
@@ -1350,13 +1341,13 @@
   "remarks": "中古外箱なし-1000"
  },
  {
-  "id": "S011812",
-  "name": "あつまれ どうぶつの森 /Switch 2",
+  "id": "S010132",
+  "name": "Split Fiction/Switch 2",
   "sub": "",
-  "jan": "4902370553901",
-  "buy": 5500,
-  "buy_used": 3100,
-  "remarks": "中古外箱なし-1000"
+  "jan": "4938833024800",
+  "buy": 3500,
+  "buy_used": null,
+  "remarks": ""
  },
  {
   "id": "S012083",
@@ -1368,13 +1359,22 @@
   "remarks": "中古外箱なし-1000"
  },
  {
-  "id": "S010135",
-  "name": "星のカービィ ディスカバリー＋スターリーワールド/Switch 2",
+  "id": "S013340",
+  "name": "ゼノブレイド ディフィニティブエディション/Switch 2",
   "sub": "",
-  "jan": "4902370553383",
-  "buy": 6600,
-  "buy_used": 4600,
+  "jan": "4902370554380",
+  "buy": 5500,
+  "buy_used": 3700,
   "remarks": "中古外箱なし-1000"
+ },
+ {
+  "id": "S012553",
+  "name": "ゼノブレイドクロス ディフィニティブエディション/Switch 2",
+  "sub": "",
+  "jan": "4902370554243",
+  "buy": 5700,
+  "buy_used": null,
+  "remarks": ""
  },
  {
   "id": "S012525",
@@ -1395,15 +1395,6 @@
   "remarks": "中古外箱なし-1000"
  },
  {
-  "id": "S012553",
-  "name": "ゼノブレイドクロス ディフィニティブエディション/Switch 2",
-  "sub": "",
-  "jan": "4902370554243",
-  "buy": 5700,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S012955",
   "name": "eFootball Kick-Off！/Switch 2",
   "sub": "",
@@ -1411,6 +1402,15 @@
   "buy": 2000,
   "buy_used": null,
   "remarks": ""
+ },
+ {
+  "id": "S012547",
+  "name": "プラグマタ/Switch 2",
+  "sub": "",
+  "jan": "4976219137812",
+  "buy": 4500,
+  "buy_used": 3200,
+  "remarks": "JAN:4976219138659同額\r\n中古外箱なし-1000"
  },
  {
   "id": "S012405",
@@ -1548,15 +1548,6 @@
   "remarks": "中古外箱なし-1000"
  },
  {
-  "id": "S004871",
-  "name": "超おどる メイド イン ワリオ",
-  "sub": "",
-  "jan": "4902370551600",
-  "buy": 3600,
-  "buy_used": 1800,
-  "remarks": "中古外箱なし-1000"
- },
- {
   "id": "S001011",
   "name": "ゼルダの伝説 ブレス オブ ザ ワイルド",
   "sub": "",
@@ -1599,15 +1590,6 @@
   "jan": "4902370537789",
   "buy": 4900,
   "buy_used": 2300,
-  "remarks": "中古外箱なし-1000"
- },
- {
-  "id": "S001016",
-  "name": "スーパーマリオパーティ",
-  "sub": "",
-  "jan": "4902370540437",
-  "buy": 4000,
-  "buy_used": 1700,
   "remarks": "中古外箱なし-1000"
  },
  {
@@ -1831,7 +1813,7 @@
   "name": "instax mini 13 キャンディピンク",
   "sub": "",
   "jan": "4547410564648",
-  "buy": 10500,
+  "buy": 10600,
   "buy_used": null,
   "remarks": ""
  },
@@ -1840,7 +1822,7 @@
   "name": "instax mini 13 ドリーミーパープル",
   "sub": "",
   "jan": "4547410564679",
-  "buy": 10500,
+  "buy": 10600,
   "buy_used": null,
   "remarks": ""
  },
@@ -1849,7 +1831,7 @@
   "name": "instax mini 13 フロストブルー",
   "sub": "",
   "jan": "4547410564631",
-  "buy": 10500,
+  "buy": 10600,
   "buy_used": null,
   "remarks": ""
  },
@@ -1867,7 +1849,7 @@
   "name": "instax mini 13 クレイホワイト",
   "sub": "",
   "jan": "4547410564662",
-  "buy": 10500,
+  "buy": 10600,
   "buy_used": null,
   "remarks": ""
  },
@@ -1885,7 +1867,7 @@
   "name": "instax mini 99 チェキ シルバー",
   "sub": "",
   "jan": "4547410576467",
-  "buy": 20500,
+  "buy": 20000,
   "buy_used": null,
   "remarks": ""
  },
@@ -1894,7 +1876,7 @@
   "name": "instax mini 99 ブラック",
   "sub": "",
   "jan": "4547410529845",
-  "buy": 20500,
+  "buy": 20000,
   "buy_used": null,
   "remarks": ""
  },
@@ -1903,7 +1885,7 @@
   "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
   "sub": "",
   "jan": "4547410377224",
-  "buy": 1150,
+  "buy": 1160,
   "buy_used": null,
   "remarks": "使用期限残り16ヶ月以上"
  },
@@ -2452,7 +2434,7 @@
   "name": "CANON PowerShot G7 X Mark III ブラック",
   "sub": "",
   "jan": "4549292137743",
-  "buy": 171000,
+  "buy": 171500,
   "buy_used": null,
   "remarks": "印あり-5000"
  },
@@ -2518,6 +2500,15 @@
   "buy": 108000,
   "buy_used": null,
   "remarks": "捺印なし"
+ },
+ {
+  "id": "S003261",
+  "name": "CANON PowerShot SX740 HS ブラック",
+  "sub": "",
+  "jan": "4549292119008",
+  "buy": 75200,
+  "buy_used": null,
+  "remarks": "印あり-1000"
  },
  {
   "id": "S003558",
@@ -3037,7 +3028,7 @@
   "name": "Insta360 X5 ブラック",
   "sub": "",
   "jan": "6977644762387",
-  "buy": 50000,
+  "buy": 49000,
   "buy_used": null,
   "remarks": "日本国内正規品のみ"
  },
@@ -3541,7 +3532,7 @@
   "name": "SONY WF-1000XM6 BZ ブラック",
   "sub": "",
   "jan": "4548736171763",
-  "buy": 32500,
+  "buy": 32000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3550,7 +3541,7 @@
   "name": "SONY WF-1000XM6 SZ プラチナシルバー",
   "sub": "",
   "jan": "4548736171817",
-  "buy": 33000,
+  "buy": 32500,
   "buy_used": null,
   "remarks": ""
  },
@@ -3717,20 +3708,11 @@
   "remarks": ""
  },
  {
-  "id": "S013977",
-  "name": "Amazon Kindle 16GB ウベパープル 2026年発売",
-  "sub": "",
-  "jan": "840414689626",
-  "buy": 25300,
-  "buy_used": null,
-  "remarks": "アカウント登録済みは買取不可"
- },
- {
   "id": "S013978",
   "name": "Amazon Kindle 16GB グラファイト 2026年発売",
   "sub": "",
   "jan": "840414601390",
-  "buy": 25300,
+  "buy": 25400,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3739,7 +3721,7 @@
   "name": "Amazon Kindle 32GB アルペンスカイブルー 2026年発売",
   "sub": "",
   "jan": "0840414603783",
-  "buy": 29000,
+  "buy": 30000,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3748,7 +3730,7 @@
   "name": "Amazon Kindle 32GB シーグラスグリーン 2026年発売",
   "sub": "",
   "jan": "0840414659148",
-  "buy": 29000,
+  "buy": 30000,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3757,7 +3739,7 @@
   "name": "Amazon Kindle Paperwhite 16GB グラファイト 2026年発売",
   "sub": "",
   "jan": "0840268907280",
-  "buy": 34500,
+  "buy": 34000,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3784,7 +3766,7 @@
   "name": "New Kindle 16GB マッチャ 2024年発売",
   "sub": "",
   "jan": "0840414673731",
-  "buy": 17200,
+  "buy": 17400,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3793,7 +3775,7 @@
   "name": "New Kindle 16GB ブラック 2024年発売",
   "sub": "",
   "jan": "0840414617858",
-  "buy": 17100,
+  "buy": 17400,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3802,7 +3784,7 @@
   "name": "New Kindle Paperwhite 16GB ブラック 2024年発売",
   "sub": "",
   "jan": "0840268942847",
-  "buy": 23000,
+  "buy": 23500,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3811,7 +3793,7 @@
   "name": "New Kindle Paperwhite シグニチャーエディション 32GB メタリックジェード",
   "sub": "2024年発売",
   "jan": "0840268918132",
-  "buy": 29000,
+  "buy": 29100,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3996,15 +3978,6 @@
   "remarks": ""
  },
  {
-  "id": "S014238",
-  "name": "Apple TV 4K 第4世代 128GB MLFF4J/A",
-  "sub": "",
-  "jan": "4549995743371",
-  "buy": 45000,
-  "buy_used": null,
-  "remarks": "保証開始-3000"
- },
- {
   "id": "S013251",
   "name": "SpaceX 2534013 Starlink Standard kit V4",
   "sub": "",
@@ -4018,7 +3991,7 @@
   "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
   "sub": "",
   "jan": "0850049670302",
-  "buy": 26500,
+  "buy": 26800,
   "buy_used": null,
   "remarks": "来店+200\r\n新品未開封、アカウント紐づけ解除品のみ買取"
  },
@@ -4102,6 +4075,15 @@
   "buy": 5100,
   "buy_used": null,
   "remarks": ""
+ },
+ {
+  "id": "S014238",
+  "name": "Apple TV 4K 第4世代 128GB MLFF4J/A",
+  "sub": "",
+  "jan": "4549995743371",
+  "buy": 45000,
+  "buy_used": null,
+  "remarks": "保証開始-3000"
  },
  {
   "id": "S003435",
@@ -8221,7 +8203,7 @@
   "name": "New Kindle Paperwhite シグニチャーエディション 32GB メタリックブラック",
   "sub": "2024年発売",
   "jan": "0840268929282",
-  "buy": 29000,
+  "buy": 29100,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -12604,7 +12586,7 @@
   "name": "Echo Show 5 エコーショー5 第3世代 チャコール",
   "sub": "",
   "jan": "840080535111",
-  "buy": 6200,
+  "buy": 6300,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -12613,7 +12595,7 @@
   "name": "Echo Show 5 エコーショー5 第3世代 グレーシャーホワイト",
   "sub": "",
   "jan": "840080537337",
-  "buy": 6200,
+  "buy": 6300,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -12622,7 +12604,7 @@
   "name": "Echo Show 5 エコーショー5 第3世代 クラウドブルー",
   "sub": "",
   "jan": "840080525952",
-  "buy": 6200,
+  "buy": 6300,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
