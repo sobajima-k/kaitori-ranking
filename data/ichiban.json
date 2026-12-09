@@ -1,14 +1,5 @@
 [
  {
-  "id": "S013814",
-  "name": "Nintendo Switch 2 Proコントローラー ゼルダの伝説 40周年 アニバーサリーエディション",
-  "sub": "ディスプレイスタンド付き",
-  "jan": "4902370554564",
-  "buy": 14200,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S009806",
   "name": "Nintendo Switch 2 Proコントローラー",
   "sub": "",
@@ -16,15 +7,6 @@
   "buy": 8700,
   "buy_used": null,
   "remarks": ""
- },
- {
-  "id": "S001295",
-  "name": "Nintendo Switch Lite グレー",
-  "sub": "",
-  "jan": "4902370542929",
-  "buy": 28500,
-  "buy_used": null,
-  "remarks": "来店+100"
  },
  {
   "id": "S011198",
@@ -49,7 +31,7 @@
   "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
   "sub": "",
   "jan": "4948872417075",
-  "buy": 242700,
+  "buy": 244200,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -67,7 +49,7 @@
   "name": "PlayStation VR2 CFIJ-17000",
   "sub": "",
   "jan": "4948872016490",
-  "buy": 47300,
+  "buy": 47500,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -99,6 +81,15 @@
   "remarks": "アカウント登録済みは買取不可"
  },
  {
+  "id": "S014238",
+  "name": "Apple TV 4K 第4世代 128GB MLFF4J/A",
+  "sub": "",
+  "jan": "4549995743371",
+  "buy": 45000,
+  "buy_used": null,
+  "remarks": "保証開始-3000"
+ },
+ {
   "id": "S013813",
   "name": "Nintendo Switch 2 モンスターハンターワイルズ セット 国内版",
   "sub": "",
@@ -113,6 +104,15 @@
   "sub": "",
   "jan": "4902370554595",
   "buy": 54500,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S013814",
+  "name": "Nintendo Switch 2 Proコントローラー ゼルダの伝説 40周年 アニバーサリーエディション",
+  "sub": "ディスプレイスタンド付き",
+  "jan": "4902370554564",
+  "buy": 14200,
   "buy_used": null,
   "remarks": ""
  },
@@ -333,6 +333,15 @@
   "remarks": ""
  },
  {
+  "id": "S001295",
+  "name": "Nintendo Switch Lite グレー",
+  "sub": "",
+  "jan": "4902370542929",
+  "buy": 28500,
+  "buy_used": null,
+  "remarks": "来店+100"
+ },
+ {
   "id": "S001297",
   "name": "Nintendo Switch Lite ターコイズ",
   "sub": "",
@@ -472,7 +481,7 @@
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
   "sub": "",
   "jan": "4948872417525",
-  "buy": 16000,
+  "buy": 16200,
   "buy_used": null,
   "remarks": ""
  },
@@ -481,7 +490,7 @@
   "name": "PlayStation 5 デジタル・エディション \"Marvel’s Wolverine\" バトルイエロー リミテッドエディション CFIJ-10033",
   "sub": "",
   "jan": "4948872850995",
-  "buy": 121000,
+  "buy": 122700,
   "buy_used": null,
   "remarks": ""
  },
@@ -517,7 +526,7 @@
   "name": "PlayStation 5 Pro CFI-7000B01 2TB",
   "sub": "",
   "jan": "4948872416320",
-  "buy": 242700,
+  "buy": 244200,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -526,7 +535,7 @@
   "name": "PlayStation 5 slim CFI-2000A01",
   "sub": "",
   "jan": "4948872415934",
-  "buy": 129000,
+  "buy": 129900,
   "buy_used": null,
   "remarks": "来店 +300"
  },
@@ -544,7 +553,7 @@
   "name": "PlayStation 5 デジタル・エディション slim CFI-2000B01",
   "sub": "",
   "jan": "4948872415910",
-  "buy": 121000,
+  "buy": 122400,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -589,7 +598,7 @@
   "name": "PlayStation VR2 \"Horizon Call of the Mountain\" 同梱版 CFIJ-17001",
   "sub": "",
   "jan": "4948872016612",
-  "buy": 47300,
+  "buy": 47500,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -598,7 +607,7 @@
   "name": "PlayStation Portal リモートプレーヤー CFIJ-18000",
   "sub": "",
   "jan": "4948872017084",
-  "buy": 34800,
+  "buy": 35200,
   "buy_used": null,
   "remarks": ""
  },
@@ -607,7 +616,7 @@
   "name": "PlayStation Portal リモートプレーヤー ミッドナイト ブラック CFIJ-18001",
   "sub": "",
   "jan": "4948872017251",
-  "buy": 34800,
+  "buy": 35200,
   "buy_used": null,
   "remarks": ""
  },
@@ -670,7 +679,7 @@
   "name": "PS5 ワイヤレスコントローラー モンスターハンターワイルズ リミテッドエディション",
   "sub": "CFI-ZCT1JZ5",
   "jan": "4948872416726",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": ""
  },
@@ -679,7 +688,7 @@
   "name": "PS5 ワイヤレスコントローラー　クロマ グリーン　CFI-ZCT1J10",
   "sub": "",
   "jan": "4948872416412",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": "JAN:4948872417389同額"
  },
@@ -688,7 +697,7 @@
   "name": "PS5 ワイヤレスコントローラー　クロマ インディゴ　CFI-ZCT1J11",
   "sub": "",
   "jan": "4948872416399",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": "JAN:4948872417365同額"
  },
@@ -706,7 +715,7 @@
   "name": "PS5 ワイヤレスコントローラー　クロマ パール　CFI-ZCT1J12",
   "sub": "",
   "jan": "4948872416375",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": "JAN:4948872417341同額"
  },
@@ -733,7 +742,7 @@
   "name": "PS5 ワイヤレスコントローラー スターリング シルバー CFI-ZCT1J08",
   "sub": "",
   "jan": "4948872415644",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": ""
  },
@@ -742,7 +751,7 @@
   "name": "PS5 ワイヤレスコントローラー コバルト ブルー CFI-ZCT1J09",
   "sub": "",
   "jan": "4948872416139",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": ""
  },
@@ -751,7 +760,7 @@
   "name": "PS5 ワイヤレスコントローラー ヴォルカニック レッド CFI-ZCT1J07",
   "sub": "",
   "jan": "4948872415668",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": ""
  },
@@ -760,7 +769,7 @@
   "name": "PS5 ワイヤレスコントローラー ブラック",
   "sub": "CFI-ZCT1J01",
   "jan": "4948872415163",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": "JAN:4948872417242同額"
  },
@@ -769,7 +778,7 @@
   "name": "PS5 ワイヤレスコントローラー ノヴァ ピンク",
   "sub": "CFI-ZCT1J03",
   "jan": "4948872415293",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": "JAN:4948872417204同額"
  },
@@ -778,7 +787,7 @@
   "name": "PS5 ワイヤレスコントローラー グレー カモフラージュ",
   "sub": "CFI-ZCT1J06",
   "jan": "4948872415682",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": "JAN:4948872417402同額"
  },
@@ -787,7 +796,7 @@
   "name": "PS5 ワイヤレスコントローラー スターライト ブルー CFI-ZCT1J05",
   "sub": "",
   "jan": "4948872415286",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": "JAN:4948872417266同額"
  },
@@ -796,7 +805,7 @@
   "name": "PS5 ワイヤレスコントローラー レッド CFI-ZCT1J02",
   "sub": "",
   "jan": "4948872415187",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": "JAN:4948872417228同額"
  },
@@ -805,7 +814,7 @@
   "name": "PS5 ワイヤレスコントローラー ギャラクティック パープル CFI-ZCT1J04",
   "sub": "",
   "jan": "4948872415279",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": "JAN:4948872417280同額"
  },
@@ -814,7 +823,7 @@
   "name": "PS5 ワイヤレスコントローラー ホワイト CFI-ZCT1J",
   "sub": "",
   "jan": "4948872414975",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": "JAN:4948872417303同額"
  },
@@ -886,7 +895,7 @@
   "name": "PS5 ワイヤレスコントローラー アストロボット ジョイフル リミテッドエディション",
   "sub": "CFI-ZCT1JZC",
   "jan": "4948872417051",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": ""
  },
@@ -895,7 +904,7 @@
   "name": "PS5 ワイヤレスコントローラー テクノ レッド CFI-ZCT2J13",
   "sub": "",
   "jan": "4948872417143",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": ""
  },
@@ -904,7 +913,7 @@
   "name": "PS5 ワイヤレスコントローラー リミックス グリーン CFI-ZCT2J14",
   "sub": "",
   "jan": "4948872417129",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": ""
  },
@@ -913,7 +922,7 @@
   "name": "PS5 ワイヤレスコントローラー リズム ブルー CFI-ZCT2J15",
   "sub": "",
   "jan": "4948872417105",
-  "buy": 8200,
+  "buy": 8300,
   "buy_used": null,
   "remarks": ""
  },
@@ -940,7 +949,7 @@
   "name": "Xbox Series S 1TB ロボット ホワイト EP2-00650",
   "sub": "",
   "jan": "4549576246994",
-  "buy": 89500,
+  "buy": 90000,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -949,7 +958,7 @@
   "name": "Xbox Series X デジタル エディション 1TB ロボット ホワイト　EP2-00708",
   "sub": "",
   "jan": "4549576247038",
-  "buy": 119500,
+  "buy": 120300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -958,7 +967,7 @@
   "name": "Xbox series x",
   "sub": "",
   "jan": "4549576275383",
-  "buy": 128000,
+  "buy": 128800,
   "buy_used": null,
   "remarks": "来店+200\r\nJAN:4549576161617同額"
  },
@@ -967,7 +976,7 @@
   "name": "Xbox Series S 1TB  XXU-00015",
   "sub": "",
   "jan": "4549576215563",
-  "buy": 89500,
+  "buy": 90000,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -976,7 +985,7 @@
   "name": "Xbox Series S 512GB EP2-10065",
   "sub": "",
   "jan": "4549576250632",
-  "buy": 81300,
+  "buy": 82000,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -985,7 +994,7 @@
   "name": "Xbox series s",
   "sub": "",
   "jan": "4549576167718",
-  "buy": 81300,
+  "buy": 82000,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -1030,7 +1039,7 @@
   "name": "Xbox Elite ワイヤレス コントローラー シリーズ 2 FST-00009",
   "sub": "",
   "jan": "4549576126906",
-  "buy": 19700,
+  "buy": 20100,
   "buy_used": null,
   "remarks": ""
  },
@@ -1264,7 +1273,7 @@
   "name": "スーパーマリオブラザーズ ワンダー Nintendo Switch 2 Edition + みんなでリンリンパーク /Switch 2",
   "sub": "",
   "jan": "4902370554113",
-  "buy": 6400,
+  "buy": 6500,
   "buy_used": 4000,
   "remarks": "中古外箱なし-1000"
  },
@@ -1750,7 +1759,7 @@
   "name": "アストロボット[PS5]",
   "sub": "",
   "jan": "4948872017183",
-  "buy": 4200,
+  "buy": 4300,
   "buy_used": null,
   "remarks": ""
  },
@@ -1885,7 +1894,7 @@
   "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
   "sub": "",
   "jan": "4547410377224",
-  "buy": 1160,
+  "buy": 1170,
   "buy_used": null,
   "remarks": "使用期限残り16ヶ月以上"
  },
@@ -1912,7 +1921,7 @@
   "name": "FUJIFILM チェキスクエア用 フィルム 10枚 WW1",
   "sub": "",
   "jan": "4547410348613",
-  "buy": 1300,
+  "buy": 1150,
   "buy_used": null,
   "remarks": "使用期限残り16ヶ月以上"
  },
@@ -2434,7 +2443,7 @@
   "name": "CANON PowerShot G7 X Mark III ブラック",
   "sub": "",
   "jan": "4549292137743",
-  "buy": 171500,
+  "buy": 174000,
   "buy_used": null,
   "remarks": "印あり-5000"
  },
@@ -3613,7 +3622,7 @@
   "name": "Panasonic Technics EAH-AZ100-N シャンパンゴールド",
   "sub": "",
   "jan": "4549980975312",
-  "buy": 25000,
+  "buy": 24500,
   "buy_used": null,
   "remarks": ""
  },
@@ -3622,7 +3631,7 @@
   "name": "Panasonic Technics EAH-AZ100-S シルバー",
   "sub": "",
   "jan": "4549980797297",
-  "buy": 25000,
+  "buy": 24500,
   "buy_used": null,
   "remarks": ""
  },
@@ -3631,7 +3640,7 @@
   "name": "Panasonic Technics EAH-AZ100-K ブラック",
   "sub": "",
   "jan": "4549980797280",
-  "buy": 25000,
+  "buy": 24000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3748,7 +3757,7 @@
   "name": "Amazon Kindle Paperwhite シグニチャーエディション 32GB シーグラスグリーン 2026年発売",
   "sub": "",
   "jan": "0840414605930",
-  "buy": 39000,
+  "buy": 39500,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3757,7 +3766,7 @@
   "name": "Amazon Kindle Paperwhite シグニチャーエディション 32GB グラファイト 2026年発売",
   "sub": "",
   "jan": "0840080548203",
-  "buy": 39000,
+  "buy": 39500,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3964,7 +3973,7 @@
   "name": "パナソニック ナノケア EH-NB70-P [ミスティローズ]",
   "sub": "",
   "jan": "4550719162293",
-  "buy": 32000,
+  "buy": 31000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4075,15 +4084,6 @@
   "buy": 5100,
   "buy_used": null,
   "remarks": ""
- },
- {
-  "id": "S014238",
-  "name": "Apple TV 4K 第4世代 128GB MLFF4J/A",
-  "sub": "",
-  "jan": "4549995743371",
-  "buy": 45000,
-  "buy_used": null,
-  "remarks": "保証開始-3000"
  },
  {
   "id": "S003435",
@@ -7213,7 +7213,7 @@
   "name": "EPSON EB-E12",
   "sub": "",
   "jan": "4988617529908",
-  "buy": 44000,
+  "buy": 42000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8554,7 +8554,7 @@
   "name": "ガーミン Instinct 3 Dual Power 45mm 010-02934-30 [Black]",
   "sub": "",
   "jan": "753759345624",
-  "buy": 50500,
+  "buy": 47000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8824,7 +8824,7 @@
   "name": "Dyson V12 Detect Slim Fluffy SV46 FF2 [シルバー]",
   "sub": "",
   "jan": "5025155139349",
-  "buy": 38000,
+  "buy": 37000,
   "buy_used": null,
   "remarks": "未開封のみ"
  },
@@ -10507,7 +10507,7 @@
   "name": "パナソニック ラムダッシュPRO ES-L670U-K [クラフトブラック]",
   "sub": "",
   "jan": "4549980852378",
-  "buy": 42000,
+  "buy": 41500,
   "buy_used": null,
   "remarks": ""
  },
@@ -10831,7 +10831,7 @@
   "name": "ブラウン シリーズ5 53-B12000S [アズールブルー]",
   "sub": "",
   "jan": "4987176328809",
-  "buy": 6000,
+  "buy": 5500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11065,7 +11065,7 @@
   "name": "パナソニック ES-RT4N-S [シルバー]",
   "sub": "",
   "jan": "4549980676288",
-  "buy": 4500,
+  "buy": 4000,
   "buy_used": null,
   "remarks": ""
  },
