@@ -1,10 +1,19 @@
 [
  {
-  "id": "S009806",
-  "name": "Nintendo Switch 2 Proコントローラー",
+  "id": "S001295",
+  "name": "Nintendo Switch Lite グレー",
   "sub": "",
-  "jan": "4902370552843",
-  "buy": 8700,
+  "jan": "4902370542929",
+  "buy": 29000,
+  "buy_used": null,
+  "remarks": "来店+100"
+ },
+ {
+  "id": "S014105",
+  "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
+  "sub": "",
+  "jan": "4948872417525",
+  "buy": 17000,
   "buy_used": null,
   "remarks": ""
  },
@@ -13,43 +22,43 @@
   "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
   "sub": "",
   "jan": "4948872417419",
-  "buy": 53700,
+  "buy": 57700,
   "buy_used": null,
-  "remarks": "来店+300"
- },
- {
-  "id": "S014169",
-  "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
-  "sub": "",
-  "jan": "4948872418249",
-  "buy": 53700,
-  "buy_used": null,
-  "remarks": "来店+300"
+  "remarks": "来店+300\r\n【シリアル番号の確認方法】\r\n◆ 製造年（6桁目）： 「5」→ 2025年製 ／ 「6」→ 2026年製\r\n◆ 製造月（7桁目）： 「1」～「9」→ 1月～9月製 ／ 「A」→ 10月製 ／ 「B」→ 11月製 ／ 「C」→ 12月製"
  },
  {
   "id": "S011642",
   "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
   "sub": "",
   "jan": "4948872417075",
-  "buy": 244200,
+  "buy": 258500,
   "buy_used": null,
   "remarks": "来店+300"
- },
- {
-  "id": "S004942",
-  "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
-  "sub": "",
-  "jan": "4948872416030",
-  "buy": 9600,
-  "buy_used": null,
-  "remarks": ""
  },
  {
   "id": "S002914",
   "name": "PlayStation VR2 CFIJ-17000",
   "sub": "",
   "jan": "4948872016490",
-  "buy": 47500,
+  "buy": 47000,
+  "buy_used": null,
+  "remarks": "来店+200"
+ },
+ {
+  "id": "S000998",
+  "name": "Xbox series x",
+  "sub": "",
+  "jan": "4549576275383",
+  "buy": 135500,
+  "buy_used": null,
+  "remarks": "来店+200\r\nJAN:4549576161617同額"
+ },
+ {
+  "id": "S008048",
+  "name": "Meta Quest 3S 128GB",
+  "sub": "",
+  "jan": "815820025238",
+  "buy": 50000,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -58,43 +67,79 @@
   "name": "Meta Quest 3 512GB",
   "sub": "",
   "jan": "815820024170",
-  "buy": 92500,
+  "buy": 94000,
   "buy_used": null,
   "remarks": "来店+200"
  },
  {
-  "id": "S002670",
-  "name": "Canon PowerShot SX740 HS シルバー",
+  "id": "S010131",
+  "name": "マリオカート ワールド/Switch 2",
   "sub": "",
-  "jan": "4549292119060",
-  "buy": 69000,
-  "buy_used": null,
-  "remarks": "印あり-1000"
+  "jan": "4902370553260",
+  "buy": 7800,
+  "buy_used": 4500,
+  "remarks": "中古外箱なし-1000"
  },
  {
-  "id": "S013977",
-  "name": "Amazon Kindle 16GB ウベパープル 2026年発売",
+  "id": "S013739",
+  "name": "グランド・セフト・オートVI /PS5",
   "sub": "",
-  "jan": "840414689626",
-  "buy": 25400,
+  "jan": "4571304479312",
+  "buy": 10900,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S012271",
+  "name": "AirPods Max 2 MHWK4ZA/A ミッドナイト",
+  "sub": "",
+  "jan": "4549995687149",
+  "buy": 64500,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S013979",
+  "name": "Amazon Kindle 32GB アルペンスカイブルー 2026年発売",
+  "sub": "",
+  "jan": "0840414603783",
+  "buy": 30600,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
  {
-  "id": "S014238",
-  "name": "Apple TV 4K 第4世代 128GB MLFF4J/A",
+  "id": "S012097",
+  "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
   "sub": "",
-  "jan": "4549995743371",
-  "buy": 45000,
+  "jan": "0850049670302",
+  "buy": 20300,
   "buy_used": null,
-  "remarks": "保証開始-3000"
+  "remarks": "来店+300\r\n新品未開封、アカウント紐づけ解除品のみ買取"
+ },
+ {
+  "id": "S009801",
+  "name": "Nintendo Switch 2 国内版",
+  "sub": "",
+  "jan": "4902370553024",
+  "buy": 54300,
+  "buy_used": null,
+  "remarks": "来店+200"
+ },
+ {
+  "id": "S009945",
+  "name": "Nintendo Switch 2 多言語対応版",
+  "sub": "",
+  "jan": "4902370552683",
+  "buy": 80000,
+  "buy_used": null,
+  "remarks": "来店+200"
  },
  {
   "id": "S013813",
   "name": "Nintendo Switch 2 モンスターハンターワイルズ セット 国内版",
   "sub": "",
   "jan": "4902370555103",
-  "buy": 54500,
+  "buy": 56800,
   "buy_used": null,
   "remarks": ""
  },
@@ -112,7 +157,7 @@
   "name": "Nintendo Switch 2 Proコントローラー ゼルダの伝説 40周年 アニバーサリーエディション",
   "sub": "ディスプレイスタンド付き",
   "jan": "4902370554564",
-  "buy": 14200,
+  "buy": 13000,
   "buy_used": null,
   "remarks": ""
  },
@@ -121,7 +166,7 @@
   "name": "Nintendo Switch 2 スプラトゥーン レイダース セット 国内版",
   "sub": "",
   "jan": "4902370554779",
-  "buy": 54500,
+  "buy": 56700,
   "buy_used": null,
   "remarks": ""
  },
@@ -135,22 +180,13 @@
   "remarks": "来店+200"
  },
  {
-  "id": "S009945",
-  "name": "Nintendo Switch 2 多言語対応版",
+  "id": "S014141",
+  "name": "Nintendo Switch 2（日本語・国内専用）選べるソフト セット",
   "sub": "",
-  "jan": "4902370552683",
-  "buy": 81000,
+  "jan": "4902370555257",
+  "buy": 57000,
   "buy_used": null,
-  "remarks": "来店+200"
- },
- {
-  "id": "S009801",
-  "name": "Nintendo Switch 2 国内版",
-  "sub": "",
-  "jan": "4902370553024",
-  "buy": 54000,
-  "buy_used": null,
-  "remarks": "来店+200"
+  "remarks": "引換券なし-8000"
  },
  {
   "id": "S009802",
@@ -171,11 +207,20 @@
   "remarks": ""
  },
  {
+  "id": "S009806",
+  "name": "Nintendo Switch 2 Proコントローラー",
+  "sub": "",
+  "jan": "4902370552843",
+  "buy": 8500,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
   "id": "S013219",
   "name": "Nintendo Switch Joy-Con 2 (L)/(R)  ブルー/ライトイエロー BEE-A-JACAC",
   "sub": "",
   "jan": "4902370554205",
-  "buy": 8400,
+  "buy": 8500,
   "buy_used": null,
   "remarks": ""
  },
@@ -193,7 +238,7 @@
   "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトパープル/ライトグリーン BEE-A-JABAB",
   "sub": "",
   "jan": "4902370553871",
-  "buy": 8400,
+  "buy": 8500,
   "buy_used": null,
   "remarks": ""
  },
@@ -220,7 +265,7 @@
   "name": "SanDisk microSD Express Card 256GB for Nintendo Switch 2",
   "sub": "",
   "jan": "4523052030185",
-  "buy": 7900,
+  "buy": 8000,
   "buy_used": null,
   "remarks": ""
  },
@@ -229,25 +274,16 @@
   "name": "Samsung microSD Express Card 256GB for Nintendo Switch 2",
   "sub": "",
   "jan": "8806095700670",
-  "buy": 7200,
+  "buy": 7300,
   "buy_used": null,
   "remarks": ""
- },
- {
-  "id": "S014141",
-  "name": "Nintendo Switch 2（日本語・国内専用）選べるソフト セット",
-  "sub": "",
-  "jan": "4902370555257",
-  "buy": 55500,
-  "buy_used": null,
-  "remarks": "引換券なし-8000"
  },
  {
   "id": "S001303",
   "name": "Nintendo Switch (有機ELモデル) ホワイト",
   "sub": "",
   "jan": "4902370548495",
-  "buy": 42300,
+  "buy": 42500,
   "buy_used": null,
   "remarks": ""
  },
@@ -256,7 +292,7 @@
   "name": "Nintendo Switch (有機ELモデル) ネオンブルー・ネオンレッド",
   "sub": "",
   "jan": "4902370548501",
-  "buy": 44600,
+  "buy": 45000,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -265,7 +301,7 @@
   "name": "Nintendo Switch Joy-Con(L) ネオンブルー/(R) ネオンレッド　新型",
   "sub": "HAD-S-KABAH",
   "jan": "4902370550733",
-  "buy": 41000,
+  "buy": 42000,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -274,7 +310,7 @@
   "name": "Nintendo Switch Joy-Con(L)/(R) グレー 新型",
   "sub": "HAD-S-KAAAH",
   "jan": "4902370551198",
-  "buy": 41000,
+  "buy": 42800,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -301,7 +337,7 @@
   "name": "Nintendo Switch ニンテンドーサウンドクロック Alarmo",
   "sub": "",
   "jan": "4902370552195",
-  "buy": 10800,
+  "buy": 11100,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -333,20 +369,11 @@
   "remarks": ""
  },
  {
-  "id": "S001295",
-  "name": "Nintendo Switch Lite グレー",
-  "sub": "",
-  "jan": "4902370542929",
-  "buy": 28500,
-  "buy_used": null,
-  "remarks": "来店+100"
- },
- {
   "id": "S001297",
   "name": "Nintendo Switch Lite ターコイズ",
   "sub": "",
   "jan": "4902370542943",
-  "buy": 28500,
+  "buy": 28000,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -355,7 +382,7 @@
   "name": "Nintendo Switch Lite コーラル",
   "sub": "",
   "jan": "4902370545302",
-  "buy": 28500,
+  "buy": 29000,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -364,7 +391,7 @@
   "name": "Nintendo Switch Lite イエロー",
   "sub": "",
   "jan": "4902370542936",
-  "buy": 28500,
+  "buy": 29800,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -373,7 +400,7 @@
   "name": "Nintendo Switch Lite ブルー",
   "sub": "",
   "jan": "4902370547672",
-  "buy": 28500,
+  "buy": 29800,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -477,20 +504,11 @@
   "remarks": ""
  },
  {
-  "id": "S014105",
-  "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
-  "sub": "",
-  "jan": "4948872417525",
-  "buy": 16200,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S013549",
   "name": "PlayStation 5 デジタル・エディション \"Marvel’s Wolverine\" バトルイエロー リミテッドエディション CFIJ-10033",
   "sub": "",
   "jan": "4948872850995",
-  "buy": 122700,
+  "buy": 126600,
   "buy_used": null,
   "remarks": ""
  },
@@ -508,16 +526,25 @@
   "name": "PlayStation 5 デジタル・エディション 日本語専用 DualSense ダブルパック CFIJ-10032",
   "sub": "",
   "jan": "4948872850599",
-  "buy": 59500,
+  "buy": 61500,
   "buy_used": null,
   "remarks": ""
+ },
+ {
+  "id": "S014169",
+  "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
+  "sub": "",
+  "jan": "4948872418249",
+  "buy": 55800,
+  "buy_used": null,
+  "remarks": "来店+300"
  },
  {
   "id": "S010887",
   "name": "PlayStation 5 Ghost of Yoteiゴールド リミテッドエディション CFIJ-10029",
   "sub": "",
   "jan": "4948872850391",
-  "buy": 129000,
+  "buy": 134500,
   "buy_used": null,
   "remarks": "来店＋300"
  },
@@ -526,7 +553,7 @@
   "name": "PlayStation 5 Pro CFI-7000B01 2TB",
   "sub": "",
   "jan": "4948872416320",
-  "buy": 244200,
+  "buy": 258500,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -535,25 +562,34 @@
   "name": "PlayStation 5 slim CFI-2000A01",
   "sub": "",
   "jan": "4948872415934",
-  "buy": 129900,
+  "buy": 135000,
   "buy_used": null,
   "remarks": "来店 +300"
+ },
+ {
+  "id": "S004942",
+  "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
+  "sub": "",
+  "jan": "4948872416030",
+  "buy": 9900,
+  "buy_used": null,
+  "remarks": "来店+100"
  },
  {
   "id": "S014170",
   "name": "PS5 ディスクドライブ ミッドナイト ブラック CFI-ZDD1J01",
   "sub": "",
   "jan": "4948872418256",
-  "buy": 9600,
+  "buy": 9900,
   "buy_used": null,
-  "remarks": ""
+  "remarks": "来店+100"
  },
  {
   "id": "S004556",
   "name": "PlayStation 5 デジタル・エディション slim CFI-2000B01",
   "sub": "",
   "jan": "4948872415910",
-  "buy": 122400,
+  "buy": 127000,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -567,11 +603,20 @@
   "remarks": ""
  },
  {
+  "id": "S014299",
+  "name": "PS5 ワイヤレスコントローラー “グランツーリスモ” リミテッドエディション CFI-ZCT2JZM",
+  "sub": "",
+  "jan": "4948872418010",
+  "buy": 14000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
   "id": "S004558",
   "name": "PlayStation 5 DualSense  slim ダブルパック CFIJ-10018",
   "sub": "",
   "jan": "4948872016940",
-  "buy": 131000,
+  "buy": 137000,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -580,25 +625,16 @@
   "name": "PlayStation 5 デジタル・エディション DualSense  slim CFIJ-10019",
   "sub": "ダブルパック",
   "jan": "4948872016957",
-  "buy": 123000,
+  "buy": 129000,
   "buy_used": null,
   "remarks": "来店+300"
- },
- {
-  "id": "S012818",
-  "name": "PS5 ワイヤレスコントローラー \"007 First Light\" リミテッドエディション CFI-ZCT2JZF",
-  "sub": "",
-  "jan": "4948872417433",
-  "buy": 9500,
-  "buy_used": null,
-  "remarks": ""
  },
  {
   "id": "S002913",
   "name": "PlayStation VR2 \"Horizon Call of the Mountain\" 同梱版 CFIJ-17001",
   "sub": "",
   "jan": "4948872016612",
-  "buy": 47500,
+  "buy": 47000,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -607,7 +643,7 @@
   "name": "PlayStation Portal リモートプレーヤー CFIJ-18000",
   "sub": "",
   "jan": "4948872017084",
-  "buy": 35200,
+  "buy": 36600,
   "buy_used": null,
   "remarks": ""
  },
@@ -616,7 +652,16 @@
   "name": "PlayStation Portal リモートプレーヤー ミッドナイト ブラック CFIJ-18001",
   "sub": "",
   "jan": "4948872017251",
-  "buy": 35200,
+  "buy": 36600,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S014301",
+  "name": "PlayStation Portal プレーヤー ミッドナイト ブラック 日本語専用 CFIJ-18100",
+  "sub": "",
+  "jan": "4948872851190",
+  "buy": 32500,
   "buy_used": null,
   "remarks": ""
  },
@@ -634,7 +679,7 @@
   "name": "PS5 ワイヤレスコントローラー \"Marathon\" リミテッドエディション CFI-ZCT1JZD",
   "sub": "",
   "jan": "4948872417167",
-  "buy": 8200,
+  "buy": 8400,
   "buy_used": null,
   "remarks": ""
  },
@@ -679,7 +724,7 @@
   "name": "PS5 ワイヤレスコントローラー モンスターハンターワイルズ リミテッドエディション",
   "sub": "CFI-ZCT1JZ5",
   "jan": "4948872416726",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": ""
  },
@@ -688,7 +733,7 @@
   "name": "PS5 ワイヤレスコントローラー　クロマ グリーン　CFI-ZCT1J10",
   "sub": "",
   "jan": "4948872416412",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": "JAN:4948872417389同額"
  },
@@ -697,7 +742,7 @@
   "name": "PS5 ワイヤレスコントローラー　クロマ インディゴ　CFI-ZCT1J11",
   "sub": "",
   "jan": "4948872416399",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": "JAN:4948872417365同額"
  },
@@ -715,7 +760,7 @@
   "name": "PS5 ワイヤレスコントローラー　クロマ パール　CFI-ZCT1J12",
   "sub": "",
   "jan": "4948872416375",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": "JAN:4948872417341同額"
  },
@@ -742,7 +787,7 @@
   "name": "PS5 ワイヤレスコントローラー スターリング シルバー CFI-ZCT1J08",
   "sub": "",
   "jan": "4948872415644",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": ""
  },
@@ -751,7 +796,7 @@
   "name": "PS5 ワイヤレスコントローラー コバルト ブルー CFI-ZCT1J09",
   "sub": "",
   "jan": "4948872416139",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": ""
  },
@@ -760,7 +805,7 @@
   "name": "PS5 ワイヤレスコントローラー ヴォルカニック レッド CFI-ZCT1J07",
   "sub": "",
   "jan": "4948872415668",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": ""
  },
@@ -769,7 +814,7 @@
   "name": "PS5 ワイヤレスコントローラー ブラック",
   "sub": "CFI-ZCT1J01",
   "jan": "4948872415163",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": "JAN:4948872417242同額"
  },
@@ -778,7 +823,7 @@
   "name": "PS5 ワイヤレスコントローラー ノヴァ ピンク",
   "sub": "CFI-ZCT1J03",
   "jan": "4948872415293",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": "JAN:4948872417204同額"
  },
@@ -787,7 +832,7 @@
   "name": "PS5 ワイヤレスコントローラー グレー カモフラージュ",
   "sub": "CFI-ZCT1J06",
   "jan": "4948872415682",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": "JAN:4948872417402同額"
  },
@@ -796,7 +841,7 @@
   "name": "PS5 ワイヤレスコントローラー スターライト ブルー CFI-ZCT1J05",
   "sub": "",
   "jan": "4948872415286",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": "JAN:4948872417266同額"
  },
@@ -805,7 +850,7 @@
   "name": "PS5 ワイヤレスコントローラー レッド CFI-ZCT1J02",
   "sub": "",
   "jan": "4948872415187",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": "JAN:4948872417228同額"
  },
@@ -814,7 +859,7 @@
   "name": "PS5 ワイヤレスコントローラー ギャラクティック パープル CFI-ZCT1J04",
   "sub": "",
   "jan": "4948872415279",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": "JAN:4948872417280同額"
  },
@@ -823,7 +868,7 @@
   "name": "PS5 ワイヤレスコントローラー ホワイト CFI-ZCT1J",
   "sub": "",
   "jan": "4948872414975",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": "JAN:4948872417303同額"
  },
@@ -833,6 +878,15 @@
   "sub": "",
   "jan": "4948872016704",
   "buy": 10000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S012818",
+  "name": "PS5 ワイヤレスコントローラー \"007 First Light\" リミテッドエディション CFI-ZCT2JZF",
+  "sub": "",
+  "jan": "4948872417433",
+  "buy": 9500,
   "buy_used": null,
   "remarks": ""
  },
@@ -877,7 +931,7 @@
   "name": "PlayStation Portal リモートプレーヤー 30周年アニバーサリー CFIJ-18030",
   "sub": "",
   "jan": "4948872017244",
-  "buy": 35500,
+  "buy": 36500,
   "buy_used": null,
   "remarks": ""
  },
@@ -895,7 +949,7 @@
   "name": "PS5 ワイヤレスコントローラー アストロボット ジョイフル リミテッドエディション",
   "sub": "CFI-ZCT1JZC",
   "jan": "4948872417051",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": ""
  },
@@ -904,7 +958,7 @@
   "name": "PS5 ワイヤレスコントローラー テクノ レッド CFI-ZCT2J13",
   "sub": "",
   "jan": "4948872417143",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": ""
  },
@@ -913,7 +967,7 @@
   "name": "PS5 ワイヤレスコントローラー リミックス グリーン CFI-ZCT2J14",
   "sub": "",
   "jan": "4948872417129",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": ""
  },
@@ -922,7 +976,7 @@
   "name": "PS5 ワイヤレスコントローラー リズム ブルー CFI-ZCT2J15",
   "sub": "",
   "jan": "4948872417105",
-  "buy": 8300,
+  "buy": 8400,
   "buy_used": null,
   "remarks": ""
  },
@@ -949,7 +1003,7 @@
   "name": "Xbox Series S 1TB ロボット ホワイト EP2-00650",
   "sub": "",
   "jan": "4549576246994",
-  "buy": 90000,
+  "buy": 92000,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -958,25 +1012,16 @@
   "name": "Xbox Series X デジタル エディション 1TB ロボット ホワイト　EP2-00708",
   "sub": "",
   "jan": "4549576247038",
-  "buy": 120300,
+  "buy": 126000,
   "buy_used": null,
   "remarks": "来店+200"
- },
- {
-  "id": "S000998",
-  "name": "Xbox series x",
-  "sub": "",
-  "jan": "4549576275383",
-  "buy": 128800,
-  "buy_used": null,
-  "remarks": "来店+200\r\nJAN:4549576161617同額"
  },
  {
   "id": "S004128",
   "name": "Xbox Series S 1TB  XXU-00015",
   "sub": "",
   "jan": "4549576215563",
-  "buy": 90000,
+  "buy": 92000,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -985,7 +1030,7 @@
   "name": "Xbox Series S 512GB EP2-10065",
   "sub": "",
   "jan": "4549576250632",
-  "buy": 82000,
+  "buy": 84600,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -994,7 +1039,7 @@
   "name": "Xbox series s",
   "sub": "",
   "jan": "4549576167718",
-  "buy": 82000,
+  "buy": 84600,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -1003,7 +1048,7 @@
   "name": "XBOX Nano コントローラー",
   "sub": "",
   "jan": "4549576282695",
-  "buy": 6500,
+  "buy": 6600,
   "buy_used": null,
   "remarks": ""
  },
@@ -1039,7 +1084,7 @@
   "name": "Xbox Elite ワイヤレス コントローラー シリーズ 2 FST-00009",
   "sub": "",
   "jan": "4549576126906",
-  "buy": 20100,
+  "buy": 20800,
   "buy_used": null,
   "remarks": ""
  },
@@ -1080,20 +1125,11 @@
   "remarks": "JAN:4549576262673 同額"
  },
  {
-  "id": "S008048",
-  "name": "Meta Quest 3S 128GB",
-  "sub": "",
-  "jan": "815820025238",
-  "buy": 48400,
-  "buy_used": null,
-  "remarks": "来店+200"
- },
- {
   "id": "S008049",
   "name": "Meta Quest 3S 256GB",
   "sub": "",
   "jan": "815820025290",
-  "buy": 62300,
+  "buy": 63200,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -1102,7 +1138,7 @@
   "name": "Steam Machine 512GB",
   "sub": "",
   "jan": "0814585023510",
-  "buy": 163000,
+  "buy": 166000,
   "buy_used": null,
   "remarks": "未開封"
  },
@@ -1111,7 +1147,7 @@
   "name": "Steam Machine 512GB + Steam Controller",
   "sub": "",
   "jan": "0814585023497",
-  "buy": 183000,
+  "buy": 187000,
   "buy_used": null,
   "remarks": "未開封"
  },
@@ -1120,7 +1156,7 @@
   "name": "Steam Machine 2TB",
   "sub": "",
   "jan": "0814585023503",
-  "buy": 240000,
+  "buy": 230000,
   "buy_used": null,
   "remarks": "未開封"
  },
@@ -1129,7 +1165,7 @@
   "name": "Steam Machine 2TB + Steam Controller",
   "sub": "",
   "jan": "0814585023527",
-  "buy": 255000,
+  "buy": 240000,
   "buy_used": null,
   "remarks": "未開封"
  },
@@ -1138,7 +1174,7 @@
   "name": "Steam Controller",
   "sub": "",
   "jan": "0814585022803",
-  "buy": 20000,
+  "buy": 18000,
   "buy_used": null,
   "remarks": "未開封"
  },
@@ -1156,7 +1192,7 @@
   "name": "Steam Deck OLED 512GB",
   "sub": "",
   "jan": "0814585022254",
-  "buy": 137000,
+  "buy": 135000,
   "buy_used": null,
   "remarks": "来店+200\r\nJAN:0814585022605同額"
  },
@@ -1165,7 +1201,7 @@
   "name": "Steam Deck OLED 1TB",
   "sub": "",
   "jan": "0814585022308",
-  "buy": 164000,
+  "buy": 162000,
   "buy_used": null,
   "remarks": "来店+200\r\nJAN:0814585022629同額"
  },
@@ -1174,7 +1210,7 @@
   "name": "Steam Deck OLED 1TB WHITE 限定版",
   "sub": "",
   "jan": "0814585022513",
-  "buy": 168500,
+  "buy": 163000,
   "buy_used": null,
   "remarks": ""
  },
@@ -1210,7 +1246,7 @@
   "name": "ゼルダの伝説 時のオカリナ/Switch 2",
   "sub": "",
   "jan": "4902370554922",
-  "buy": 6900,
+  "buy": 6800,
   "buy_used": 4800,
   "remarks": "中古外箱なし-1000"
  },
@@ -1219,7 +1255,7 @@
   "name": "Nintendo Switch Sports Resort/Switch 2",
   "sub": "",
   "jan": "4902370554892",
-  "buy": 5500,
+  "buy": 5600,
   "buy_used": 3800,
   "remarks": "中古外箱なし-1000"
  },
@@ -1228,7 +1264,7 @@
   "name": "ゼルダの伝説 ティアーズ オブ ザ キングダム/Switch 2",
   "sub": "",
   "jan": "4902370553321",
-  "buy": 7000,
+  "buy": 6800,
   "buy_used": 4900,
   "remarks": "中古外箱なし-1000"
  },
@@ -1237,17 +1273,8 @@
   "name": "ゼルダの伝説 ブレス オブ ザ ワイルド/Switch 2",
   "sub": "",
   "jan": "4902370553291",
-  "buy": 6800,
+  "buy": 6600,
   "buy_used": 4600,
-  "remarks": "中古外箱なし-1000"
- },
- {
-  "id": "S010131",
-  "name": "マリオカート ワールド/Switch 2",
-  "sub": "",
-  "jan": "4902370553260",
-  "buy": 7800,
-  "buy_used": 4500,
   "remarks": "中古外箱なし-1000"
  },
  {
@@ -1255,7 +1282,7 @@
   "name": "ドンキーコング バナンザ /Switch 2",
   "sub": "",
   "jan": "4902370553413",
-  "buy": 7000,
+  "buy": 6900,
   "buy_used": 3700,
   "remarks": "中古外箱なし-1000"
  },
@@ -1264,7 +1291,7 @@
   "name": "スーパー マリオパーティ ジャンボリー Edition＋ジャンボリーTV /Switch 2",
   "sub": "",
   "jan": "4902370553352",
-  "buy": 6500,
+  "buy": 6600,
   "buy_used": 4800,
   "remarks": "中古外箱なし-1000"
  },
@@ -1282,7 +1309,7 @@
   "name": "ファイアーエムブレム 万紫千紅/Switch 2",
   "sub": "",
   "jan": "4902370554472",
-  "buy": 7800,
+  "buy": 7400,
   "buy_used": 4800,
   "remarks": "中古外箱なし-1000"
  },
@@ -1300,7 +1327,16 @@
   "name": "Lies of P：コンプリート エディション /Switch２",
   "sub": "",
   "jan": "4595057030378",
-  "buy": 5600,
+  "buy": 5700,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S013927",
+  "name": "ドラゴンズドグマ 2 ダークアリズン /Switch2",
+  "sub": "",
+  "jan": "4976219140690",
+  "buy": 4400,
   "buy_used": null,
   "remarks": ""
  },
@@ -1354,7 +1390,7 @@
   "name": "Split Fiction/Switch 2",
   "sub": "",
   "jan": "4938833024800",
-  "buy": 3500,
+  "buy": 3700,
   "buy_used": null,
   "remarks": ""
  },
@@ -1384,6 +1420,15 @@
   "buy": 5700,
   "buy_used": null,
   "remarks": ""
+ },
+ {
+  "id": "S010136",
+  "name": "牧場物語 Let's 風のグランドバザール/Switch 2",
+  "sub": "",
+  "jan": "4535506303950",
+  "buy": 3900,
+  "buy_used": 2700,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S012525",
@@ -1426,7 +1471,7 @@
   "name": "トモダチコレクション わくわく生活",
   "sub": "",
   "jan": "4902370553963",
-  "buy": 4900,
+  "buy": 5100,
   "buy_used": 3000,
   "remarks": "中古外箱なし-1000"
  },
@@ -1435,7 +1480,7 @@
   "name": "Pokemon LEGENDS Z-A",
   "sub": "",
   "jan": "4902370553550",
-  "buy": 3800,
+  "buy": 3900,
   "buy_used": 2600,
   "remarks": "中古外箱なし-1000"
  },
@@ -1444,7 +1489,7 @@
   "name": "スーパーマリオギャラクシー+スーパーマリオギャラクシー 2",
   "sub": "",
   "jan": "4902370553611",
-  "buy": 4800,
+  "buy": 4500,
   "buy_used": 2800,
   "remarks": "中古外箱なし-1000"
  },
@@ -1453,7 +1498,7 @@
   "name": "ゼノブレイドクロス ディフィニティブエディション",
   "sub": "",
   "jan": "4902370552935",
-  "buy": 4600,
+  "buy": 4500,
   "buy_used": null,
   "remarks": ""
  },
@@ -1588,7 +1633,7 @@
   "name": "マリオカート8 デラックス",
   "sub": "",
   "jan": "4902370536485",
-  "buy": 4900,
+  "buy": 4800,
   "buy_used": 2200,
   "remarks": "中古外箱なし-1000"
  },
@@ -1706,17 +1751,8 @@
   "sub": "",
   "jan": "4988602179248",
   "buy": 3400,
-  "buy_used": 2300,
+  "buy_used": 2000,
   "remarks": "中古外箱なし-1000"
- },
- {
-  "id": "S013739",
-  "name": "グランド・セフト・オートVI /PS5",
-  "sub": "",
-  "jan": "4571304479312",
-  "buy": 8500,
-  "buy_used": null,
-  "remarks": ""
  },
  {
   "id": "S010299",
@@ -1756,10 +1792,10 @@
  },
  {
   "id": "S007752",
-  "name": "アストロボット[PS5]",
+  "name": "アストロボット/PS5",
   "sub": "",
   "jan": "4948872017183",
-  "buy": 4300,
+  "buy": 4200,
   "buy_used": null,
   "remarks": ""
  },
@@ -1777,7 +1813,7 @@
   "name": "instax mini Evo 2 チェキ ブラック",
   "sub": "",
   "jan": "4547410578904",
-  "buy": 33000,
+  "buy": 34000,
   "buy_used": null,
   "remarks": ""
  },
@@ -1822,7 +1858,7 @@
   "name": "instax mini 13 キャンディピンク",
   "sub": "",
   "jan": "4547410564648",
-  "buy": 10600,
+  "buy": 10400,
   "buy_used": null,
   "remarks": ""
  },
@@ -1831,7 +1867,7 @@
   "name": "instax mini 13 ドリーミーパープル",
   "sub": "",
   "jan": "4547410564679",
-  "buy": 10600,
+  "buy": 10300,
   "buy_used": null,
   "remarks": ""
  },
@@ -1840,7 +1876,7 @@
   "name": "instax mini 13 フロストブルー",
   "sub": "",
   "jan": "4547410564631",
-  "buy": 10600,
+  "buy": 10400,
   "buy_used": null,
   "remarks": ""
  },
@@ -1849,7 +1885,7 @@
   "name": "instax mini 13 ラグーングリーン",
   "sub": "",
   "jan": "4547410564655",
-  "buy": 10500,
+  "buy": 10300,
   "buy_used": null,
   "remarks": ""
  },
@@ -1858,7 +1894,7 @@
   "name": "instax mini 13 クレイホワイト",
   "sub": "",
   "jan": "4547410564662",
-  "buy": 10600,
+  "buy": 10400,
   "buy_used": null,
   "remarks": ""
  },
@@ -1894,7 +1930,7 @@
   "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
   "sub": "",
   "jan": "4547410377224",
-  "buy": 1170,
+  "buy": 1160,
   "buy_used": null,
   "remarks": "使用期限残り16ヶ月以上"
  },
@@ -1903,7 +1939,7 @@
   "name": "FUJIFILM 写ルンです シンプルエース 27枚撮り 2025版",
   "sub": "",
   "jan": "4547410550955",
-  "buy": 2560,
+  "buy": 2530,
   "buy_used": null,
   "remarks": "使用期限残り16ヶ月以上"
  },
@@ -2101,7 +2137,7 @@
   "name": "instax SQUARE SQ1 チェキスクエア [チョークホワイト]",
   "sub": "",
   "jan": "4547410441536",
-  "buy": 17000,
+  "buy": 18000,
   "buy_used": null,
   "remarks": ""
  },
@@ -2110,7 +2146,7 @@
   "name": "instax SQUARE SQ1 チェキスクエア [テラコッタオレンジ]",
   "sub": "",
   "jan": "4547410441512",
-  "buy": 17000,
+  "buy": 18000,
   "buy_used": null,
   "remarks": ""
  },
@@ -2119,7 +2155,7 @@
   "name": "instax SQUARE SQ1 チェキスクエア [グレイシャーブルー]",
   "sub": "",
   "jan": "4547410441529",
-  "buy": 17000,
+  "buy": 18000,
   "buy_used": null,
   "remarks": ""
  },
@@ -2299,7 +2335,7 @@
   "name": "SONY α7C II ILCE-7CM2L ズームレンズキット [ブラック]",
   "sub": "",
   "jan": "4548736154612",
-  "buy": 224000,
+  "buy": 220000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -2371,7 +2407,7 @@
   "name": "Nikon Z 5 ボディ",
   "sub": "",
   "jan": "4960759904485",
-  "buy": 113000,
+  "buy": 105000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -2443,7 +2479,7 @@
   "name": "CANON PowerShot G7 X Mark III ブラック",
   "sub": "",
   "jan": "4549292137743",
-  "buy": 174000,
+  "buy": 175000,
   "buy_used": null,
   "remarks": "印あり-5000"
  },
@@ -2452,7 +2488,7 @@
   "name": "CANON PowerShot G7 X Mark III シルバー",
   "sub": "",
   "jan": "4549292137804",
-  "buy": 148500,
+  "buy": 143000,
   "buy_used": null,
   "remarks": "印あり-5000"
  },
@@ -2493,6 +2529,15 @@
   "remarks": "捺印なし"
  },
  {
+  "id": "S002670",
+  "name": "Canon PowerShot SX740 HS シルバー",
+  "sub": "",
+  "jan": "4549292119060",
+  "buy": 64000,
+  "buy_used": null,
+  "remarks": "印あり-1000"
+ },
+ {
   "id": "S003012",
   "name": "EOS R50 ダブルズームキット [ブラック]",
   "sub": "",
@@ -2515,7 +2560,7 @@
   "name": "CANON PowerShot SX740 HS ブラック",
   "sub": "",
   "jan": "4549292119008",
-  "buy": 75200,
+  "buy": 68000,
   "buy_used": null,
   "remarks": "印あり-1000"
  },
@@ -2902,7 +2947,7 @@
   "name": "SIGMA 18-50mm F2.8 DC DN [フジフイルム用]",
   "sub": "",
   "jan": "0085126585754",
-  "buy": 55000,
+  "buy": 53000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -2929,7 +2974,7 @@
   "name": "SIGMA 18-50mm F2.8 DC DN [ソニーE用]",
   "sub": "",
   "jan": "0085126585655",
-  "buy": 56000,
+  "buy": 55000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -2956,7 +3001,7 @@
   "name": "DJI OSMO POCKET 4 スタンダードコンボ",
   "sub": "",
   "jan": "6937224133099",
-  "buy": 64000,
+  "buy": 60000,
   "buy_used": null,
   "remarks": "日本国内正規品、未開封、購入証明必要\r\n保証開始-3500"
  },
@@ -3019,7 +3064,7 @@
   "name": "DJI OSMO POCKET 4P スタンダードコンボ",
   "sub": "",
   "jan": "6937224148321",
-  "buy": 79000,
+  "buy": 76000,
   "buy_used": null,
   "remarks": "日本国内正規品、未開封、購入証明必要\r\n保証開始-3000"
  },
@@ -3033,11 +3078,20 @@
   "remarks": "日本国内正規品、未開封、購入証明必要\r\n保証開始-3000"
  },
  {
+  "id": "S014382",
+  "name": "DJI　OSMO POCKET 4P スタンダードコンボ [パールホワイト]",
+  "sub": "",
+  "jan": "6937224164642",
+  "buy": 75000,
+  "buy_used": null,
+  "remarks": "日本国内正規品、未開封、購入証明必要 保証開始-3000"
+ },
+ {
   "id": "S009700",
   "name": "Insta360 X5 ブラック",
   "sub": "",
   "jan": "6977644762387",
-  "buy": 49000,
+  "buy": 46000,
   "buy_used": null,
   "remarks": "日本国内正規品のみ"
  },
@@ -3055,7 +3109,7 @@
   "name": "Google Fitbit Edge GA11585-AU",
   "sub": "Satin Pyrite アルミケースアクティブ バンド Olive",
   "jan": "840353961715",
-  "buy": 20000,
+  "buy": 19000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3064,7 +3118,7 @@
   "name": "Google Fitbit Edge GA11584-AU",
   "sub": "Silver アルミケースアクティブ バンド Fog",
   "jan": "840353961753",
-  "buy": 20000,
+  "buy": 19000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3073,7 +3127,7 @@
   "name": "Google Fitbit Edge GA11586-AU",
   "sub": "Champagne Gold アルミケースアクティブ バンド Canyon",
   "jan": "840353961678",
-  "buy": 20000,
+  "buy": 19000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3082,16 +3136,7 @@
   "name": "Google Fitbit Edge GA11583-AU",
   "sub": "Matte Black アルミケースアクティブ バンド Obsidian",
   "jan": "840353961791",
-  "buy": 19000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S013564",
-  "name": "Google Fitbit Air Sleepy Blue",
-  "sub": "",
-  "jan": "0840353970458",
-  "buy": 14700,
+  "buy": 18500,
   "buy_used": null,
   "remarks": ""
  },
@@ -3172,7 +3217,7 @@
   "name": "Google Fitbit Air Lavender",
   "sub": "",
   "jan": "0840353943353",
-  "buy": 15000,
+  "buy": 14000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3181,7 +3226,7 @@
   "name": "Google Fitbit Air Berry",
   "sub": "",
   "jan": "0840353963986",
-  "buy": 15000,
+  "buy": 14000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3190,7 +3235,7 @@
   "name": "Google Fitbit Air Fog",
   "sub": "",
   "jan": "0840353943384",
-  "buy": 15000,
+  "buy": 14000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3199,7 +3244,7 @@
   "name": "Pixel Watch 4 Wi-Fiモデル 41mm GA09958-US",
   "sub": "Matte Black アルミケースObsidian アクティブ バンド",
   "jan": "0840353931503",
-  "buy": 39000,
+  "buy": 35000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3208,7 +3253,7 @@
   "name": "Pixel Watch 4 Wi-Fiモデル 41mm GA10830-US",
   "sub": "Polished Silver アルミケースPorcelain アクティブ バンド",
   "jan": "0840353933767",
-  "buy": 39000,
+  "buy": 35000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3217,7 +3262,7 @@
   "name": "Pixel Watch 4 Wi-Fiモデル 41mm GA10840-US",
   "sub": "Polished Silver アルミケースIris アクティブ バンド",
   "jan": "0840353933675",
-  "buy": 39000,
+  "buy": 35000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3226,7 +3271,7 @@
   "name": "Pixel Watch 4 Wi-Fiモデル 41mm GA06002-US",
   "sub": "Champagne Gold アルミケースLemongrass アクティブ バンド",
   "jan": "0840353931466",
-  "buy": 39000,
+  "buy": 35000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3235,7 +3280,7 @@
   "name": "Pixel Watch 4 Wi-Fiモデル 45mm GA09308-US",
   "sub": "Polished Silver アルミケースPorcelain アクティブ バンド",
   "jan": "0840353931459",
-  "buy": 47000,
+  "buy": 40000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3244,7 +3289,7 @@
   "name": "Pixel Watch 4 Wi-Fiモデル 45mm GA09962-US",
   "sub": "Matte Black アルミケースObsidian アクティブ バンド",
   "jan": "0840353931510",
-  "buy": 47000,
+  "buy": 40000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3253,7 +3298,7 @@
   "name": "Pixel Watch 4 Wi-Fiモデル 45mm GA10850-US",
   "sub": "Satin Moonstone アルミケースMoonstone アクティブ バンド",
   "jan": "0840353933682",
-  "buy": 47000,
+  "buy": 40000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3316,7 +3361,7 @@
   "name": "MDHE4J/A MacBook Air 13.6インチ Liquid Retinaディスプレイ ミッドナイト",
   "sub": "16G+512GB M5",
   "jan": "4549995656787",
-  "buy": 185000,
+  "buy": 180000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3433,7 +3478,7 @@
   "name": "Microsoft Office Home 2024 POSA",
   "sub": "",
   "jan": "4549576250618",
-  "buy": 31000,
+  "buy": 30000,
   "buy_used": null,
   "remarks": "正規代理店の【シリアル番号あり】購入証明原本(納品書、レシート等)の提出が必要。※買取後に使用済み/非アクティベートの場合は返品対応となります。ご了承の上お申し込み下さい"
  },
@@ -3469,7 +3514,7 @@
   "name": "AirPods Pro 3 MFHP4J/A",
   "sub": "",
   "jan": "4549995635232",
-  "buy": 30500,
+  "buy": 31000,
   "buy_used": null,
   "remarks": "保証開始-2500"
  },
@@ -3478,7 +3523,7 @@
   "name": "AirPods 4 MXP63J/A",
   "sub": "",
   "jan": "4549995519860",
-  "buy": 16000,
+  "buy": 15500,
   "buy_used": null,
   "remarks": "保証開始-1500\r\nシールあり-1500"
  },
@@ -3487,16 +3532,7 @@
   "name": "AirPods 4 アクティブノイズキャンセリング搭載モデル MXP93J/A",
   "sub": "",
   "jan": "4549995519921",
-  "buy": 18000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S012271",
-  "name": "AirPods Max 2 MHWK4ZA/A ミッドナイト",
-  "sub": "",
-  "jan": "4549995687149",
-  "buy": 63500,
+  "buy": 17000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3505,7 +3541,7 @@
   "name": "AirPods Max 2 MHWM4ZA/A ブルー",
   "sub": "",
   "jan": "4549995687163",
-  "buy": 63500,
+  "buy": 64500,
   "buy_used": null,
   "remarks": ""
  },
@@ -3514,7 +3550,7 @@
   "name": "AirPods Max 2 MHWL4ZA/A スターライト",
   "sub": "",
   "jan": "4549995687156",
-  "buy": 63500,
+  "buy": 64500,
   "buy_used": null,
   "remarks": ""
  },
@@ -3523,7 +3559,7 @@
   "name": "AirPods Max 2 MHWN4ZA/A オレンジ",
   "sub": "",
   "jan": "4549995687170",
-  "buy": 63500,
+  "buy": 64500,
   "buy_used": null,
   "remarks": ""
  },
@@ -3532,7 +3568,7 @@
   "name": "AirPods Max 2 MHWP4ZA/A パープル",
   "sub": "",
   "jan": "4549995687187",
-  "buy": 63500,
+  "buy": 64500,
   "buy_used": null,
   "remarks": ""
  },
@@ -3541,7 +3577,7 @@
   "name": "SONY WF-1000XM6 BZ ブラック",
   "sub": "",
   "jan": "4548736171763",
-  "buy": 32000,
+  "buy": 31500,
   "buy_used": null,
   "remarks": ""
  },
@@ -3550,7 +3586,7 @@
   "name": "SONY WF-1000XM6 SZ プラチナシルバー",
   "sub": "",
   "jan": "4548736171817",
-  "buy": 32500,
+  "buy": 31500,
   "buy_used": null,
   "remarks": ""
  },
@@ -3559,7 +3595,7 @@
   "name": "SONY WF-1000XM5 [ブラック]",
   "sub": "",
   "jan": "4548736143470",
-  "buy": 18500,
+  "buy": 19000,
   "buy_used": null,
   "remarks": "店舗シールあり減額2000円"
  },
@@ -3568,7 +3604,7 @@
   "name": "SONY WF-1000XM5 [プラチナシルバー]",
   "sub": "",
   "jan": "4548736143531",
-  "buy": 18500,
+  "buy": 19000,
   "buy_used": null,
   "remarks": "店舗シールあり減額2000円"
  },
@@ -3577,7 +3613,7 @@
   "name": "SONY WF-1000XM5 (P) [スモーキーピンク]",
   "sub": "",
   "jan": "4548736163614",
-  "buy": 18500,
+  "buy": 19000,
   "buy_used": null,
   "remarks": "店舗シールあり減額2000円"
  },
@@ -3622,7 +3658,7 @@
   "name": "Panasonic Technics EAH-AZ100-N シャンパンゴールド",
   "sub": "",
   "jan": "4549980975312",
-  "buy": 24500,
+  "buy": 23000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3631,7 +3667,7 @@
   "name": "Panasonic Technics EAH-AZ100-S シルバー",
   "sub": "",
   "jan": "4549980797297",
-  "buy": 24500,
+  "buy": 23000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3640,7 +3676,7 @@
   "name": "Panasonic Technics EAH-AZ100-K ブラック",
   "sub": "",
   "jan": "4549980797280",
-  "buy": 24000,
+  "buy": 22500,
   "buy_used": null,
   "remarks": ""
  },
@@ -3717,20 +3753,20 @@
   "remarks": ""
  },
  {
-  "id": "S013978",
-  "name": "Amazon Kindle 16GB グラファイト 2026年発売",
+  "id": "S013977",
+  "name": "Amazon Kindle 16GB ウベパープル 2026年発売",
   "sub": "",
-  "jan": "840414601390",
-  "buy": 25400,
+  "jan": "840414689626",
+  "buy": 25300,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
  {
-  "id": "S013979",
-  "name": "Amazon Kindle 32GB アルペンスカイブルー 2026年発売",
+  "id": "S013978",
+  "name": "Amazon Kindle 16GB グラファイト 2026年発売",
   "sub": "",
-  "jan": "0840414603783",
-  "buy": 30000,
+  "jan": "840414601390",
+  "buy": 25300,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3739,7 +3775,7 @@
   "name": "Amazon Kindle 32GB シーグラスグリーン 2026年発売",
   "sub": "",
   "jan": "0840414659148",
-  "buy": 30000,
+  "buy": 30600,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3748,7 +3784,7 @@
   "name": "Amazon Kindle Paperwhite 16GB グラファイト 2026年発売",
   "sub": "",
   "jan": "0840268907280",
-  "buy": 34000,
+  "buy": 34200,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3775,7 +3811,7 @@
   "name": "New Kindle 16GB マッチャ 2024年発売",
   "sub": "",
   "jan": "0840414673731",
-  "buy": 17400,
+  "buy": 17500,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3784,7 +3820,7 @@
   "name": "New Kindle 16GB ブラック 2024年発売",
   "sub": "",
   "jan": "0840414617858",
-  "buy": 17400,
+  "buy": 17500,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3793,7 +3829,7 @@
   "name": "New Kindle Paperwhite 16GB ブラック 2024年発売",
   "sub": "",
   "jan": "0840268942847",
-  "buy": 23500,
+  "buy": 23200,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3802,7 +3838,16 @@
   "name": "New Kindle Paperwhite シグニチャーエディション 32GB メタリックジェード",
   "sub": "2024年発売",
   "jan": "0840268918132",
-  "buy": 29100,
+  "buy": 29600,
+  "buy_used": null,
+  "remarks": "アカウント登録済みは買取不可"
+ },
+ {
+  "id": "S008187",
+  "name": "New Kindle Paperwhite シグニチャーエディション 32GB メタリックブラック",
+  "sub": "2024年発売",
+  "jan": "0840268929282",
+  "buy": 29600,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3838,7 +3883,7 @@
   "name": "ガーミン Approach S50 [Black]",
   "sub": "",
   "jan": "753759350741",
-  "buy": 38500,
+  "buy": 37500,
   "buy_used": null,
   "remarks": ""
  },
@@ -3847,7 +3892,7 @@
   "name": "Dyson V12 Detect Slim Fluffy SV46 FF",
   "sub": "",
   "jan": "5025155106518",
-  "buy": 41500,
+  "buy": 39000,
   "buy_used": null,
   "remarks": "開封品買取不可"
  },
@@ -3874,7 +3919,7 @@
   "name": "Panasonic EH-NA0J-H [ミストグレー]",
   "sub": "",
   "jan": "4549980747773",
-  "buy": 27500,
+  "buy": 27000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3892,7 +3937,7 @@
   "name": "Panasonic EH-NA0J-W [ウォームホワイト]",
   "sub": "",
   "jan": "4549980652954",
-  "buy": 27500,
+  "buy": 27000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3901,7 +3946,7 @@
   "name": "Panasonic EH-NA0J-P [ラベンダーピンク]",
   "sub": "",
   "jan": "4549980652947",
-  "buy": 27500,
+  "buy": 27000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3946,7 +3991,7 @@
   "name": "Panasonic ナノケア EH-NA0K-P [さくらピンク]",
   "sub": "",
   "jan": "4549980975039",
-  "buy": 28000,
+  "buy": 27000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3991,25 +4036,16 @@
   "name": "SpaceX 2534013 Starlink Standard kit V4",
   "sub": "",
   "jan": "0850049670180",
-  "buy": 36000,
+  "buy": 33000,
   "buy_used": null,
   "remarks": "新品未開封、アカウント紐づけ解除品のみ買取"
- },
- {
-  "id": "S012097",
-  "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
-  "sub": "",
-  "jan": "0850049670302",
-  "buy": 26800,
-  "buy_used": null,
-  "remarks": "来店+200\r\n新品未開封、アカウント紐づけ解除品のみ買取"
  },
  {
   "id": "S013214",
   "name": "Amazon Fire TV Stick HD 2026年モデル TVer/YouTubeボタン付",
   "sub": "",
   "jan": "0840414639447",
-  "buy": 3000,
+  "buy": 3200,
   "buy_used": null,
   "remarks": "アカウント登録済みおよび盗難報告品買取不可"
  },
@@ -4027,7 +4063,7 @@
   "name": "Fire TV Stick 4K Select 2026年発売",
   "sub": "",
   "jan": "0840414696372",
-  "buy": 3700,
+  "buy": 3800,
   "buy_used": null,
   "remarks": "アカウント登録済みおよび盗難報告品買取不可"
  },
@@ -4084,6 +4120,15 @@
   "buy": 5100,
   "buy_used": null,
   "remarks": ""
+ },
+ {
+  "id": "S014238",
+  "name": "Apple TV 4K 第4世代 128GB MLFF4J/A",
+  "sub": "",
+  "jan": "4549995743371",
+  "buy": 45000,
+  "buy_used": null,
+  "remarks": "保証開始-3000"
  },
  {
   "id": "S003435",
@@ -4207,7 +4252,7 @@
   "name": "Panasonic ES-PV6A-W [マーブルホワイト]",
   "sub": "",
   "jan": "4549980711972",
-  "buy": 28000,
+  "buy": 29500,
   "buy_used": null,
   "remarks": ""
  },
@@ -4243,7 +4288,7 @@
   "name": "パナソニック ラムダッシュ パームイン LITE ES-P330U-H [ミストグレー]",
   "sub": "",
   "jan": "4549980885512",
-  "buy": 14000,
+  "buy": 14500,
   "buy_used": null,
   "remarks": ""
  },
@@ -4252,7 +4297,7 @@
   "name": "ブラウン シリーズ9 Sport+ 9350cc [ブラック]",
   "sub": "",
   "jan": "4987176283986",
-  "buy": 23500,
+  "buy": 21500,
   "buy_used": null,
   "remarks": ""
  },
@@ -4302,56 +4347,20 @@
   "remarks": ""
  },
  {
-  "id": "S013250",
-  "name": "シャープ PK-18S03-H [ライトグレー]",
+  "id": "S013918",
+  "name": "東芝 石窯ドーム ER-D3000C(W) [ルナホワイト]",
   "sub": "",
-  "jan": "4550556198202",
-  "buy": 14000,
+  "jan": "4904530145254",
+  "buy": 48500,
   "buy_used": null,
   "remarks": ""
  },
  {
-  "id": "S013211",
-  "name": "東芝 石窯ドーム ER-D70B(K) [ブラック]",
+  "id": "S013917",
+  "name": "東芝 石窯ドーム ER-D3000C(K) [ブラック]",
   "sub": "",
-  "jan": "4904530136931",
-  "buy": 24000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011247",
-  "name": "SHARP CV-TH150-W [ホワイト系]",
-  "sub": "",
-  "jan": "4550556164061",
-  "buy": 36000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011598",
-  "name": "象印 EE-DF50-WA [ホワイト]",
-  "sub": "",
-  "jan": "4974305231123",
-  "buy": 17000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011599",
-  "name": "象印 EE-RU50-WA [ホワイト]",
-  "sub": "",
-  "jan": "4974305231154",
-  "buy": 13000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S012005",
-  "name": "ダイキン MC556A-W [ホワイト]",
-  "sub": "",
-  "jan": "4573535477778",
-  "buy": 32500,
+  "jan": "4904530145261",
+  "buy": 48500,
   "buy_used": null,
   "remarks": ""
  },
@@ -4369,7 +4378,7 @@
   "name": "シャープ HYBRID365 CV-UH160-W [ホワイト系]",
   "sub": "",
   "jan": "4550556190107",
-  "buy": 49000,
+  "buy": 53000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4378,25 +4387,7 @@
   "name": "パナソニック KX-PD360DL-W [ホワイト]",
   "sub": "",
   "jan": "4549980788721",
-  "buy": 19000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S013010",
-  "name": "パナソニック KX-PD360DW-W [ホワイト]",
-  "sub": "",
-  "jan": "4549980788820",
-  "buy": 29000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S012737",
-  "name": "パナソニック NC-A58-K [ブラック]",
-  "sub": "",
-  "jan": "4549980869505",
-  "buy": 15500,
+  "buy": 20800,
   "buy_used": null,
   "remarks": ""
  },
@@ -4405,7 +4396,7 @@
   "name": "パナソニック ストラーダ F1X PREMIUM10 CN-F1X10C1DA",
   "sub": "",
   "jan": "4550719154809",
-  "buy": 150000,
+  "buy": 145000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4428,24 +4419,6 @@
   "remarks": ""
  },
  {
-  "id": "S001845",
-  "name": "Panasonic  CY-ET2010D",
-  "sub": "",
-  "jan": "4549980030721",
-  "buy": 11500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S006190",
-  "name": "コムテック ZDR048",
-  "sub": "",
-  "jan": "4952040150572",
-  "buy": 28500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S011010",
   "name": "コムテック ZDR065",
   "sub": "",
@@ -4459,7 +4432,7 @@
   "name": "コムテック ZDR-550D",
   "sub": "",
   "jan": "4952040150725",
-  "buy": 16000,
+  "buy": 18000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4468,7 +4441,7 @@
   "name": "パイオニア DMH-SZ500",
   "sub": "",
   "jan": "4988028514760",
-  "buy": 34500,
+  "buy": 33500,
   "buy_used": null,
   "remarks": ""
  },
@@ -4477,7 +4450,7 @@
   "name": "ケンウッド DDX5020SR",
   "sub": "",
   "jan": "4975514066032",
-  "buy": 26000,
+  "buy": 27000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4531,7 +4504,7 @@
   "name": "CANON PowerShot GOLF",
   "sub": "",
   "jan": "4549292231083",
-  "buy": 31000,
+  "buy": 32000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4540,7 +4513,7 @@
   "name": "ニコン COOLSHOT LITE STABILIZED",
   "sub": "",
   "jan": "4580130921230",
-  "buy": 31500,
+  "buy": 31000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4549,7 +4522,7 @@
   "name": "ブッシュネル PINSEEKER PRO XM JOLT",
   "sub": "",
   "jan": "4580313182984",
-  "buy": 46000,
+  "buy": 45000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4558,7 +4531,7 @@
   "name": "ニコン COOLSHOT PRO III STABILIZED",
   "sub": "",
   "jan": "4580130921902",
-  "buy": 41500,
+  "buy": 40000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4882,17 +4855,8 @@
   "name": "桃太郎電鉄2 ～あなたの町も きっとある～ 東日本編+西日本編 /Switch 2",
   "sub": "",
   "jan": "4988602179231",
-  "buy": 4400,
-  "buy_used": 3500,
-  "remarks": "中古外箱なし-1000"
- },
- {
-  "id": "S010136",
-  "name": "牧場物語 Let's 風のグランドバザール/Switch 2",
-  "sub": "",
-  "jan": "4535506303950",
-  "buy": 4000,
-  "buy_used": 2700,
+  "buy": 4300,
+  "buy_used": 3000,
   "remarks": "中古外箱なし-1000"
  },
  {
@@ -4954,7 +4918,7 @@
   "name": "New スーパーマリオブラザーズ U デラックス",
   "sub": "",
   "jan": "4902370541281",
-  "buy": 4400,
+  "buy": 4300,
   "buy_used": 2000,
   "remarks": "中古外箱なし-1000"
  },
@@ -5170,7 +5134,7 @@
   "name": "FUJIFILM X-T30 III ボディ [シルバー]",
   "sub": "",
   "jan": "4547410562408",
-  "buy": 121000,
+  "buy": 120000,
   "buy_used": null,
   "remarks": "印なしのみ"
  },
@@ -5179,7 +5143,7 @@
   "name": "FUJIFILM X-T30 III ボディ [ブラック]",
   "sub": "",
   "jan": "4547410562651",
-  "buy": 121000,
+  "buy": 120000,
   "buy_used": null,
   "remarks": "印なしのみ"
  },
@@ -5188,7 +5152,7 @@
   "name": "FUJIFILM X-T30 III ボディ [チャコールシルバー]",
   "sub": "",
   "jan": "4547410562699",
-  "buy": 121000,
+  "buy": 120000,
   "buy_used": null,
   "remarks": "印なしのみ"
  },
@@ -5296,7 +5260,7 @@
   "name": "SONY サイバーショット DSC-RX100M7",
   "sub": "",
   "jan": "4548736106284",
-  "buy": 148000,
+  "buy": 147000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -5755,7 +5719,7 @@
   "name": "NIKKOR Z 24-120mm f/4 S",
   "sub": "",
   "jan": "4960759906274",
-  "buy": 113000,
+  "buy": 110000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -5908,7 +5872,7 @@
   "name": "TAMRON 17-70mm F/2.8 Di III-A VC RXD (Model B070)",
   "sub": "",
   "jan": "4960371006734",
-  "buy": 65000,
+  "buy": 64000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -6322,7 +6286,7 @@
   "name": "Apple Watch Series 12 GPSモデル 42mm MJED4X/A [ライトゴールド・サンドスポーツバンド S/M]",
   "sub": "",
   "jan": "4549995737073",
-  "buy": 55000,
+  "buy": 54000,
   "buy_used": null,
   "remarks": ""
  },
@@ -6331,7 +6295,7 @@
   "name": "Apple Watch Series 12 GPSモデル 42mm MJEE4X/A [ライトゴールド・サンドスポーツバンド M/L]",
   "sub": "",
   "jan": "4549995737080",
-  "buy": 55000,
+  "buy": 54000,
   "buy_used": null,
   "remarks": ""
  },
@@ -6340,7 +6304,7 @@
   "name": "Apple Watch Series 12 GPSモデル 42mm MJEA4X/A [ブラック・ブラックスポーツバンド S/M]",
   "sub": "",
   "jan": "4549995737059",
-  "buy": 55000,
+  "buy": 54000,
   "buy_used": null,
   "remarks": ""
  },
@@ -6349,7 +6313,7 @@
   "name": "Apple Watch Series 12 GPSモデル 42mm MJEC4X/A [ブラック・ブラックスポーツバンド M/L]",
   "sub": "",
   "jan": "4549995737066",
-  "buy": 55000,
+  "buy": 54000,
   "buy_used": null,
   "remarks": ""
  },
@@ -6358,7 +6322,7 @@
   "name": "Apple Watch Series 12 GPSモデル 42mm MJE74X/A [スペースグレイ・ネイビーブルースポーツバンド S/M]",
   "sub": "",
   "jan": "4549995737035",
-  "buy": 55000,
+  "buy": 54000,
   "buy_used": null,
   "remarks": ""
  },
@@ -6367,7 +6331,7 @@
   "name": "Apple Watch Series 12 GPSモデル 42mm MJE94X/A [スペースグレイ・ネイビーブルースポーツバンド M/L]",
   "sub": "",
   "jan": "4549995737042",
-  "buy": 55000,
+  "buy": 54000,
   "buy_used": null,
   "remarks": ""
  },
@@ -6376,7 +6340,7 @@
   "name": "Apple Watch Series 12 GPSモデル 42mm MJEF4X/A [ダークブロンズ・オリーブスポーツバンド S/M]",
   "sub": "",
   "jan": "4549995737097",
-  "buy": 55000,
+  "buy": 54000,
   "buy_used": null,
   "remarks": ""
  },
@@ -6385,7 +6349,7 @@
   "name": "Apple Watch Series 12 GPSモデル 42mm MJEG4X/A [ダークブロンズ・オリーブスポーツバンド M/L]",
   "sub": "",
   "jan": "4549995737103",
-  "buy": 55000,
+  "buy": 54000,
   "buy_used": null,
   "remarks": ""
  },
@@ -6394,7 +6358,7 @@
   "name": "Apple Watch Series 12 GPSモデル 42mm MKDC4X/A [ダークブロンズ・ダークブロンズミラネーゼループ]",
   "sub": "",
   "jan": "4549995737875",
-  "buy": 55000,
+  "buy": 54000,
   "buy_used": null,
   "remarks": ""
  },
@@ -7042,7 +7006,7 @@
   "name": "MDH74J/A MacBook Air 13.6インチ Liquid Retinaディスプレイ シルバー",
   "sub": "16G+512GB M5",
   "jan": "4549995656664",
-  "buy": 185000,
+  "buy": 180000,
   "buy_used": null,
   "remarks": ""
  },
@@ -7051,7 +7015,7 @@
   "name": "MDHA4J/A MacBook Air 13.6インチ Liquid Retinaディスプレイ スターライト",
   "sub": "16G+512GB M5",
   "jan": "4549995656725",
-  "buy": 185000,
+  "buy": 180000,
   "buy_used": null,
   "remarks": ""
  },
@@ -7060,7 +7024,7 @@
   "name": "MDHH4J/A MacBook Air 13.6インチ Liquid Retinaディスプレイ スカイブルー",
   "sub": "16G+512GB M5",
   "jan": "4549995656848",
-  "buy": 185000,
+  "buy": 180000,
   "buy_used": null,
   "remarks": ""
  },
@@ -7204,7 +7168,7 @@
   "name": "EPSON EB-W55",
   "sub": "",
   "jan": "4988617529915",
-  "buy": 68500,
+  "buy": 60000,
   "buy_used": null,
   "remarks": ""
  },
@@ -7213,7 +7177,7 @@
   "name": "EPSON EB-E12",
   "sub": "",
   "jan": "4988617529908",
-  "buy": 42000,
+  "buy": 40000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8199,15 +8163,6 @@
   "remarks": ""
  },
  {
-  "id": "S008187",
-  "name": "New Kindle Paperwhite シグニチャーエディション 32GB メタリックブラック",
-  "sub": "2024年発売",
-  "jan": "0840268929282",
-  "buy": 29100,
-  "buy_used": null,
-  "remarks": "アカウント登録済みは買取不可"
- },
- {
   "id": "S003357",
   "name": "ガーミン Forerunner 265S 010-02810-45 [Pink]",
   "sub": "",
@@ -8464,7 +8419,7 @@
   "name": "ガーミン vivoactive 6 010-02985-31 [Bone/Lunar Gold]",
   "sub": "",
   "jan": "753759352110",
-  "buy": 37500,
+  "buy": 35000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8473,7 +8428,7 @@
   "name": "ガーミン vivoactive 6 010-02985-32 [Jasper Green/J. Green Metallic]",
   "sub": "",
   "jan": "753759352127",
-  "buy": 37500,
+  "buy": 34000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8482,7 +8437,7 @@
   "name": "ガーミン vivoactive 6 010-02985-33 [Pink Dawn/P. Dawn Metallic]",
   "sub": "",
   "jan": "753759352134",
-  "buy": 37500,
+  "buy": 35000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8491,7 +8446,7 @@
   "name": "ガーミン Forerunner 970 010-02969-50 [Black]",
   "sub": "",
   "jan": "753759354664",
-  "buy": 80000,
+  "buy": 77000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8518,7 +8473,7 @@
   "name": "ガーミン Instinct 3 AMOLED 50mm 010-03020-30 [Black]",
   "sub": "",
   "jan": "753759348762",
-  "buy": 60000,
+  "buy": 57000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8536,7 +8491,7 @@
   "name": "ガーミン Instinct 3 AMOLED 45mm 010-02936-30 [Black]",
   "sub": "",
   "jan": "753759344665",
-  "buy": 51000,
+  "buy": 50000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8545,7 +8500,7 @@
   "name": "ガーミン Instinct 3 Dual Power 50mm 010-02935-30 [Black/Charcoal]",
   "sub": "",
   "jan": "753759349356",
-  "buy": 55000,
+  "buy": 50000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8563,7 +8518,7 @@
   "name": "ガーミン Forerunner 570 47mm 010-02971-30 [Black]",
   "sub": "",
   "jan": "753759354541",
-  "buy": 52500,
+  "buy": 52000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8608,7 +8563,7 @@
   "name": "ガーミン Venu 4 45mm 010-03014-30 [Slate/Black]",
   "sub": "",
   "jan": "753759362584",
-  "buy": 50500,
+  "buy": 50000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8635,7 +8590,7 @@
   "name": "ガーミン Venu 4 41mm 010-03013-30 [Lunar Gold/Bone]",
   "sub": "",
   "jan": "753759362706",
-  "buy": 54500,
+  "buy": 53000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8671,7 +8626,7 @@
   "name": "ガーミン Forerunner 170 010-03920-40 [Black/Amp Yellow]",
   "sub": "",
   "jan": "753759375867",
-  "buy": 32000,
+  "buy": 31000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8689,7 +8644,7 @@
   "name": "ガーミン Forerunner 70 010-04307-30 [Black]",
   "sub": "",
   "jan": "753759375683",
-  "buy": 28000,
+  "buy": 27000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8806,7 +8761,7 @@
   "name": "Dyson PencilVac Fluffycones SV50 FC [マットブラック]",
   "sub": "",
   "jan": "5025155116425",
-  "buy": 46000,
+  "buy": 42000,
   "buy_used": null,
   "remarks": "開封品買取不可"
  },
@@ -8824,9 +8779,18 @@
   "name": "Dyson V12 Detect Slim Fluffy SV46 FF2 [シルバー]",
   "sub": "",
   "jan": "5025155139349",
-  "buy": 37000,
+  "buy": 38000,
   "buy_used": null,
   "remarks": "未開封のみ"
+ },
+ {
+  "id": "S014236",
+  "name": "ダイソン Dyson V12 Detect Slim Absolute SV46 ABL2 [シルバー]",
+  "sub": "",
+  "jan": "5025155139196",
+  "buy": 47000,
+  "buy_used": null,
+  "remarks": "開封品買取不可"
  },
  {
   "id": "S002839",
@@ -9148,7 +9112,7 @@
   "name": "パナソニック バイタリフト かっさ EH-SP86-K [ブラック]",
   "sub": "",
   "jan": "4549980878866",
-  "buy": 28500,
+  "buy": 28000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9328,7 +9292,7 @@
   "name": "シャープ Plasmacluster Beauty IB-P802-W [ルミナスホワイト]",
   "sub": "",
   "jan": "4550556143875",
-  "buy": 17500,
+  "buy": 16000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9337,7 +9301,7 @@
   "name": "シャープ Plasmacluster Beauty IB-P802-B [ミッドナイトブラック]",
   "sub": "",
   "jan": "4550556143882",
-  "buy": 17500,
+  "buy": 16000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10129,7 +10093,7 @@
   "name": "象印 豪熱大火力 NW-YD10-BA [ブラック]",
   "sub": "",
   "jan": "4974305232311",
-  "buy": 27000,
+  "buy": 24000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10138,7 +10102,7 @@
   "name": "象印 豪熱大火力 NW-YD10-WA [ホワイト]",
   "sub": "",
   "jan": "4974305232328",
-  "buy": 27000,
+  "buy": 26000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10507,7 +10471,7 @@
   "name": "パナソニック ラムダッシュPRO ES-L670U-K [クラフトブラック]",
   "sub": "",
   "jan": "4549980852378",
-  "buy": 41500,
+  "buy": 40500,
   "buy_used": null,
   "remarks": ""
  },
@@ -10534,7 +10498,7 @@
   "name": "パナソニック ラムダッシュPRO ES-L650U-K [クラフトブラック]",
   "sub": "",
   "jan": "4549980852385",
-  "buy": 34000,
+  "buy": 32500,
   "buy_used": null,
   "remarks": ""
  },
@@ -10570,7 +10534,7 @@
   "name": "パナソニック ラムダッシュPRO 6 ES-L690U-K [クラフトブラック]",
   "sub": "",
   "jan": "4549980852361",
-  "buy": 48000,
+  "buy": 48500,
   "buy_used": null,
   "remarks": ""
  },
@@ -10579,7 +10543,7 @@
   "name": "パナソニック ラムダッシュPRO ES-L650D-K [クラフトブラック]",
   "sub": "",
   "jan": "4549980852392",
-  "buy": 33000,
+  "buy": 32000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10633,7 +10597,7 @@
   "name": "パナソニック ラムダッシュPRO 5 ES-L551D-K [マットブラック]",
   "sub": "",
   "jan": "4549980979983",
-  "buy": 19000,
+  "buy": 20000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10714,7 +10678,7 @@
   "name": "ブラウン シリーズ9 Pro+ 9657cc [マットシルバー]",
   "sub": "",
   "jan": "4987176269775",
-  "buy": 36000,
+  "buy": 35000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10741,7 +10705,7 @@
   "name": "ブラウン シリーズ9 Pro+ 9617s [マットシルバー]",
   "sub": "",
   "jan": "4987176269867",
-  "buy": 30000,
+  "buy": 27000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10822,7 +10786,7 @@
   "name": "パナソニック ラムダッシュ パームイン PRO ES-P690U-S [メタルシルバー]",
   "sub": "",
   "jan": "4550719178386",
-  "buy": 66000,
+  "buy": 68000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10849,7 +10813,7 @@
   "name": "パナソニック ラムダッシュ パームイン ES-P530U-K [マットブラック]",
   "sub": "",
   "jan": "4550719178447",
-  "buy": 25500,
+  "buy": 26000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11029,7 +10993,7 @@
   "name": "パナソニック ラムダッシュPRO 5 ES-L572U-S [チタンシルバー]",
   "sub": "",
   "jan": "4550719178041",
-  "buy": 29000,
+  "buy": 28000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11115,11 +11079,20 @@
   "remarks": ""
  },
  {
+  "id": "S014321",
+  "name": "ブラウン シリーズ9 Pro+ 9660cc [マットブラック]",
+  "sub": "",
+  "jan": "4987176269805",
+  "buy": 33500,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
   "id": "S001550",
   "name": "Dyson　Purifier Hot + Cool HP07WS [ホワイト/シルバー]",
   "sub": "",
   "jan": "5025155051269",
-  "buy": 30000,
+  "buy": 30500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11128,7 +11101,7 @@
   "name": "Dyson　Pure Hot + Cool HP00ISN",
   "sub": "",
   "jan": "5025155041970",
-  "buy": 29000,
+  "buy": 32500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11137,43 +11110,7 @@
   "name": "Dyson Hot + Cool AM09 WN N [ホワイト/ニッケル]",
   "sub": "",
   "jan": "5025155075463",
-  "buy": 27000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S003518",
-  "name": "Dyson Pure Hot + Cool Link HP03IS [アイアン/シルバー]",
-  "sub": "",
-  "jan": "5025155045275",
-  "buy": 31000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S005586",
-  "name": "SONY REON POCKET 5 RNPK-5T/W",
-  "sub": "",
-  "jan": "4548736162532",
-  "buy": 10000,
-  "buy_used": null,
-  "remarks": "新品未開封のみ"
- },
- {
-  "id": "S009985",
-  "name": "日立 HEF-DL300G",
-  "sub": "",
-  "jan": "4526044017577",
-  "buy": 11000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S009986",
-  "name": "シャープ PJ-S3DS-W [ホワイト系]",
-  "sub": "",
-  "jan": "4550556127042",
-  "buy": 8500,
+  "buy": 28000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11182,7 +11119,7 @@
   "name": "バルミューダ The GreenFan EGF-1800-WG [ホワイトxグレー]",
   "sub": "",
   "jan": "4560330111549",
-  "buy": 15000,
+  "buy": 16000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11191,7 +11128,7 @@
   "name": "Dyson Purifier Cool TP07WS [ホワイト/シルバー]",
   "sub": "",
   "jan": "5025155051207",
-  "buy": 22000,
+  "buy": 23000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11203,15 +11140,6 @@
   "buy": 22000,
   "buy_used": null,
   "remarks": "未開封のみ"
- },
- {
-  "id": "S006079",
-  "name": "Dyson Pure Cool Link タワーファン TP03WS [ホワイト/シルバー]",
-  "sub": "",
-  "jan": "5025155029091",
-  "buy": 21500,
-  "buy_used": null,
-  "remarks": ""
  },
  {
   "id": "S010065",
@@ -11227,7 +11155,7 @@
   "name": "バルミューダ The GreenFan EGF-1800-WK [ホワイトxブラック]",
   "sub": "",
   "jan": "4560330111525",
-  "buy": 18000,
+  "buy": 17000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11236,25 +11164,16 @@
   "name": "Dyson Purifier Hot + Cool HP2 De-NOx HP12 WG [ホワイト/ゴールド]",
   "sub": "",
   "jan": "5025155100547",
-  "buy": 42000,
+  "buy": 42500,
   "buy_used": null,
   "remarks": "未開封のみ"
- },
- {
-  "id": "S010376",
-  "name": "SONY REON POCKET PRO センシングキット RNPK-P1T [ライトグレー]",
-  "sub": "",
-  "jan": "4548736171442",
-  "buy": 18500,
-  "buy_used": null,
-  "remarks": ""
  },
  {
   "id": "S010466",
   "name": "SONY REON POCKET PRO RNPK-P1 ライトグレー",
   "sub": "",
   "jan": "4548736171435",
-  "buy": 15000,
+  "buy": 14500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11263,7 +11182,7 @@
   "name": "東芝 TF-30DL28(W) [ホワイト]",
   "sub": "",
   "jan": "4904530136702",
-  "buy": 9000,
+  "buy": 7000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11304,11 +11223,20 @@
   "remarks": "未開封のみ"
  },
  {
+  "id": "S013250",
+  "name": "シャープ PK-18S03-H [ライトグレー]",
+  "sub": "",
+  "jan": "4550556198202",
+  "buy": 14000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
   "id": "S013268",
   "name": "SONY REON POCKET 6 センシングキット RNPK-6T [ライトグレー]",
   "sub": "",
   "jan": "4548736180468",
-  "buy": 20000,
+  "buy": 19000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11317,7 +11245,7 @@
   "name": "Panasonic MS-N53XD 家庭用生ごみ処理機",
   "sub": "",
   "jan": "4549980441374",
-  "buy": 70000,
+  "buy": 71000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11349,29 +11277,128 @@
   "remarks": ""
  },
  {
-  "id": "S012483",
-  "name": "象印 EVERINO ES-GX26-BM [スレートブラック]",
+  "id": "S014302",
+  "name": "東芝 石窯ドーム ER-D70C(K) [ブラック]",
   "sub": "",
-  "jan": "4974305230805",
-  "buy": 30500,
+  "jan": "4904530146534",
+  "buy": 30000,
   "buy_used": null,
   "remarks": ""
  },
  {
-  "id": "S013212",
-  "name": "象印 EVERINO ES-GX26-WA [ホワイト]",
+  "id": "S014303",
+  "name": "東芝 石窯ドーム ER-D70C(W) [ホワイト]",
   "sub": "",
-  "jan": "4974305230812",
-  "buy": 30500,
+  "jan": "4904530146527",
+  "buy": 30000,
   "buy_used": null,
   "remarks": ""
  },
  {
-  "id": "S012424",
-  "name": "東芝 石窯ドーム ER-D3000B(K) [グランブラック]",
+  "id": "S014304",
+  "name": "東芝 石窯ドーム ER-D7000C(K) [ブラック]",
   "sub": "",
-  "jan": "4904530135828",
-  "buy": 47000,
+  "jan": "4904530145216",
+  "buy": 85000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S014305",
+  "name": "東芝 石窯ドーム ER-D7000C(W) [ルナホワイト]",
+  "sub": "",
+  "jan": "4904530145209",
+  "buy": 85000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S014306",
+  "name": "パナソニック ビストロ NE-BS5E-W [オフホワイト]",
+  "sub": "",
+  "jan": "4550719178201",
+  "buy": 48000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S014307",
+  "name": "パナソニック ビストロ NE-BS5E-K [ブラック]",
+  "sub": "",
+  "jan": "4550719178188",
+  "buy": 48000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S013714",
+  "name": "シャープ PLAINLY RE-WF276-W [ホワイト]",
+  "sub": "",
+  "jan": "4550556179973",
+  "buy": 23000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S013715",
+  "name": "シャープ PLAINLY RE-WF276-B [ブラック]",
+  "sub": "",
+  "jan": "4550556179980",
+  "buy": 23000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S014308",
+  "name": "パナソニック ビストロ NE-BS8D-K [ブラック]",
+  "sub": "",
+  "jan": "4549980961766",
+  "buy": 59000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S014309",
+  "name": "パナソニック ビストロ NE-BS8D-W [オフホワイト]",
+  "sub": "",
+  "jan": "4549980977460",
+  "buy": 56000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S012481",
+  "name": "パナソニック ビストロ NE-FB2D-W [オフホワイト]",
+  "sub": "",
+  "jan": "4549980979365",
+  "buy": 34000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S014215",
+  "name": "パナソニック ビストロ NE-FB2D-K [ブラック]",
+  "sub": "",
+  "jan": "4550719176207",
+  "buy": 33000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S014310",
+  "name": "東芝 石窯ドーム ER-D4000C(K) [ブラック]",
+  "sub": "",
+  "jan": "4904530145247",
+  "buy": 55000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S014311",
+  "name": "パナソニック NE-MS4E-W [オフホワイト]",
+  "sub": "",
+  "jan": "4550719178324",
+  "buy": 33000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11380,7 +11407,7 @@
   "name": "SHARP KC-40TH7-W [ホワイト系]",
   "sub": "",
   "jan": "4974019243337",
-  "buy": 13000,
+  "buy": 14500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11403,51 +11430,6 @@
   "remarks": ""
  },
  {
-  "id": "S009445",
-  "name": "パナソニック F-YZX60B-C マットベージュ",
-  "sub": "",
-  "jan": "4549980781760",
-  "buy": 25500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S010467",
-  "name": "SHARP CV-SH150-W ホワイト系",
-  "sub": "",
-  "jan": "4550556131353",
-  "buy": 33000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S010468",
-  "name": "SHARP 除湿機 CV-S71-W ホワイト系",
-  "sub": "",
-  "jan": "4550556123907",
-  "buy": 15500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S006695",
-  "name": "SHARP CV-RH140-W [ホフイト系]",
-  "sub": "",
-  "jan": "4550556100991",
-  "buy": 30000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S010498",
-  "name": "三菱電機 MJ-PHDV24YX-W [ホワイト]",
-  "sub": "",
-  "jan": "4902901932984",
-  "buy": 65000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S010499",
   "name": "Panasonic 衣類乾燥除湿機 F-YEX120B-W",
   "sub": "",
@@ -11457,11 +11439,20 @@
   "remarks": ""
  },
  {
+  "id": "S011247",
+  "name": "SHARP CV-TH150-W [ホワイト系]",
+  "sub": "",
+  "jan": "4550556164061",
+  "buy": 35000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
   "id": "S011596",
   "name": "象印 EE-TB60-BM [ソフトブラック]",
   "sub": "",
   "jan": "4974305231420",
-  "buy": 20000,
+  "buy": 21000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11470,7 +11461,16 @@
   "name": "象印 EE-DF50-HA [グレー]",
   "sub": "",
   "jan": "4974305231130",
-  "buy": 14000,
+  "buy": 17000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S011598",
+  "name": "象印 EE-DF50-WA [ホワイト]",
+  "sub": "",
+  "jan": "4974305231123",
+  "buy": 17000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11479,7 +11479,7 @@
   "name": "象印 EE-RU35-WA [ホワイト]",
   "sub": "",
   "jan": "4974305231147",
-  "buy": 9500,
+  "buy": 10000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11493,56 +11493,11 @@
   "remarks": ""
  },
  {
-  "id": "S011602",
-  "name": "象印 EE-DF35-HA [グレー]",
-  "sub": "",
-  "jan": "4974305231116",
-  "buy": 12000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011603",
-  "name": "ダイニチ ダイニチプラス HD-LX1225(W) [スノーホワイト]",
-  "sub": "",
-  "jan": "4951272036128",
-  "buy": 30000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011606",
-  "name": "象印 EE-TB60-WA [ホワイト]",
-  "sub": "",
-  "jan": "4974305231413",
-  "buy": 20000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011607",
-  "name": "象印 EE-MB20-WA [オフホワイト]",
-  "sub": "",
-  "jan": "4974305231086",
-  "buy": 11500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011608",
-  "name": "象印 EE-DF35-WA [ホワイト]",
-  "sub": "",
-  "jan": "4974305231109",
-  "buy": 13500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S012001",
   "name": "象印 STAN. EE-FA50-BA [ブラック]",
   "sub": "",
   "jan": "4974305231000",
-  "buy": 24000,
+  "buy": 25500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11556,11 +11511,20 @@
   "remarks": ""
  },
  {
+  "id": "S012005",
+  "name": "ダイキン MC556A-W [ホワイト]",
+  "sub": "",
+  "jan": "4573535477778",
+  "buy": 32500,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
   "id": "S012007",
   "name": "パナソニック F-PX60C-W [ホワイト]",
   "sub": "",
   "jan": "4550719027448",
-  "buy": 19000,
+  "buy": 21500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11578,7 +11542,7 @@
   "name": "シャープ KI-UX70-W [ホワイト系]",
   "sub": "",
   "jan": "4550556176163",
-  "buy": 38000,
+  "buy": 37000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11592,29 +11556,11 @@
   "remarks": ""
  },
  {
-  "id": "S012011",
-  "name": "シャープ FP-T120-T [ブラウン系]",
-  "sub": "",
-  "jan": "4550556135870",
-  "buy": 51500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S006011",
-  "name": "シャープ KI-SD50-W [ホワイト系]",
-  "sub": "",
-  "jan": "4550556123860",
-  "buy": 31500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S012012",
   "name": "シャープ KI-TX70-W [ホワイト系]",
   "sub": "",
   "jan": "4550556135719",
-  "buy": 31000,
+  "buy": 33000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11623,15 +11569,6 @@
   "name": "シャープ FU-T40-W [ホワイト系]",
   "sub": "",
   "jan": "4550556134217",
-  "buy": 17000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S012014",
-  "name": "シャープ FU-T40-H [グレー系]",
-  "sub": "",
-  "jan": "4550556134224",
   "buy": 17000,
   "buy_used": null,
   "remarks": ""
@@ -11650,7 +11587,7 @@
   "name": "シャープ KI-TD50-W [ホワイト系]",
   "sub": "",
   "jan": "4550556164078",
-  "buy": 33000,
+  "buy": 32500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11659,34 +11596,7 @@
   "name": "シャープ CV-T190-W [ホワイト系]",
   "sub": "",
   "jan": "4550556164047",
-  "buy": 31000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S012690",
-  "name": "三菱電機 MJ-P180YX-W [ホワイト]",
-  "sub": "",
-  "jan": "4573637000430",
-  "buy": 37000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S012691",
-  "name": "パナソニック F-YHX90B-W [クリーンホワイト]",
-  "sub": "",
-  "jan": "4549980781746",
-  "buy": 31000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S012692",
-  "name": "シャープ CV-S180-W [ホワイト系]",
-  "sub": "",
-  "jan": "4550556123884",
-  "buy": 28000,
+  "buy": 32000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11700,29 +11610,11 @@
   "remarks": ""
  },
  {
-  "id": "S012694",
-  "name": "シャープ CV-R71-W [ホワイト系]",
-  "sub": "",
-  "jan": "4550556100977",
-  "buy": 17500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S012695",
   "name": "パナソニック F-YHX200B-W [クリーンホワイト]",
   "sub": "",
   "jan": "4549980781739",
-  "buy": 61000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S007000",
-  "name": "Panasonic 衣類乾燥除湿機 クリスタルホワイト F-YHVX120-W",
-  "sub": "",
-  "jan": "4549980547182",
-  "buy": 43000,
+  "buy": 62000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11731,7 +11623,7 @@
   "name": "Panasonic　KX-PD550DL",
   "sub": "",
   "jan": "4549980666371",
-  "buy": 22500,
+  "buy": 24300,
   "buy_used": null,
   "remarks": ""
  },
@@ -11740,7 +11632,7 @@
   "name": "Panasonic おたっくす KX-PD750DL",
   "sub": "",
   "jan": "4549980586754",
-  "buy": 28000,
+  "buy": 29000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11749,7 +11641,16 @@
   "name": "パナソニック おたっくす KX-PD750DW",
   "sub": "",
   "jan": "4549980586761",
-  "buy": 35000,
+  "buy": 39000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S013010",
+  "name": "パナソニック KX-PD360DW-W [ホワイト]",
+  "sub": "",
+  "jan": "4549980788820",
+  "buy": 30000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11767,7 +11668,7 @@
   "name": "BRAUN オーラルB iO7 iOM72J22BDBK-W",
   "sub": "",
   "jan": "4987176152848",
-  "buy": 20000,
+  "buy": 21000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11776,7 +11677,7 @@
   "name": "Panasonic  ジェットウォッシャー ドルツ EW-DJ55",
   "sub": "",
   "jan": "4549980652640",
-  "buy": 13000,
+  "buy": 14000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11785,16 +11686,7 @@
   "name": "Panasonic　ジェットウォッシャー ドルツ EW-DJ75",
   "sub": "",
   "jan": "4549980652657",
-  "buy": 14000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S005107",
-  "name": "Panasonic 音波振動ハブラシ ドルツ EW-DP57-P [ピンク]",
-  "sub": "",
-  "jan": "4549980723890",
-  "buy": 21000,
+  "buy": 15000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11803,7 +11695,7 @@
   "name": "ブラウン オーラルB iO9 iOM92B22ACBK-1W [ブラックオニキス]",
   "sub": "",
   "jan": "4987176272423",
-  "buy": 23000,
+  "buy": 24500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11812,7 +11704,7 @@
   "name": "フィリップス ソニッケアー 9900 プレステージ HX9992/21 [シャンパン]",
   "sub": "",
   "jan": "8710103968597",
-  "buy": 32000,
+  "buy": 30500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11839,16 +11731,7 @@
   "name": "フィリップス ソニッケアー ダイヤモンドクリーン 9000 HX9911/70 [ホワイト]",
   "sub": "",
   "jan": "8720689027915",
-  "buy": 18000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S013303",
-  "name": "パナソニック　音波振動ハブラシ ドルツ EW-DA18-W [白]",
-  "sub": "",
-  "jan": "4549980803332",
-  "buy": 6000,
+  "buy": 19000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11857,7 +11740,7 @@
   "name": "ブラウン オーラルB iO5 IOG52J62KBK",
   "sub": "",
   "jan": "4210201442233",
-  "buy": 12500,
+  "buy": 12000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11866,7 +11749,7 @@
   "name": "パナソニック W音波振動ハブラシ ドルツプレミアム EW-DP38-K [ブラック]",
   "sub": "",
   "jan": "4550719010112",
-  "buy": 20500,
+  "buy": 21000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11875,7 +11758,7 @@
   "name": "パナソニック 音波振動ハブラシ ドルツ EW-DA48-A [ディープネイビー]",
   "sub": "",
   "jan": "4549980803318",
-  "buy": 10000,
+  "buy": 11000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11884,7 +11767,7 @@
   "name": "ブラウン オーラルB iO10 iOM10442ADCB",
   "sub": "",
   "jan": "4987176160720",
-  "buy": 33000,
+  "buy": 31000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11893,7 +11776,7 @@
   "name": "パナソニック W音波振動ハブラシ ドルツプレミアム EW-DP58-W [パールホワイト]",
   "sub": "",
   "jan": "4550719010075",
-  "buy": 25500,
+  "buy": 27000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11911,7 +11794,7 @@
   "name": "パナソニック ジェットウォッシャー ドルツ EW-DJ42",
   "sub": "",
   "jan": "4549980652633",
-  "buy": 10500,
+  "buy": 11000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11920,7 +11803,7 @@
   "name": "パナソニック ジェットウォッシャー ナノクレンズ ドルツ EW-NJ80-W [白]",
   "sub": "",
   "jan": "4549980755402",
-  "buy": 23000,
+  "buy": 24500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11929,7 +11812,7 @@
   "name": "パナソニック 音波振動ハブラシ ドルツ EW-DT63-N [シャンパンゴールド]",
   "sub": "",
   "jan": "4549980723876",
-  "buy": 17000,
+  "buy": 18500,
   "buy_used": null,
   "remarks": ""
  },
@@ -11938,7 +11821,7 @@
   "name": "パナソニック W音波振動ハブラシ スマート ドルツプレミアム EW-DT88-K [スペースブラック]",
   "sub": "",
   "jan": "4550719010068",
-  "buy": 35000,
+  "buy": 37000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11947,7 +11830,7 @@
   "name": "TWINBIRD 全自動コーヒーメーカー CM-D457B",
   "sub": "",
   "jan": "4975058445713",
-  "buy": 19000,
+  "buy": 22000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11965,7 +11848,7 @@
   "name": "DeLonghi　マグニフィカS ECAM22112W [ホワイト]",
   "sub": "",
   "jan": "4988371024183",
-  "buy": 52500,
+  "buy": 53000,
   "buy_used": null,
   "remarks": "新品未開封のみ"
  },
@@ -11974,7 +11857,7 @@
   "name": "デロンギ マグニフィカ スタート ECAM22020W [ホワイト]",
   "sub": "",
   "jan": "4988371024763",
-  "buy": 63500,
+  "buy": 65000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11983,7 +11866,7 @@
   "name": "デロンギ マグニフィカ スタート ECAM22020B [ブラック]",
   "sub": "",
   "jan": "4988371024756",
-  "buy": 60000,
+  "buy": 64000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11992,7 +11875,16 @@
   "name": "デロンギ ディナミカ ECAM35035W",
   "sub": "",
   "jan": "4988371023957",
-  "buy": 80000,
+  "buy": 82000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S012737",
+  "name": "パナソニック NC-A58-K [ブラック]",
+  "sub": "",
+  "jan": "4549980869505",
+  "buy": 16000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12001,7 +11893,7 @@
   "name": "ツインバ-ドCM-D465B",
   "sub": "",
   "jan": "4975058446512",
-  "buy": 26000,
+  "buy": 27000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12010,16 +11902,7 @@
   "name": "シロカ カフェばこPRO SC-C281TD [ダークブラウン]",
   "sub": "",
   "jan": "4589919846870",
-  "buy": 20500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S003963",
-  "name": "Panasonic ストラーダ CN-HE02D",
-  "sub": "",
-  "jan": "4549980657232",
-  "buy": 60000,
+  "buy": 22500,
   "buy_used": null,
   "remarks": ""
  },
@@ -12037,7 +11920,7 @@
   "name": "ALPINE フローティングビッグX 11 XF11NX2S",
   "sub": "",
   "jan": "4958043198986",
-  "buy": 132000,
+  "buy": 130000,
   "buy_used": null,
   "remarks": "台数限定"
  },
@@ -12060,20 +11943,11 @@
   "remarks": ""
  },
  {
-  "id": "S008760",
-  "name": "パナソニック ストラーダ CN-F1D9C1D",
-  "sub": "",
-  "jan": "4549980762950",
-  "buy": 96000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S008771",
   "name": "ケンウッド 彩速ナビ MDV-S711HD",
   "sub": "",
   "jan": "4975514065578",
-  "buy": 62000,
+  "buy": 65000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12082,7 +11956,7 @@
   "name": "パイオニア 楽ナビ AVIC-RL722",
   "sub": "",
   "jan": "4988028532580",
-  "buy": 100000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12109,7 +11983,7 @@
   "name": "パイオニア 楽ナビ AVIC-RF722",
   "sub": "",
   "jan": "4988028532559",
-  "buy": 105000,
+  "buy": 98000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12118,7 +11992,7 @@
   "name": "パイオニア 楽ナビ AVIC-RQ722",
   "sub": "",
   "jan": "4988028532603",
-  "buy": 110000,
+  "buy": 111000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12127,7 +12001,7 @@
   "name": "ケンウッド 彩速ナビ MDR-L612W",
   "sub": "",
   "jan": "4975514066469",
-  "buy": 59000,
+  "buy": 63000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12136,7 +12010,7 @@
   "name": "パイオニア 楽ナビ AVIC-RW722",
   "sub": "",
   "jan": "4988028532658",
-  "buy": 74000,
+  "buy": 76000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12145,7 +12019,7 @@
   "name": "パイオニア 楽ナビ AVIC-RZ722",
   "sub": "",
   "jan": "4988028532696",
-  "buy": 76500,
+  "buy": 79000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12154,16 +12028,7 @@
   "name": "パナソニック ストラーダ CN-CE01WDA",
   "sub": "",
   "jan": "4550719154847",
-  "buy": 67000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S012712",
-  "name": "ケンウッド 彩速ナビ MDR-L612",
-  "sub": "",
-  "jan": "4975514066476",
-  "buy": 56000,
+  "buy": 66500,
   "buy_used": null,
   "remarks": ""
  },
@@ -12172,7 +12037,7 @@
   "name": "ケンウッド DMX7509XS",
   "sub": "",
   "jan": "4975514066858",
-  "buy": 59000,
+  "buy": 56000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12191,15 +12056,6 @@
   "sub": "",
   "jan": "4975514066841",
   "buy": 40000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S012717",
-  "name": "パイオニア FH-6500DVD",
-  "sub": "",
-  "jan": "4988028449130",
-  "buy": 22500,
   "buy_used": null,
   "remarks": ""
  },
@@ -12226,7 +12082,7 @@
   "name": "パイオニア DMH-SF700",
   "sub": "",
   "jan": "4988028444548",
-  "buy": 69000,
+  "buy": 68000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12235,7 +12091,16 @@
   "name": "パナソニック ストラーダ F1X PREMIUM10 CN-F1X10C1DA",
   "sub": "",
   "jan": "4550719154816",
-  "buy": 105000,
+  "buy": 102000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S001845",
+  "name": "Panasonic  CY-ET2010D",
+  "sub": "",
+  "jan": "4549980030721",
+  "buy": 11500,
   "buy_used": null,
   "remarks": ""
  },
@@ -12312,11 +12177,11 @@
   "remarks": ""
  },
  {
-  "id": "S008773",
-  "name": "コムテック ZDR055",
+  "id": "S006190",
+  "name": "コムテック ZDR048",
   "sub": "",
-  "jan": "4952040150558",
-  "buy": 19500,
+  "jan": "4952040150572",
+  "buy": 30000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12335,24 +12200,6 @@
   "sub": "",
   "jan": "4952040150602",
   "buy": 16000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S005286",
-  "name": "COMTEC 前後2カメラ ZDR043",
-  "sub": "",
-  "jan": "4952040150510",
-  "buy": 14000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S005288",
-  "name": "コムテック ZDR035",
-  "sub": "",
-  "jan": "4952040150237",
-  "buy": 18000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12388,7 +12235,7 @@
   "name": "パイオニア VREC-MS700D",
   "sub": "",
   "jan": "4988028531491",
-  "buy": 32000,
+  "buy": 34000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12397,16 +12244,7 @@
   "name": "コムテック HDR003",
   "sub": "",
   "jan": "4952040150619",
-  "buy": 11000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S011022",
-  "name": "ユピテル marumie Y-3200",
-  "sub": "",
-  "jan": "4968543715002",
-  "buy": 26500,
+  "buy": 15000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12415,7 +12253,7 @@
   "name": "アルパイン DVR-DM1246A-IC",
   "sub": "",
   "jan": "4958043019953",
-  "buy": 71000,
+  "buy": 68000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12433,7 +12271,7 @@
   "name": "ケンウッド DRV-R30S",
   "sub": "",
   "jan": "4975514066223",
-  "buy": 12500,
+  "buy": 13000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12442,7 +12280,7 @@
   "name": "コムテック ZDR-880M",
   "sub": "",
   "jan": "4952040150695",
-  "buy": 31500,
+  "buy": 32500,
   "buy_used": null,
   "remarks": ""
  },
@@ -12456,29 +12294,11 @@
   "remarks": ""
  },
  {
-  "id": "S012725",
-  "name": "パイオニア VREC-MZ300D [ブラック]",
-  "sub": "",
-  "jan": "4988028537660",
-  "buy": 19500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
   "id": "S010403",
   "name": "アルパイン DVR-DM1000B-IC",
   "sub": "",
   "jan": "4958043206278",
-  "buy": 32500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S012727",
-  "name": "コムテック HDR204G",
-  "sub": "",
-  "jan": "4952040150282",
-  "buy": 13500,
+  "buy": 32800,
   "buy_used": null,
   "remarks": ""
  },
@@ -12514,7 +12334,7 @@
   "name": "パイオニア DMH-SF900",
   "sub": "",
   "jan": "4988028513107",
-  "buy": 82000,
+  "buy": 83000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12523,7 +12343,7 @@
   "name": "パイオニア FH-8500DVS",
   "sub": "",
   "jan": "4988028416354",
-  "buy": 29000,
+  "buy": 30000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12532,7 +12352,7 @@
   "name": "アルパイン DAF11Z",
   "sub": "",
   "jan": "4958043428885",
-  "buy": 73500,
+  "buy": 73600,
   "buy_used": null,
   "remarks": ""
  },
@@ -12703,7 +12523,7 @@
   "name": "ブッシュネル PINSEEKER TOUR V6 SHIFT JOLT",
   "sub": "",
   "jan": "4580313182601",
-  "buy": 31000,
+  "buy": 30000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12739,7 +12559,7 @@
   "name": "ブッシュネル PINSEEKER PRO X3 PLUS JOLT",
   "sub": "",
   "jan": "4580313182694",
-  "buy": 30000,
+  "buy": 29000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12757,7 +12577,7 @@
   "name": "ニコン COOLSHOT 20i GIII",
   "sub": "",
   "jan": "4580130921742",
-  "buy": 16500,
+  "buy": 17000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12775,7 +12595,7 @@
   "name": "ニコン COOLSHOT 50i",
   "sub": "",
   "jan": "4580130921261",
-  "buy": 20500,
+  "buy": 20000,
   "buy_used": null,
   "remarks": ""
  },
@@ -12794,6 +12614,15 @@
   "sub": "",
   "jan": "4580313183004",
   "buy": 38000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S014322",
+  "name": "ニコン COOLSHOT PRO III STABILIZED [ブラック]",
+  "sub": "",
+  "jan": "4580130923197",
+  "buy": 46000,
   "buy_used": null,
   "remarks": ""
  }
