@@ -4,7 +4,7 @@
   "name": "Nintendo Switch Lite グレー",
   "sub": "",
   "jan": "4902370542929",
-  "buy": 29000,
+  "buy": 28000,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -49,7 +49,7 @@
   "name": "Xbox series x",
   "sub": "",
   "jan": "4549576275383",
-  "buy": 135500,
+  "buy": 135000,
   "buy_used": null,
   "remarks": "来店+200\r\nJAN:4549576161617同額"
  },
@@ -67,25 +67,25 @@
   "name": "Meta Quest 3 512GB",
   "sub": "",
   "jan": "815820024170",
-  "buy": 94000,
+  "buy": 94300,
   "buy_used": null,
   "remarks": "来店+200"
- },
- {
-  "id": "S010131",
-  "name": "マリオカート ワールド/Switch 2",
-  "sub": "",
-  "jan": "4902370553260",
-  "buy": 7800,
-  "buy_used": 4500,
-  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S013739",
   "name": "グランド・セフト・オートVI /PS5",
   "sub": "",
   "jan": "4571304479312",
-  "buy": 10900,
+  "buy": 11000,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S003758",
+  "name": "instax mini Evo チェキ USB ブラウン",
+  "sub": "",
+  "jan": "4547410520125",
+  "buy": 26500,
   "buy_used": null,
   "remarks": ""
  },
@@ -112,7 +112,7 @@
   "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
   "sub": "",
   "jan": "0850049670302",
-  "buy": 20300,
+  "buy": 20500,
   "buy_used": null,
   "remarks": "来店+300\r\n新品未開封、アカウント紐づけ解除品のみ買取"
  },
@@ -121,7 +121,7 @@
   "name": "Nintendo Switch 2 国内版",
   "sub": "",
   "jan": "4902370553024",
-  "buy": 54300,
+  "buy": 53800,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -148,7 +148,7 @@
   "name": "Nintendo Switch 2 ゼルダの伝説 40周年 アニバーサリーエディション 国内版",
   "sub": "",
   "jan": "4902370554595",
-  "buy": 54500,
+  "buy": 55000,
   "buy_used": null,
   "remarks": ""
  },
@@ -157,7 +157,7 @@
   "name": "Nintendo Switch 2 Proコントローラー ゼルダの伝説 40周年 アニバーサリーエディション",
   "sub": "ディスプレイスタンド付き",
   "jan": "4902370554564",
-  "buy": 13000,
+  "buy": 12500,
   "buy_used": null,
   "remarks": ""
  },
@@ -229,7 +229,7 @@
   "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトブルー/ライトレッド BEE-A-JAAAA",
   "sub": "",
   "jan": "4902370552744",
-  "buy": 8400,
+  "buy": 8300,
   "buy_used": null,
   "remarks": ""
  },
@@ -373,7 +373,7 @@
   "name": "Nintendo Switch Lite ターコイズ",
   "sub": "",
   "jan": "4902370542943",
-  "buy": 28000,
+  "buy": 27500,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -382,7 +382,7 @@
   "name": "Nintendo Switch Lite コーラル",
   "sub": "",
   "jan": "4902370545302",
-  "buy": 29000,
+  "buy": 28000,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -391,7 +391,7 @@
   "name": "Nintendo Switch Lite イエロー",
   "sub": "",
   "jan": "4902370542936",
-  "buy": 29800,
+  "buy": 28000,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -400,7 +400,7 @@
   "name": "Nintendo Switch Lite ブルー",
   "sub": "",
   "jan": "4902370547672",
-  "buy": 29800,
+  "buy": 28000,
   "buy_used": null,
   "remarks": "来店+100"
  },
@@ -499,7 +499,7 @@
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ホワイト リミテッドエディション CFI-ZCT2JZI",
   "sub": "",
   "jan": "4948872417501",
-  "buy": 15000,
+  "buy": 14800,
   "buy_used": null,
   "remarks": ""
  },
@@ -1152,24 +1152,6 @@
   "remarks": "未開封"
  },
  {
-  "id": "S013067",
-  "name": "Steam Machine 2TB",
-  "sub": "",
-  "jan": "0814585023503",
-  "buy": 230000,
-  "buy_used": null,
-  "remarks": "未開封"
- },
- {
-  "id": "S013068",
-  "name": "Steam Machine 2TB + Steam Controller",
-  "sub": "",
-  "jan": "0814585023527",
-  "buy": 240000,
-  "buy_used": null,
-  "remarks": "未開封"
- },
- {
   "id": "S012596",
   "name": "Steam Controller",
   "sub": "",
@@ -1192,7 +1174,7 @@
   "name": "Steam Deck OLED 512GB",
   "sub": "",
   "jan": "0814585022254",
-  "buy": 135000,
+  "buy": 134000,
   "buy_used": null,
   "remarks": "来店+200\r\nJAN:0814585022605同額"
  },
@@ -1201,7 +1183,7 @@
   "name": "Steam Deck OLED 1TB",
   "sub": "",
   "jan": "0814585022308",
-  "buy": 162000,
+  "buy": 161000,
   "buy_used": null,
   "remarks": "来店+200\r\nJAN:0814585022629同額"
  },
@@ -1273,8 +1255,17 @@
   "name": "ゼルダの伝説 ブレス オブ ザ ワイルド/Switch 2",
   "sub": "",
   "jan": "4902370553291",
-  "buy": 6600,
+  "buy": 6700,
   "buy_used": 4600,
+  "remarks": "中古外箱なし-1000"
+ },
+ {
+  "id": "S010131",
+  "name": "マリオカート ワールド/Switch 2",
+  "sub": "",
+  "jan": "4902370553260",
+  "buy": 7800,
+  "buy_used": 4500,
   "remarks": "中古外箱なし-1000"
  },
  {
@@ -1291,7 +1282,7 @@
   "name": "スーパー マリオパーティ ジャンボリー Edition＋ジャンボリーTV /Switch 2",
   "sub": "",
   "jan": "4902370553352",
-  "buy": 6600,
+  "buy": 6700,
   "buy_used": 4800,
   "remarks": "中古外箱なし-1000"
  },
@@ -1930,7 +1921,7 @@
   "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
   "sub": "",
   "jan": "4547410377224",
-  "buy": 1160,
+  "buy": 1170,
   "buy_used": null,
   "remarks": "使用期限残り16ヶ月以上"
  },
@@ -1939,7 +1930,7 @@
   "name": "FUJIFILM 写ルンです シンプルエース 27枚撮り 2025版",
   "sub": "",
   "jan": "4547410550955",
-  "buy": 2530,
+  "buy": 2500,
   "buy_used": null,
   "remarks": "使用期限残り16ヶ月以上"
  },
@@ -2057,15 +2048,6 @@
   "sub": "",
   "jan": "4547410520088",
   "buy": 25500,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S003758",
-  "name": "instax mini Evo チェキ USB ブラウン",
-  "sub": "",
-  "jan": "4547410520125",
-  "buy": 26500,
   "buy_used": null,
   "remarks": ""
  },
@@ -2479,7 +2461,7 @@
   "name": "CANON PowerShot G7 X Mark III ブラック",
   "sub": "",
   "jan": "4549292137743",
-  "buy": 175000,
+  "buy": 173000,
   "buy_used": null,
   "remarks": "印あり-5000"
  },
@@ -2533,9 +2515,9 @@
   "name": "Canon PowerShot SX740 HS シルバー",
   "sub": "",
   "jan": "4549292119060",
-  "buy": 64000,
+  "buy": 63000,
   "buy_used": null,
-  "remarks": "印あり-1000"
+  "remarks": "印あり-2000"
  },
  {
   "id": "S003012",
@@ -2560,9 +2542,9 @@
   "name": "CANON PowerShot SX740 HS ブラック",
   "sub": "",
   "jan": "4549292119008",
-  "buy": 68000,
+  "buy": 65000,
   "buy_used": null,
-  "remarks": "印あり-1000"
+  "remarks": "印あり-2000"
  },
  {
   "id": "S003558",
@@ -2740,7 +2722,7 @@
   "name": "Panasonic LUMIX DC-TZ99-K ブラック",
   "sub": "",
   "jan": "4549980888247",
-  "buy": 62000,
+  "buy": 61000,
   "buy_used": null,
   "remarks": "捺印不可"
  },
@@ -2749,7 +2731,7 @@
   "name": "Panasonic LUMIX DC-TZ99-W ホワイト",
   "sub": "",
   "jan": "4549980888254",
-  "buy": 62000,
+  "buy": 61000,
   "buy_used": null,
   "remarks": "捺印不可"
  },
@@ -3658,7 +3640,7 @@
   "name": "Panasonic Technics EAH-AZ100-N シャンパンゴールド",
   "sub": "",
   "jan": "4549980975312",
-  "buy": 23000,
+  "buy": 22000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3667,7 +3649,7 @@
   "name": "Panasonic Technics EAH-AZ100-S シルバー",
   "sub": "",
   "jan": "4549980797297",
-  "buy": 23000,
+  "buy": 22000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3676,7 +3658,7 @@
   "name": "Panasonic Technics EAH-AZ100-K ブラック",
   "sub": "",
   "jan": "4549980797280",
-  "buy": 22500,
+  "buy": 22000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4036,7 +4018,7 @@
   "name": "SpaceX 2534013 Starlink Standard kit V4",
   "sub": "",
   "jan": "0850049670180",
-  "buy": 33000,
+  "buy": 32000,
   "buy_used": null,
   "remarks": "新品未開封、アカウント紐づけ解除品のみ買取"
  },
@@ -4534,6 +4516,15 @@
   "buy": 40000,
   "buy_used": null,
   "remarks": ""
+ },
+ {
+  "id": "S014390",
+  "name": "カービィのエアライダー/Switch 2",
+  "sub": "",
+  "jan": "4902370553642",
+  "buy": 4000,
+  "buy_used": 2200,
+  "remarks": "中古外箱なし-1000"
  },
  {
   "id": "S003197",
@@ -5143,7 +5134,7 @@
   "name": "FUJIFILM X-T30 III ボディ [ブラック]",
   "sub": "",
   "jan": "4547410562651",
-  "buy": 120000,
+  "buy": 118000,
   "buy_used": null,
   "remarks": "印なしのみ"
  },
@@ -8473,7 +8464,7 @@
   "name": "ガーミン Instinct 3 AMOLED 50mm 010-03020-30 [Black]",
   "sub": "",
   "jan": "753759348762",
-  "buy": 57000,
+  "buy": 55000,
   "buy_used": null,
   "remarks": ""
  },
@@ -9256,7 +9247,7 @@
   "name": "SHARP Beauty IB-WX901-B ミッドナイトブラック",
   "sub": "",
   "jan": "4550556108317",
-  "buy": 19000,
+  "buy": 17500,
   "buy_used": null,
   "remarks": ""
  },
@@ -9265,7 +9256,7 @@
   "name": "SHARP Beauty IB-WX901-W ルミナスホワイト",
   "sub": "",
   "jan": "4550556111607",
-  "buy": 19000,
+  "buy": 18500,
   "buy_used": null,
   "remarks": ""
  },
@@ -9322,6 +9313,15 @@
   "buy": 4000,
   "buy_used": null,
   "remarks": ""
+ },
+ {
+  "id": "S014402",
+  "name": "Fire TV Stick 4K B0GSHC4PWG 26年",
+  "sub": "",
+  "jan": "840414615793",
+  "buy": 3500,
+  "buy_used": null,
+  "remarks": "アカウント登録済みおよび盗難報告品買取不可"
  },
  {
   "id": "S003434",
@@ -10471,7 +10471,7 @@
   "name": "パナソニック ラムダッシュPRO ES-L670U-K [クラフトブラック]",
   "sub": "",
   "jan": "4549980852378",
-  "buy": 40500,
+  "buy": 39500,
   "buy_used": null,
   "remarks": ""
  },
@@ -10498,7 +10498,7 @@
   "name": "パナソニック ラムダッシュPRO ES-L650U-K [クラフトブラック]",
   "sub": "",
   "jan": "4549980852385",
-  "buy": 32500,
+  "buy": 32000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10678,7 +10678,7 @@
   "name": "ブラウン シリーズ9 Pro+ 9657cc [マットシルバー]",
   "sub": "",
   "jan": "4987176269775",
-  "buy": 35000,
+  "buy": 32000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11083,7 +11083,7 @@
   "name": "ブラウン シリーズ9 Pro+ 9660cc [マットブラック]",
   "sub": "",
   "jan": "4987176269805",
-  "buy": 33500,
+  "buy": 33000,
   "buy_used": null,
   "remarks": ""
  },
