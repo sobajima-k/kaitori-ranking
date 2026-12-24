@@ -1,19 +1,10 @@
 [
  {
-  "id": "S001295",
-  "name": "Nintendo Switch Lite グレー",
-  "sub": "",
-  "jan": "4902370542929",
-  "buy": 28000,
-  "buy_used": null,
-  "remarks": "来店+100"
- },
- {
   "id": "S014105",
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
   "sub": "",
   "jan": "4948872417525",
-  "buy": 17000,
+  "buy": 16000,
   "buy_used": null,
   "remarks": ""
  },
@@ -36,6 +27,15 @@
   "remarks": "来店+300"
  },
  {
+  "id": "S004555",
+  "name": "PlayStation 5 slim CFI-2000A01",
+  "sub": "",
+  "jan": "4948872415934",
+  "buy": 135000,
+  "buy_used": null,
+  "remarks": "来店 +300"
+ },
+ {
   "id": "S002914",
   "name": "PlayStation VR2 CFIJ-17000",
   "sub": "",
@@ -45,20 +45,11 @@
   "remarks": "来店+200"
  },
  {
-  "id": "S000998",
-  "name": "Xbox series x",
-  "sub": "",
-  "jan": "4549576275383",
-  "buy": 135000,
-  "buy_used": null,
-  "remarks": "来店+200\r\nJAN:4549576161617同額"
- },
- {
   "id": "S008048",
   "name": "Meta Quest 3S 128GB",
   "sub": "",
   "jan": "815820025238",
-  "buy": 50000,
+  "buy": 50100,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -76,7 +67,7 @@
   "name": "グランド・セフト・オートVI /PS5",
   "sub": "",
   "jan": "4571304479312",
-  "buy": 11000,
+  "buy": 12100,
   "buy_used": null,
   "remarks": ""
  },
@@ -112,7 +103,7 @@
   "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
   "sub": "",
   "jan": "0850049670302",
-  "buy": 20500,
+  "buy": 20700,
   "buy_used": null,
   "remarks": "来店+300\r\n新品未開封、アカウント紐づけ解除品のみ買取"
  },
@@ -301,7 +292,7 @@
   "name": "Nintendo Switch Joy-Con(L) ネオンブルー/(R) ネオンレッド　新型",
   "sub": "HAD-S-KABAH",
   "jan": "4902370550733",
-  "buy": 42000,
+  "buy": 41500,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -367,6 +358,15 @@
   "buy": 30000,
   "buy_used": null,
   "remarks": ""
+ },
+ {
+  "id": "S001295",
+  "name": "Nintendo Switch Lite グレー",
+  "sub": "",
+  "jan": "4902370542929",
+  "buy": 28000,
+  "buy_used": null,
+  "remarks": "来店+100"
  },
  {
   "id": "S001297",
@@ -535,7 +535,7 @@
   "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
   "sub": "",
   "jan": "4948872418249",
-  "buy": 55800,
+  "buy": 56000,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -556,15 +556,6 @@
   "buy": 258500,
   "buy_used": null,
   "remarks": "来店+300"
- },
- {
-  "id": "S004555",
-  "name": "PlayStation 5 slim CFI-2000A01",
-  "sub": "",
-  "jan": "4948872415934",
-  "buy": 135000,
-  "buy_used": null,
-  "remarks": "来店 +300"
  },
  {
   "id": "S004942",
@@ -1017,6 +1008,15 @@
   "remarks": "来店+200"
  },
  {
+  "id": "S000998",
+  "name": "Xbox series x",
+  "sub": "",
+  "jan": "4549576275383",
+  "buy": 135000,
+  "buy_used": null,
+  "remarks": "来店+200\r\nJAN:4549576161617同額"
+ },
+ {
   "id": "S004128",
   "name": "Xbox Series S 1TB  XXU-00015",
   "sub": "",
@@ -1264,7 +1264,7 @@
   "name": "マリオカート ワールド/Switch 2",
   "sub": "",
   "jan": "4902370553260",
-  "buy": 7800,
+  "buy": 7700,
   "buy_used": 4500,
   "remarks": "中古外箱なし-1000"
  },
@@ -1336,7 +1336,7 @@
   "name": "あつまれ どうぶつの森 /Switch 2",
   "sub": "",
   "jan": "4902370553901",
-  "buy": 5500,
+  "buy": 5550,
   "buy_used": 3100,
   "remarks": "中古外箱なし-1000"
  },
@@ -1930,7 +1930,7 @@
   "name": "FUJIFILM 写ルンです シンプルエース 27枚撮り 2025版",
   "sub": "",
   "jan": "4547410550955",
-  "buy": 2500,
+  "buy": 2480,
   "buy_used": null,
   "remarks": "使用期限残り16ヶ月以上"
  },
@@ -4000,7 +4000,7 @@
   "name": "パナソニック ナノケア EH-NB70-P [ミスティローズ]",
   "sub": "",
   "jan": "4550719162293",
-  "buy": 31000,
+  "buy": 32000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4009,7 +4009,7 @@
   "name": "パナソニック ナノケア EH-NB70-K [アンバーブラック]",
   "sub": "",
   "jan": "4550719162286",
-  "buy": 32000,
+  "buy": 32500,
   "buy_used": null,
   "remarks": ""
  },
@@ -4441,7 +4441,7 @@
   "name": "Amazon Echo Dot Max 2025年発売 グレーシャーホワイト",
   "sub": "",
   "jan": "0840414647961",
-  "buy": 8300,
+  "buy": 8000,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -4450,7 +4450,7 @@
   "name": "Amazon Echo Dot Max 2025年発売 アメジスト",
   "sub": "",
   "jan": "0840414609464",
-  "buy": 8300,
+  "buy": 8000,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -4459,7 +4459,7 @@
   "name": "Amazon Echo Dot Max 2025年発売 グラファイト",
   "sub": "",
   "jan": "0840414666054",
-  "buy": 8300,
+  "buy": 8000,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -8266,7 +8266,7 @@
   "name": "ガーミン Venu 3 010-02784-41 [Black/Slate]",
   "sub": "",
   "jan": "753759329044",
-  "buy": 37000,
+  "buy": 35500,
   "buy_used": null,
   "remarks": ""
  },
@@ -9184,7 +9184,7 @@
   "name": "パナソニック ナノケア EH-NB70-E [シアーベージュ]",
   "sub": "",
   "jan": "4550719162279",
-  "buy": 31500,
+  "buy": 32500,
   "buy_used": null,
   "remarks": ""
  },
@@ -9625,7 +9625,7 @@
   "name": "象印 豪熱大火力 NW-YC10-BZ [スレートブラック]",
   "sub": "",
   "jan": "4974305230478",
-  "buy": 26000,
+  "buy": 24000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10534,7 +10534,7 @@
   "name": "パナソニック ラムダッシュPRO 6 ES-L690U-K [クラフトブラック]",
   "sub": "",
   "jan": "4549980852361",
-  "buy": 48500,
+  "buy": 47500,
   "buy_used": null,
   "remarks": ""
  },
@@ -10678,7 +10678,7 @@
   "name": "ブラウン シリーズ9 Pro+ 9657cc [マットシルバー]",
   "sub": "",
   "jan": "4987176269775",
-  "buy": 32000,
+  "buy": 29000,
   "buy_used": null,
   "remarks": ""
  },
@@ -11056,7 +11056,7 @@
   "name": "ブラウン シリーズ5 52-B7200cc [ブルー]",
   "sub": "",
   "jan": "4987176180278",
-  "buy": 10500,
+  "buy": 9500,
   "buy_used": null,
   "remarks": ""
  },
