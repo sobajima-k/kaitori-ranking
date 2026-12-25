@@ -13,7 +13,7 @@
   "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
   "sub": "",
   "jan": "4948872417419",
-  "buy": 57700,
+  "buy": 54700,
   "buy_used": null,
   "remarks": "来店+300\r\n【シリアル番号の確認方法】\r\n◆ 製造年（6桁目）： 「5」→ 2025年製 ／ 「6」→ 2026年製\r\n◆ 製造月（7桁目）： 「1」～「9」→ 1月～9月製 ／ 「A」→ 10月製 ／ 「B」→ 11月製 ／ 「C」→ 12月製"
  },
@@ -40,7 +40,7 @@
   "name": "PlayStation VR2 CFIJ-17000",
   "sub": "",
   "jan": "4948872016490",
-  "buy": 47000,
+  "buy": 47300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -49,7 +49,7 @@
   "name": "Meta Quest 3S 128GB",
   "sub": "",
   "jan": "815820025238",
-  "buy": 50100,
+  "buy": 50300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -58,7 +58,7 @@
   "name": "Meta Quest 3 512GB",
   "sub": "",
   "jan": "815820024170",
-  "buy": 94300,
+  "buy": 94400,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -85,7 +85,7 @@
   "name": "AirPods Max 2 MHWK4ZA/A ミッドナイト",
   "sub": "",
   "jan": "4549995687149",
-  "buy": 64500,
+  "buy": 65000,
   "buy_used": null,
   "remarks": ""
  },
@@ -103,7 +103,7 @@
   "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
   "sub": "",
   "jan": "0850049670302",
-  "buy": 20700,
+  "buy": 21000,
   "buy_used": null,
   "remarks": "来店+300\r\n新品未開封、アカウント紐づけ解除品のみ買取"
  },
@@ -202,7 +202,7 @@
   "name": "Nintendo Switch 2 Proコントローラー",
   "sub": "",
   "jan": "4902370552843",
-  "buy": 8500,
+  "buy": 8400,
   "buy_used": null,
   "remarks": ""
  },
@@ -535,7 +535,7 @@
   "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
   "sub": "",
   "jan": "4948872418249",
-  "buy": 56000,
+  "buy": 56100,
   "buy_used": null,
   "remarks": "来店+300"
  },
@@ -625,7 +625,7 @@
   "name": "PlayStation VR2 \"Horizon Call of the Mountain\" 同梱版 CFIJ-17001",
   "sub": "",
   "jan": "4948872016612",
-  "buy": 47000,
+  "buy": 47300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -1939,7 +1939,7 @@
   "name": "FUJIFILM チェキスクエア用 フィルム 20枚 WW2",
   "sub": "",
   "jan": "4547410370003",
-  "buy": 2300,
+  "buy": 2280,
   "buy_used": null,
   "remarks": "使用期限残り16ヶ月以上"
  },
@@ -2038,7 +2038,7 @@
   "name": "instax mini Evo チェキ Limited Edition PINK",
   "sub": "",
   "jan": "4547410555844",
-  "buy": 53000,
+  "buy": 51000,
   "buy_used": null,
   "remarks": ""
  },
@@ -2047,7 +2047,7 @@
   "name": "instax mini Evo チェキ USB ブラック",
   "sub": "",
   "jan": "4547410520088",
-  "buy": 25500,
+  "buy": 25800,
   "buy_used": null,
   "remarks": ""
  },
@@ -2381,15 +2381,6 @@
   "sub": "",
   "jan": "4960759910639",
   "buy": 102000,
-  "buy_used": null,
-  "remarks": "捺印なし"
- },
- {
-  "id": "S002601",
-  "name": "Nikon Z 5 ボディ",
-  "sub": "",
-  "jan": "4960759904485",
-  "buy": 105000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -2731,7 +2722,7 @@
   "name": "Panasonic LUMIX DC-TZ99-W ホワイト",
   "sub": "",
   "jan": "4549980888254",
-  "buy": 61000,
+  "buy": 60500,
   "buy_used": null,
   "remarks": "捺印不可"
  },
@@ -2830,7 +2821,7 @@
   "name": "SONY FE 70-200mm F2.8 GM OSS II SEL70200GM2",
   "sub": "",
   "jan": "4548736134119",
-  "buy": 275000,
+  "buy": 260000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -2920,7 +2911,7 @@
   "name": "SIGMA 18-50mm F2.8 DC DN [キヤノンRF用]",
   "sub": "",
   "jan": "0085126585723",
-  "buy": 56000,
+  "buy": 55000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -2956,7 +2947,7 @@
   "name": "SIGMA 18-50mm F2.8 DC DN [ソニーE用]",
   "sub": "",
   "jan": "0085126585655",
-  "buy": 55000,
+  "buy": 54000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -3496,25 +3487,16 @@
   "name": "AirPods Pro 3 MFHP4J/A",
   "sub": "",
   "jan": "4549995635232",
-  "buy": 31000,
+  "buy": 30500,
   "buy_used": null,
   "remarks": "保証開始-2500"
  },
  {
-  "id": "S007840",
-  "name": "AirPods 4 MXP63J/A",
+  "id": "S014427",
+  "name": "AirPods Max 2 MKU14ZA/A シルバー(RED)",
   "sub": "",
-  "jan": "4549995519860",
-  "buy": 15500,
-  "buy_used": null,
-  "remarks": "保証開始-1500\r\nシールあり-1500"
- },
- {
-  "id": "S007841",
-  "name": "AirPods 4 アクティブノイズキャンセリング搭載モデル MXP93J/A",
-  "sub": "",
-  "jan": "4549995519921",
-  "buy": 17000,
+  "jan": "4549995744101",
+  "buy": 65000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3523,7 +3505,7 @@
   "name": "AirPods Max 2 MHWM4ZA/A ブルー",
   "sub": "",
   "jan": "4549995687163",
-  "buy": 64500,
+  "buy": 65000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3532,7 +3514,7 @@
   "name": "AirPods Max 2 MHWL4ZA/A スターライト",
   "sub": "",
   "jan": "4549995687156",
-  "buy": 64500,
+  "buy": 65000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3541,7 +3523,7 @@
   "name": "AirPods Max 2 MHWN4ZA/A オレンジ",
   "sub": "",
   "jan": "4549995687170",
-  "buy": 64500,
+  "buy": 65000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3550,7 +3532,7 @@
   "name": "AirPods Max 2 MHWP4ZA/A パープル",
   "sub": "",
   "jan": "4549995687187",
-  "buy": 64500,
+  "buy": 65000,
   "buy_used": null,
   "remarks": ""
  },
@@ -3568,7 +3550,7 @@
   "name": "SONY WF-1000XM6 SZ プラチナシルバー",
   "sub": "",
   "jan": "4548736171817",
-  "buy": 31500,
+  "buy": 30000,
   "buy_used": null,
   "remarks": ""
  },
@@ -5400,15 +5382,6 @@
   "remarks": "捺印なし 台数限定"
  },
  {
-  "id": "S002099",
-  "name": "EOS Kiss X10 ダブルズームキット",
-  "sub": "",
-  "jan": "4549292132694",
-  "buy": 96000,
-  "buy_used": null,
-  "remarks": "捺印なし"
- },
- {
   "id": "S001908",
   "name": "EOS R7 RF-S18-150 IS STM レンズキット",
   "sub": "",
@@ -5863,7 +5836,7 @@
   "name": "TAMRON 17-70mm F/2.8 Di III-A VC RXD (Model B070)",
   "sub": "",
   "jan": "4960371006734",
-  "buy": 64000,
+  "buy": 62000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -7295,6 +7268,15 @@
   "sub": "",
   "jan": "4977766838658",
   "buy": 11500,
+  "buy_used": null,
+  "remarks": ""
+ },
+ {
+  "id": "S014426",
+  "name": "CANON PIXUS PRO-S1 Mark II",
+  "sub": "",
+  "jan": "4549292240023",
+  "buy": 55500,
   "buy_used": null,
   "remarks": ""
  },
