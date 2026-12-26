@@ -13,7 +13,7 @@
   "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
   "sub": "",
   "jan": "4948872417419",
-  "buy": 54700,
+  "buy": 54000,
   "buy_used": null,
   "remarks": "来店+300\r\n【シリアル番号の確認方法】\r\n◆ 製造年（6桁目）： 「5」→ 2025年製 ／ 「6」→ 2026年製\r\n◆ 製造月（7桁目）： 「1」～「9」→ 1月～9月製 ／ 「A」→ 10月製 ／ 「B」→ 11月製 ／ 「C」→ 12月製"
  },
@@ -121,7 +121,7 @@
   "name": "Nintendo Switch 2 多言語対応版",
   "sub": "",
   "jan": "4902370552683",
-  "buy": 80000,
+  "buy": 79300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -202,7 +202,7 @@
   "name": "Nintendo Switch 2 Proコントローラー",
   "sub": "",
   "jan": "4902370552843",
-  "buy": 8400,
+  "buy": 8300,
   "buy_used": null,
   "remarks": ""
  },
@@ -304,15 +304,6 @@
   "buy": 42800,
   "buy_used": null,
   "remarks": "来店+200"
- },
- {
-  "id": "S002098",
-  "name": "Nintendo Switch 有機ELモデル スプラトゥーン3",
-  "sub": "",
-  "jan": "4902370549706",
-  "buy": 45000,
-  "buy_used": null,
-  "remarks": ""
  },
  {
   "id": "S003220",
@@ -499,7 +490,7 @@
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ホワイト リミテッドエディション CFI-ZCT2JZI",
   "sub": "",
   "jan": "4948872417501",
-  "buy": 14800,
+  "buy": 14500,
   "buy_used": null,
   "remarks": ""
  },
@@ -1156,7 +1147,7 @@
   "name": "Steam Controller",
   "sub": "",
   "jan": "0814585022803",
-  "buy": 18000,
+  "buy": 17500,
   "buy_used": null,
   "remarks": "未開封"
  },
@@ -2461,7 +2452,7 @@
   "name": "CANON PowerShot G7 X Mark III シルバー",
   "sub": "",
   "jan": "4549292137804",
-  "buy": 143000,
+  "buy": 142000,
   "buy_used": null,
   "remarks": "印あり-5000"
  },
@@ -3793,7 +3784,7 @@
   "name": "New Kindle Paperwhite 16GB ブラック 2024年発売",
   "sub": "",
   "jan": "0840268942847",
-  "buy": 23200,
+  "buy": 23000,
   "buy_used": null,
   "remarks": "アカウント登録済みは買取不可"
  },
@@ -3946,7 +3937,7 @@
   "name": "Panasonic ナノケア EH-NA0K-K [チャコールブラック]",
   "sub": "",
   "jan": "4549980975022",
-  "buy": 28000,
+  "buy": 27000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4180,7 +4171,7 @@
   "name": "象印 炎舞炊き NX-AB10-BZ [黒]",
   "sub": "",
   "jan": "4974305232182",
-  "buy": 92000,
+  "buy": 91000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4189,7 +4180,7 @@
   "name": "象印 炎舞炊き NX-AB10-WZ [白]",
   "sub": "",
   "jan": "4974305232199",
-  "buy": 92000,
+  "buy": 91000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4507,33 +4498,6 @@
   "buy": 4000,
   "buy_used": 2200,
   "remarks": "中古外箱なし-1000"
- },
- {
-  "id": "S003197",
-  "name": "Nintendo Switch（有機ELモデル）ゼルダの伝説  HEG-S-KDAAA",
-  "sub": "",
-  "jan": "4902370550481",
-  "buy": 45000,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S004192",
-  "name": "Nintendo Switch(有機ELモデル) マリオレッド",
-  "sub": "",
-  "jan": "4902370551495",
-  "buy": 44600,
-  "buy_used": null,
-  "remarks": ""
- },
- {
-  "id": "S002576",
-  "name": "Nintendo Switch Sports セット",
-  "sub": "",
-  "jan": "4902370551013",
-  "buy": 31500,
-  "buy_used": null,
-  "remarks": ""
  },
  {
   "id": "S001716",
@@ -5674,7 +5638,7 @@
   "name": "CANON RF200-800mm F6.3-9 IS USM",
   "sub": "",
   "jan": "4549292222050",
-  "buy": 250000,
+  "buy": 240000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -8248,7 +8212,7 @@
   "name": "ガーミン Venu 3 010-02784-41 [Black/Slate]",
   "sub": "",
   "jan": "753759329044",
-  "buy": 35500,
+  "buy": 32000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8482,7 +8446,7 @@
   "name": "ガーミン Instinct 3 Dual Power 45mm 010-02934-30 [Black]",
   "sub": "",
   "jan": "753759345624",
-  "buy": 47000,
+  "buy": 46000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8491,7 +8455,7 @@
   "name": "ガーミン Forerunner 570 47mm 010-02971-30 [Black]",
   "sub": "",
   "jan": "753759354541",
-  "buy": 52000,
+  "buy": 50000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8599,7 +8563,7 @@
   "name": "ガーミン Forerunner 170 010-03920-40 [Black/Amp Yellow]",
   "sub": "",
   "jan": "753759375867",
-  "buy": 31000,
+  "buy": 30000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8617,7 +8581,7 @@
   "name": "ガーミン Forerunner 70 010-04307-30 [Black]",
   "sub": "",
   "jan": "753759375683",
-  "buy": 27000,
+  "buy": 25000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10120,7 +10084,7 @@
   "name": "象印 炎舞炊き NW-NC10-BA [ブラック]",
   "sub": "",
   "jan": "4974305232229",
-  "buy": 62000,
+  "buy": 60000,
   "buy_used": null,
   "remarks": ""
  },
