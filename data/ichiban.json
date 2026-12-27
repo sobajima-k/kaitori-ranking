@@ -202,7 +202,7 @@
   "name": "Nintendo Switch 2 Proコントローラー",
   "sub": "",
   "jan": "4902370552843",
-  "buy": 8300,
+  "buy": 8200,
   "buy_used": null,
   "remarks": ""
  },
@@ -5602,7 +5602,7 @@
   "name": "Kodak PIXPRO WPZ2",
   "sub": "",
   "jan": "4978877316851",
-  "buy": 19000,
+  "buy": 18000,
   "buy_used": null,
   "remarks": "印なしのみ"
  },
@@ -5611,7 +5611,7 @@
   "name": "Kodak PIXPRO FZ55BK [黒]",
   "sub": "",
   "jan": "4978877387967",
-  "buy": 19000,
+  "buy": 18000,
   "buy_used": null,
   "remarks": "印なしのみ"
  },
@@ -5620,7 +5620,7 @@
   "name": "Kodak　PIXPRO FZ55RD [赤]",
   "sub": "",
   "jan": "4978877387950",
-  "buy": 19000,
+  "buy": 18000,
   "buy_used": null,
   "remarks": "印なしのみ"
  },
@@ -5630,15 +5630,6 @@
   "sub": "",
   "jan": "4549292186772",
   "buy": 32000,
-  "buy_used": null,
-  "remarks": "捺印なし"
- },
- {
-  "id": "S004693",
-  "name": "CANON RF200-800mm F6.3-9 IS USM",
-  "sub": "",
-  "jan": "4549292222050",
-  "buy": 240000,
   "buy_used": null,
   "remarks": "捺印なし"
  },
@@ -6682,7 +6673,7 @@
   "name": "Apple Watch SE 3 GPSモデル 40mm MEH94J/A",
   "sub": "[ミッドナイトスポーツバンド S/M]",
   "jan": "4549995615418",
-  "buy": 32000,
+  "buy": 31000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6691,7 +6682,7 @@
   "name": "Apple Watch SE 3 GPSモデル 40mm MEHC4J/A",
   "sub": "[ミッドナイトスポーツバンド M/L]",
   "jan": "4549995615425",
-  "buy": 32000,
+  "buy": 31000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6700,7 +6691,7 @@
   "name": "Apple Watch SE 3 GPSモデル 40mm MEH34J/A",
   "sub": "[スターライトスポーツバンド S/M]",
   "jan": "4549995615388",
-  "buy": 32000,
+  "buy": 31000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6709,7 +6700,7 @@
   "name": "Apple Watch SE 3 GPSモデル 40mm MEH54J/A",
   "sub": "[スターライトスポーツバンド M/L]",
   "jan": "4549995615395",
-  "buy": 32000,
+  "buy": 31000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6718,7 +6709,7 @@
   "name": "Apple Watch SE 3 GPSモデル 44mm MEHN4J/A",
   "sub": "[ミッドナイトスポーツバンド S/M]",
   "jan": "4549995615470",
-  "buy": 35000,
+  "buy": 34000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6727,7 +6718,7 @@
   "name": "Apple Watch SE 3 GPSモデル 44mm MEHQ4J/A",
   "sub": "[ミッドナイトスポーツバンド M/L]",
   "jan": "4549995615487",
-  "buy": 35000,
+  "buy": 34000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6736,7 +6727,7 @@
   "name": "Apple Watch SE 3 GPSモデル 44mm MEHG4J/A",
   "sub": "[スターライトスポーツバンド S/M]",
   "jan": "4549995615449",
-  "buy": 35000,
+  "buy": 34000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6745,7 +6736,7 @@
   "name": "Apple Watch SE 3 GPSモデル 44mm MEHJ4J/A",
   "sub": "[スターライトスポーツバンド M/L]",
   "jan": "4549995615456",
-  "buy": 35000,
+  "buy": 34000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6754,7 +6745,7 @@
   "name": "Apple Watch SE 3 GPSモデル 40mm MJKR4J/A [サンドスポーツバンド S/M]",
   "sub": "",
   "jan": "4549995707823",
-  "buy": 32000,
+  "buy": 31000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6763,7 +6754,7 @@
   "name": "Apple Watch SE 3 GPSモデル 44mm MJL74J/A [ネイビーブルースポーツバンド S/M]",
   "sub": "",
   "jan": "4549995707885",
-  "buy": 35000,
+  "buy": 34000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6772,7 +6763,7 @@
   "name": "Apple Watch SE 3 GPSモデル 44mm MJL94J/A [ネイビーブルースポーツバンド M/L]",
   "sub": "",
   "jan": "4549995707892",
-  "buy": 35000,
+  "buy": 34000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6781,7 +6772,7 @@
   "name": "Apple Watch SE 3 GPSモデル 40mm MJKW4J/A [サンドスポーツバンド M/L]",
   "sub": "",
   "jan": "4549995707830",
-  "buy": 32000,
+  "buy": 31000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6790,7 +6781,7 @@
   "name": "Apple Watch SE 3 GPSモデル 40mm MJKY4J/A [ネイビーブルースポーツバンド S/M]",
   "sub": "",
   "jan": "4549995707847",
-  "buy": 32000,
+  "buy": 31000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6799,7 +6790,7 @@
   "name": "Apple Watch SE 3 GPSモデル 40mm MJL14J/A [ネイビーブルースポーツバンド M/L]",
   "sub": "",
   "jan": "4549995707854",
-  "buy": 32000,
+  "buy": 31000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6808,7 +6799,7 @@
   "name": "Apple Watch SE 3 GPSモデル 44mm MJL34J/A [サンドスポーツバンド S/M]",
   "sub": "",
   "jan": "4549995707861",
-  "buy": 35000,
+  "buy": 34000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6817,7 +6808,7 @@
   "name": "Apple Watch SE 3 GPSモデル 44mm MJL54J/A [サンドスポーツバンド M/L]",
   "sub": "",
   "jan": "4549995707878",
-  "buy": 35000,
+  "buy": 34000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -10048,7 +10039,7 @@
   "name": "象印 豪熱大火力 NW-YD10-WA [ホワイト]",
   "sub": "",
   "jan": "4974305232328",
-  "buy": 26000,
+  "buy": 24000,
   "buy_used": null,
   "remarks": ""
  },
