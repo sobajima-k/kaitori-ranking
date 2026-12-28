@@ -4,7 +4,7 @@
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
   "sub": "",
   "jan": "4948872417525",
-  "buy": 16000,
+  "buy": 15500,
   "buy_used": null,
   "remarks": ""
  },
@@ -41,15 +41,6 @@
   "sub": "",
   "jan": "4948872016490",
   "buy": 47300,
-  "buy_used": null,
-  "remarks": "来店+200"
- },
- {
-  "id": "S008048",
-  "name": "Meta Quest 3S 128GB",
-  "sub": "",
-  "jan": "815820025238",
-  "buy": 50300,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -202,7 +193,7 @@
   "name": "Nintendo Switch 2 Proコントローラー",
   "sub": "",
   "jan": "4902370552843",
-  "buy": 8200,
+  "buy": 8100,
   "buy_used": null,
   "remarks": ""
  },
@@ -292,7 +283,7 @@
   "name": "Nintendo Switch Joy-Con(L) ネオンブルー/(R) ネオンレッド　新型",
   "sub": "HAD-S-KABAH",
   "jan": "4902370550733",
-  "buy": 41500,
+  "buy": 41000,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -301,7 +292,7 @@
   "name": "Nintendo Switch Joy-Con(L)/(R) グレー 新型",
   "sub": "HAD-S-KAAAH",
   "jan": "4902370551198",
-  "buy": 42800,
+  "buy": 41000,
   "buy_used": null,
   "remarks": "来店+200"
  },
@@ -1116,6 +1107,15 @@
   "remarks": "JAN:4549576262673 同額"
  },
  {
+  "id": "S008048",
+  "name": "Meta Quest 3S 128GB",
+  "sub": "",
+  "jan": "815820025238",
+  "buy": 50300,
+  "buy_used": null,
+  "remarks": "来店+200"
+ },
+ {
   "id": "S008049",
   "name": "Meta Quest 3S 256GB",
   "sub": "",
@@ -1174,7 +1174,7 @@
   "name": "Steam Deck OLED 1TB",
   "sub": "",
   "jan": "0814585022308",
-  "buy": 161000,
+  "buy": 160000,
   "buy_used": null,
   "remarks": "来店+200\r\nJAN:0814585022629同額"
  },
@@ -2452,7 +2452,7 @@
   "name": "CANON PowerShot G7 X Mark III シルバー",
   "sub": "",
   "jan": "4549292137804",
-  "buy": 142000,
+  "buy": 140000,
   "buy_used": null,
   "remarks": "印あり-5000"
  },
@@ -3064,7 +3064,7 @@
   "name": "Apple Watch Series 11 GPSモデル 42mm MEQU4J/A",
   "sub": "[ジェットブラック・ブラックスポーツバンド M/L]",
   "jan": "4549995622720",
-  "buy": 45000,
+  "buy": 42000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -3325,7 +3325,7 @@
   "name": "MDHE4J/A MacBook Air 13.6インチ Liquid Retinaディスプレイ ミッドナイト",
   "sub": "16G+512GB M5",
   "jan": "4549995656787",
-  "buy": 180000,
+  "buy": 170000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4171,7 +4171,7 @@
   "name": "象印 炎舞炊き NX-AB10-BZ [黒]",
   "sub": "",
   "jan": "4974305232182",
-  "buy": 91000,
+  "buy": 90000,
   "buy_used": null,
   "remarks": ""
  },
@@ -4491,15 +4491,6 @@
   "remarks": ""
  },
  {
-  "id": "S014390",
-  "name": "カービィのエアライダー/Switch 2",
-  "sub": "",
-  "jan": "4902370553642",
-  "buy": 4000,
-  "buy_used": 2200,
-  "remarks": "中古外箱なし-1000"
- },
- {
   "id": "S001716",
   "name": "Nintendo Switch Joy-Con (L)/(R) グレー",
   "sub": "",
@@ -4794,6 +4785,15 @@
   "jan": "4988602179231",
   "buy": 4300,
   "buy_used": 3000,
+  "remarks": "中古外箱なし-1000"
+ },
+ {
+  "id": "S014390",
+  "name": "カービィのエアライダー/Switch 2",
+  "sub": "",
+  "jan": "4902370553642",
+  "buy": 4000,
+  "buy_used": 2200,
   "remarks": "中古外箱なし-1000"
  },
  {
@@ -6376,7 +6376,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MF0Q4J/A",
   "sub": "[ブラック・ブラックアルパインループ S]",
   "jan": "4549995627299",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6385,7 +6385,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MF0V4J/A",
   "sub": "[ブラック・ブラックアルパインループ M]",
   "jan": "4549995627305",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6394,7 +6394,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MF0X4J/A",
   "sub": "[ブラック・ブラックアルパインループ L]",
   "jan": "4549995627312",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6403,7 +6403,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MEWK4J/A",
   "sub": "[ナチュラル・ライトブルーアルパインループ S]",
   "jan": "4549995627206",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6412,7 +6412,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MEWM4J/A",
   "sub": "[ナチュラル・ライトブルーアルパインループ M]",
   "jan": "4549995627213",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6421,7 +6421,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MEWP4J/A",
   "sub": "[ナチュラル・ライトブルーアルパインループ L]",
   "jan": "4549995627220",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6430,7 +6430,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MF0J4J/A",
   "sub": "[ブラック・ブラックオーシャンバンド]",
   "jan": "4549995627282",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6439,7 +6439,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MEWH4J/A",
   "sub": "[ナチュラル・アンカーブルーオーシャンバンド]",
   "jan": "4549995627190",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6448,7 +6448,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MF1D4J/A",
   "sub": "[ブラック・ブラック/チャコールトレイルループ S/M]",
   "jan": "4549995627329",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6457,7 +6457,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MF1H4J/A",
   "sub": "[ブラック・ブラック/チャコールトレイルループ M/L]",
   "jan": "4549995627336",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6466,7 +6466,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MEWR4J/A",
   "sub": "[ナチュラル・ブルー/ブライトブルートレイルループ S/M]",
   "jan": "4549995627237",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6475,7 +6475,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MEWU4J/A",
   "sub": "[ナチュラル・ブルー/ブライトブルートレイルループ M/L]",
   "jan": "4549995627244",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6484,7 +6484,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MF1N4J/A",
   "sub": "[ブラック・ブラックチタニウムミラネーゼループ S]",
   "jan": "4549995627343",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6493,7 +6493,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MF1Q4J/A",
   "sub": "[ブラック・ブラックチタニウムミラネーゼループ M]",
   "jan": "4549995627350",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6502,7 +6502,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MF1T4J/A",
   "sub": "[ブラック・ブラックチタニウムミラネーゼループ L]",
   "jan": "4549995627367",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6511,7 +6511,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MEWW4J/A",
   "sub": "[ナチュラル・ナチュラルチタニウムミラネーゼループ S]",
   "jan": "4549995627251",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6520,7 +6520,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MEWY4J/A",
   "sub": "[ナチュラル・ナチュラルチタニウムミラネーゼループ M]",
   "jan": "4549995627268",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6529,7 +6529,7 @@
   "name": "Apple Watch Ultra 3 GPS+Cellularモデル 49mm MF0E4J/A",
   "sub": "[ナチュラル・ナチュラルチタニウムミラネーゼループ L]",
   "jan": "4549995627275",
-  "buy": 90000,
+  "buy": 85000,
   "buy_used": null,
   "remarks": "新品未開封、保証開始減額あり\r\n△-8000"
  },
@@ -6538,7 +6538,7 @@
   "name": "Apple Watch Series 11 GPSモデル 42mm MEQT4J/A",
   "sub": "[ジェットブラック・ブラックスポーツバンド S/M]",
   "jan": "4549995623345",
-  "buy": 45000,
+  "buy": 42000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6547,7 +6547,7 @@
   "name": "Apple Watch Series 11 GPSモデル 46mm MEUW4J/A",
   "sub": "[ジェットブラック・ブラックスポーツバンド S/M]",
   "jan": "4549995622942",
-  "buy": 50000,
+  "buy": 47000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6556,7 +6556,7 @@
   "name": "Apple Watch Series 11 GPSモデル 46mm MEUX4J/A",
   "sub": "[ジェットブラック・ブラックスポーツバンド M/L]",
   "jan": "4549995622966",
-  "buy": 50000,
+  "buy": 47000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6565,7 +6565,7 @@
   "name": "Apple Watch Series 11 GPSモデル 42mm MEQW4J/A",
   "sub": "[スペースグレイ・ブラックスポーツバンド S/M]",
   "jan": "4549995622768",
-  "buy": 45000,
+  "buy": 42000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6574,7 +6574,7 @@
   "name": "Apple Watch Series 11 GPSモデル 42mm MEQX4J/A",
   "sub": "[スペースグレイ・ブラックスポーツバンド M/L]",
   "jan": "4549995622782",
-  "buy": 45000,
+  "buy": 42000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6583,7 +6583,7 @@
   "name": "Apple Watch Series 11 GPSモデル 46mm MEV04J/A",
   "sub": "[スペースグレイ・ブラックスポーツバンド S/M]",
   "jan": "4549995623000",
-  "buy": 50000,
+  "buy": 47000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6592,7 +6592,7 @@
   "name": "Apple Watch Series 11 GPSモデル 46mm MEV44J/A",
   "sub": "[スペースグレイ・ブラックスポーツバンド M/L]",
   "jan": "4549995623024",
-  "buy": 50000,
+  "buy": 47000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6601,7 +6601,7 @@
   "name": "Apple Watch Series 11 GPSモデル 42mm MEU64J/A",
   "sub": "[シルバー・パープルフォグスポーツバンド S/M]",
   "jan": "4549995622881",
-  "buy": 45000,
+  "buy": 42000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6610,7 +6610,7 @@
   "name": "Apple Watch Series 11 GPSモデル 42mm MEU74J/A",
   "sub": "[シルバー・パープルフォグスポーツバンド M/L]",
   "jan": "4549995622904",
-  "buy": 45000,
+  "buy": 42000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6619,7 +6619,7 @@
   "name": "Apple Watch Series 11 GPSモデル 46mm MEV94J/A",
   "sub": "[シルバー・パープルフォグスポーツバンド S/M]",
   "jan": "4549995623123",
-  "buy": 50000,
+  "buy": 47000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6628,7 +6628,7 @@
   "name": "Apple Watch Series 11 GPSモデル 46mm MEVA4J/A",
   "sub": "[シルバー・パープルフォグスポーツバンド M/L]",
   "jan": "4549995623147",
-  "buy": 50000,
+  "buy": 47000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6637,7 +6637,7 @@
   "name": "Apple Watch Series 11 GPSモデル 42mm MEU04J/A",
   "sub": "[ローズゴールド・ライトブラッシュスポーツバンド S/M]",
   "jan": "4549995622829",
-  "buy": 45000,
+  "buy": 42000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6646,7 +6646,7 @@
   "name": "Apple Watch Series 11 GPSモデル 42mm MEU44J/A",
   "sub": "[ローズゴールド・ライトブラッシュスポーツバンド M/L]",
   "jan": "4549995622843",
-  "buy": 45000,
+  "buy": 42000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6655,7 +6655,7 @@
   "name": "Apple Watch Series 11 GPSモデル 46mm MEV64J/A",
   "sub": "[ローズゴールド・ライトブラッシュスポーツバンド S/M]",
   "jan": "4549995623062",
-  "buy": 50000,
+  "buy": 47000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6664,7 +6664,7 @@
   "name": "Apple Watch Series 11 GPSモデル 46mm MEV74J/A",
   "sub": "[ローズゴールド・ライトブラッシュスポーツバンド M/L]",
   "jan": "4549995623086",
-  "buy": 50000,
+  "buy": 47000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6673,7 +6673,7 @@
   "name": "Apple Watch SE 3 GPSモデル 40mm MEH94J/A",
   "sub": "[ミッドナイトスポーツバンド S/M]",
   "jan": "4549995615418",
-  "buy": 31000,
+  "buy": 29000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6682,7 +6682,7 @@
   "name": "Apple Watch SE 3 GPSモデル 40mm MEHC4J/A",
   "sub": "[ミッドナイトスポーツバンド M/L]",
   "jan": "4549995615425",
-  "buy": 31000,
+  "buy": 29000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6691,7 +6691,7 @@
   "name": "Apple Watch SE 3 GPSモデル 40mm MEH34J/A",
   "sub": "[スターライトスポーツバンド S/M]",
   "jan": "4549995615388",
-  "buy": 31000,
+  "buy": 29000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6700,7 +6700,7 @@
   "name": "Apple Watch SE 3 GPSモデル 40mm MEH54J/A",
   "sub": "[スターライトスポーツバンド M/L]",
   "jan": "4549995615395",
-  "buy": 31000,
+  "buy": 29000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6709,7 +6709,7 @@
   "name": "Apple Watch SE 3 GPSモデル 44mm MEHN4J/A",
   "sub": "[ミッドナイトスポーツバンド S/M]",
   "jan": "4549995615470",
-  "buy": 34000,
+  "buy": 32000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6718,7 +6718,7 @@
   "name": "Apple Watch SE 3 GPSモデル 44mm MEHQ4J/A",
   "sub": "[ミッドナイトスポーツバンド M/L]",
   "jan": "4549995615487",
-  "buy": 34000,
+  "buy": 32000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6727,7 +6727,7 @@
   "name": "Apple Watch SE 3 GPSモデル 44mm MEHG4J/A",
   "sub": "[スターライトスポーツバンド S/M]",
   "jan": "4549995615449",
-  "buy": 34000,
+  "buy": 32000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6736,7 +6736,7 @@
   "name": "Apple Watch SE 3 GPSモデル 44mm MEHJ4J/A",
   "sub": "[スターライトスポーツバンド M/L]",
   "jan": "4549995615456",
-  "buy": 34000,
+  "buy": 32000,
   "buy_used": null,
   "remarks": "新品未開封 保証開始減額あり"
  },
@@ -6925,7 +6925,7 @@
   "name": "MDH74J/A MacBook Air 13.6インチ Liquid Retinaディスプレイ シルバー",
   "sub": "16G+512GB M5",
   "jan": "4549995656664",
-  "buy": 180000,
+  "buy": 170000,
   "buy_used": null,
   "remarks": ""
  },
@@ -6934,7 +6934,7 @@
   "name": "MDHA4J/A MacBook Air 13.6インチ Liquid Retinaディスプレイ スターライト",
   "sub": "16G+512GB M5",
   "jan": "4549995656725",
-  "buy": 180000,
+  "buy": 170000,
   "buy_used": null,
   "remarks": ""
  },
@@ -6943,7 +6943,7 @@
   "name": "MDHH4J/A MacBook Air 13.6インチ Liquid Retinaディスプレイ スカイブルー",
   "sub": "16G+512GB M5",
   "jan": "4549995656848",
-  "buy": 180000,
+  "buy": 170000,
   "buy_used": null,
   "remarks": ""
  },
@@ -8338,7 +8338,7 @@
   "name": "ガーミン vivoactive 6 010-02985-30 [Black/Slate]",
   "sub": "",
   "jan": "753759352103",
-  "buy": 34500,
+  "buy": 33500,
   "buy_used": null,
   "remarks": ""
  },
@@ -8356,7 +8356,7 @@
   "name": "ガーミン vivoactive 6 010-02985-32 [Jasper Green/J. Green Metallic]",
   "sub": "",
   "jan": "753759352127",
-  "buy": 34000,
+  "buy": 32000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10615,7 +10615,7 @@
   "name": "ブラウン シリーズ9 Pro+ 9657cc [マットシルバー]",
   "sub": "",
   "jan": "4987176269775",
-  "buy": 29000,
+  "buy": 25000,
   "buy_used": null,
   "remarks": ""
  },
@@ -10642,7 +10642,7 @@
   "name": "ブラウン シリーズ9 Pro+ 9617s [マットシルバー]",
   "sub": "",
   "jan": "4987176269867",
-  "buy": 27000,
+  "buy": 25000,
   "buy_used": null,
   "remarks": ""
  },
